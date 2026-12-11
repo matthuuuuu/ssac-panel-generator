@@ -1,19 +1,70 @@
 // Written by scripts/fetch-trends.mjs (daily). Headlines, outlets and links only.
 window.SSAC_TRENDS = {
- "updated": "2026-12-10T00:40:24.820Z",
+ "updated": "2026-12-11T03:06:32.721Z",
  "sources": {
   "espn": 11,
   "google": 21,
-  "headlines": 884
+  "headlines": 889
  },
  "topics": [
   {
+   "id": "fans",
+   "count": 124,
+   "fresh": 41,
+   "outlets": 86,
+   "ruleMatches": 122,
+   "score": 450,
+   "sports": [
+    "football",
+    "olympic",
+    "cricket"
+   ],
+   "headlines": [
+    {
+     "title": "Sheffield school board approves $7.3M football stadium, first new stadium in nearly a century",
+     "outlet": "WHNT.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkxRRlhXVnJwM3lqa1Zjd1hua0dkbzRXSnFCbjh1UDlIOVZKV01ZRGt0MXpHdUp4WHVrMEtTVllrVGdWVW5hOEFwTjMyNGV4eHdnel9WM0Z5VGhZWm1la3RDaTJkODA5WWYxOHFmV0J4YTlRRmE1R1EtR04wb1VNM0ZMTlJPc0ZscGlTNHE4M29kcVhidjNFM3NIMHVKOUFCRERtQ0cyQ3pSc0czeFgwUkRZSUpPd3Q2WTlFSjJR0gHDAUFVX3lxTE1qZVEyNTZhNE5tRE1YR1FiUE40OV9HdHhTTGRKLTk0N21LUUhjUXZhUzhqRGZHTnNkX19hM184bGE5emZ5RFRFUkhUVlNWVnNVUzFzMVZmUzV0ZkNsU216UXAwT21QbXpqUTEweUhtY2VfZ2k2RV9lR25LM3o1TWdGUXg2TGo5My1fUGlFOUI1d1pIMUdXQTR0eHo1c3QwNFVoMmtqWDdjWVdyVklWLVZUMTAyV1l2NGxOeURmV1lpWEJMMA?oc=5",
+     "date": "2026-12-11T01:01:09.000Z"
+    },
+    {
+     "title": "Nationals focused on fan experience with proposed ballpark renovations",
+     "outlet": "The Baltimore Banner",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjRSWHpfdlc3WGV4V2I1SzJmdGlrVzAwTjFYVENtQ3E2M3UtY29CZUdxOHQtbjdmTUdjTnFSa25EX3FhbFJZZWx0a2JWZEFwa3ZLbFNiNHc1LVpkZzh5QWxCOHFXaFhkSVVia1Q5TUh3cTdGQ0s4OGZwX0NxbXBCTExBWklSWlRPM0lsQXBqd1pHcWVBZnRYdVZWUmZRY3k4a19reFFSQUdRdUx2SHczR01jQ1RIcUE?oc=5",
+     "date": "2026-12-11T00:26:00.000Z"
+    },
+    {
+     "title": "Sheffield High School Accepts Bid For New Stadium | Dec. 10, 2026 | News 19 at 4 p.m.",
+     "outlet": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE8tV2lDUGZZQkdyNzloeGRzVWtNRTgtRm5iLVZFU1hGaHNCV2Ezd2tHXzlQRWFNNjc4LUFmMmF2R1NrQS1Rdm5Cb1RJRjgtdTQtMVJZMkZfRFp5ekpnZHcxLWd3R2lzV1BKY0dfTjdNeWNQYnRNYUdfeTJjZWhzbXNFb1NINUNXQUE?oc=5",
+     "date": "2026-12-10T23:05:01.000Z"
+    },
+    {
+     "title": "Commanders say solar, ice cooling will help power new DC stadium",
+     "outlet": "WTOP News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTdCQkZRYV9JNnJtcHNpSktIMmNBOVhMZGZlM0ZTR3hOenVTRWl1SEdIVjRSWHVYSDhzSFc2dUV5NDFmQ3dyNU9jSmgydm83YWw4THoxTExFLVJWS19yNWxlYWlKUUN6ME52LUNKVXBkM3hia3RPRUxBbmJYY08zMXMzZXF3dE8wMWtnMU1iZFZBM0g1UHlXN2kyUkVLYnhObUs5NjBZRUtUVW1Hd1R2a1Jn?oc=5",
+     "date": "2026-12-10T23:03:51.000Z"
+    },
+    {
+     "title": "Fans Aren’t Happy About Ella Langley’s 2027 ‘Dandelion’ Tour Pre-Sale Ticket Prices",
+     "outlet": "Holler Country",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmwwS3hyQVNIbktyeUZjRlNHZ2NmTzc5amJSdmdabVBoZE9nSlhEZXBNaHk1VF9FaGhYbFFKejFLc0NqQlFzWHc0cGNpMUp6a194QlZkRTdKRmZTM0lJZFloWVFPdE1FTVp3QTUwMkhpNzZrNnd2bDdxMGpUT1VXZGZHcnVzUTZrOG5vU1JESW9HcFUtQU9zYTZXdEF3VFBUVFVOMGp4TktTdG43ajBaYW1GN3RXWHM?oc=5",
+     "date": "2026-12-10T22:36:00.000Z"
+    },
+    {
+     "title": "DC Council presses Commanders on new stadium's energy plans",
+     "outlet": "WUSA9",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZW1ydndUNXRIUFI2VE9qbmduSms4aTAzZjF0UGhMZmpCd2NtR3N2bmhnQ0lRMVU4aG01cGlwRmNodWJkcnJXc0RtWGZZNTNyM0RORzQ1RXl6T2dSRkpGMkZvQ0hfWHFuOHJUUW94dmJqMll3ZTdaeTNQaENGWDhha0JtZ3dxX1NxNWJ3aUhGSFpqVHh4ZjJ0bW9UbUd3aUcwZ2NmSWUwdURUS2Z0THRhRzNuc1g4al81MDhDZlJacHBybEQtejN3UEw4U1JfQVd3cE4tYndOcmVGV0tpZ09SMm1lenlXVGR4bU9UaFhxamM3YVQySkNiWg?oc=5",
+     "date": "2026-12-10T21:55:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "ownership",
-   "count": 137,
-   "fresh": 48,
-   "outlets": 102,
-   "ruleMatches": 128,
-   "score": 483,
+   "count": 124,
+   "fresh": 50,
+   "outlets": 90,
+   "ruleMatches": 117,
+   "score": 446,
    "sports": [
     "baseball",
     "olympic",
@@ -21,101 +72,50 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
-     "title": "NFL Owners Approve $300M for Commanders’ New Stadium",
-     "outlet": "Front Office Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjRvT3N1ZURWVUZLWnQ3eWdoVFBCQTlqN3ZLY0lFMktKdWNMZ0RrOEhMb3pNNDVtXzNsVlEzbmp1RGVrR0FCdzhnZThEbWdjM2FHazBoUzRZZjZNQ1Z2VFZXYkE1d2t4R1FWSmcxUWJZYjVSUlNuTlV6Ti01UW90ZG5uTmxDanQwczNUbmxhcENjWWM?oc=5",
-     "date": "2026-12-09T23:59:16.000Z"
+     "title": "Los Angeles sues LA28 over Summer Olympics financial records",
+     "outlet": "FOX 11 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mb184Z1NnNlE0RlRDd2ZhaVEzVDVYUjBRcTBBSjBtZDVzTTBlQ09KbDhmNzhXWmNNSnlodGZEUjk2Mk5kYWFTZUxiMGNhNlZLQV9RX3JVZ3V6ZFdGRUlKazJpSkNlQVM5M19lYTlNU2RzSmZWcm8wZHlDZ9IBgAFBVV95cUxNVC1qSGc1bFNyY2dhaVJrZUJwSTBTN2gzemU3NERka05WWldObWNZdVdsdDVLaGVaS0pZZXNSWEt4UHRic3JtekYwWWdHWC01d1pTODU1UGlKNXVnOFQwNzBUSWlkYjFGbFpCQnA4NVRnaW9POFVBX3I5RkREZTV5dQ?oc=5",
+     "date": "2026-12-11T01:51:10.000Z"
     },
     {
-     "title": "Local restaurant owner invests in youth sports groups",
-     "outlet": "wjfw.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTDhoaUlZLWhVWE1UQTNfV1BBUUtUUm1nUExLbGZGNk9jTDhHaFZoYW1EQkYzaHdjeHhRTHhCWmZoNHcwVTIyc2puZ3A3UWRicHNfZ0N3YnlxaFFkbUItTV9XekRISUc1NzB1a1AwUDcyNTBrdG9kZ1Q5OGJvY0tDVGNzSjF3NHpqTFE0R3NRUTBSTTJ3LXEyb2xJTHVxei1XZGxiT1VySkJBdDZ6NVJ4WHMxME5TaVFxWmRNd2xmWklvTTBkMDM1LQ?oc=5",
-     "date": "2026-12-09T23:38:00.000Z"
+     "title": "MLB Players Union Rejects Owners Salary Cap Proposal",
+     "outlet": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PTjdKNlRGbFhVOGJpUEEtdDlGdERfMlRYdDdKeVM1aEhxZEkteFFIS2gtREI3Vm5FSEM1WVFtQVFuMjJ1QUtXMlY4VnU2ZmNRNDBwZGVsVk95YW9QNVEwcVBFV3JYVmlzb043Rm8xTjJZZnVFN1dz?oc=5",
+     "date": "2026-12-10T20:14:00.000Z"
     },
     {
-     "title": "Los Angeles wants 2028 LA Olympic organizers to disclose financial records",
-     "outlet": "NBC Los Angeles",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDlmWk1Hck9XamkzQmM3QU4xZ3dvWE40TFlPdFBpVDJtMXZ2MlVyTktqaGtVVF94LU1zSldNX0JWOERMZ0sxbTJQMjRXLXFmQjd6bGlXU3g1cEZrWkMzU3UzQmVpVlFkbmtSdnc2VmdSWXI2bTl2ekoyUnpUV1Zxc1FsWmxlRUHSAY8BQVVfeXFMUFdUenV0OFh1cFBUSWxoVE80Y0NUdEFxdkE5U1VKNWpRTkJHVGpta21oUnRSTXVfaDRXYnlzMkZfSnNsemNOQWk3Z2R5SWNsQVZQOC1mQ211SDNiWlJ4WGNiUGt2UmtQZWlHZkdGZmZYREZBRWE4RFFhNFFjOXRxcmZtbGRMaFZVVkVZV2xBSmM?oc=5",
-     "date": "2026-12-09T23:28:35.000Z"
-    },
-    {
-     "title": "PWHL deal reinforces ION’s growing identity as women’s sports destination",
+     "title": "City of L.A. to ask judge to compel LA28 to release financial records",
      "outlet": "Sports Business Journal",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFZYMWFZQlZHS19CNktCMXg4a2tqYjJPblhESWl5QkJ1ZEZwMEhTQWZmYzdWRVhwUUQwV0x0bE1rSmUxbExlS1lsRC1xVzdWanhLNVdhQ1hUY1c4dG1EQlFSdEVqZTVGQU9zTXdwMTdVa1F1R1dKS0NocXAtTFg2cmtUS3Jxa2dfTXIyQXhBdTJ0MEx3UnJEQkZBUlU1OHRBSFhKWGhuR1k1dnNqUFE5d1R5cmFRc091dlVqbEhIdnRPaXFfOV80cmJB?oc=5",
-     "date": "2026-12-09T22:00:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkdqYXhBaVgwbnAzQzRqQ1ZyT0w5bk5SZ3hLRGcxbzlrV0gydUVuc0ZQLTRTRXlrNkRIc1V5bTNCalB1OHZobnJpbXhuMlFDUHo2bHZ1Yl8xVV8yOUxMLUQtLUNTYldIOVYxdTFmWGNGdWdQVkFsOUZ5V3dSTTNHUXpYS2YwYnRMZHltZWxYUHI3emc1RWJ0am5xcmoxNEhHNmUtSjB0czl6cUNSckx2aEZybkU2SnpsSk9nSUVGM3ktbUtT?oc=5",
+     "date": "2026-12-10T18:12:06.000Z"
     },
     {
-     "title": "L.A. wants judge to order Olympics organizing group LA28 to release financial records",
-     "outlet": "Los Angeles Times",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXVQLXNOcWktYzVYQmYxOG4wZzVQdFlqX09xZm9BS3E3bmd6N1pRYTdPNGROb3puLWVVX2dfSEgxMENZMVo1NFVfZFM4QXRkWEg0LVNRMG9ocWZCYXNtSk1kYUdLNzRjUXdtR3JHNFpJUkp5WHFhOTdFOTBJTUpSSUEtZGhZV1Z3NWJYVnV4UGY3ZjlkcTl2MWo0LVZ2ZXZ3ZllTUFV6NzltN0RHZTZIQk5KazhYUWpzdW4xQm5ldw?oc=5",
-     "date": "2026-12-09T21:16:00.000Z"
+     "title": "CEO Kim Stone turns NWSL Spirit’s success into business growth",
+     "outlet": "Sports Business Journal",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9hVjh5UXdZX2l1cHRCeUVmdXFJVm5WNFh6M0NmR1ZCemp0OU9CVlgwOUNnV3U1dWpXVlZnZDJtZVNocnJ0alFXVG8zRWF6dUl4SGJwUEQzOXE0eS1VYUUwenBlUDFiQ0M1TWJGeDB3OWR1SFlPZEt3NExXSkM5M3VIc09rUk5CcjExSndybExQcENDZDR4Yll5elF3SUxoSVFIZXNvZ1h5Zi0zSGl5aUNuY0J1VUZNSnBaRg?oc=5",
+     "date": "2026-12-10T18:05:55.000Z"
     },
     {
-     "title": "Private equity firm buys Hershey's Ice Cream, with some help",
-     "outlet": "Audacy",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkFjeW1TSENRX1lqZWM4VHpIRWVmbHlFak1hQW5wNW9rSlNnRzNkNzF2MkhScS1zWFBlaDA3bUZiQUM2dlp2d3lFUjgzZE5MOFlPV0Z3aXN0TUZ3cWVOSi1uUFgya0E0aGhBcUpBLUwzQ0NtY3owWkhhYTZLazBTaVpRSUFNeW9SR1ItcGlhMVRKWGVlSTB2TzhmeER5c3ZxMWc?oc=5",
-     "date": "2026-12-09T20:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "fans",
-   "count": 133,
-   "fresh": 31,
-   "outlets": 90,
-   "ruleMatches": 131,
-   "score": 469,
-   "sports": [
-    "football",
-    "olympic",
-    "soccer"
-   ],
-   "headlines": [
-    {
-     "title": "NFL Owners Approve $300M for Commanders’ New Stadium",
-     "outlet": "Front Office Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjRvT3N1ZURWVUZLWnQ3eWdoVFBCQTlqN3ZLY0lFMktKdWNMZ0RrOEhMb3pNNDVtXzNsVlEzbmp1RGVrR0FCdzhnZThEbWdjM2FHazBoUzRZZjZNQ1Z2VFZXYkE1d2t4R1FWSmcxUWJZYjVSUlNuTlV6Ti01UW90ZG5uTmxDanQwczNUbmxhcENjWWM?oc=5",
-     "date": "2026-12-09T23:59:16.000Z"
+     "title": "Oysho deepens connection with winter sports through new sponsorship deal",
+     "outlet": "FashionNetwork - The World's Fashion Business News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWZSLXJkOXJtbDFsSkFkOFpoQ0Q5aFNVa1kwWEpvTEhENVNLdzlQWUpEMTdEeVowY01iaGRNZ283RU5WaHJ2RUVVNXJ6a3liZGg4VXNNSU1ZV0N6LWhYNWdOSnZjcEV1aVV1TnRRQUlEaDloZF9TRERhRGNweW5Eem5DYTN4MGpHME1FVjVRLUl2ZkVVRXFacDZFWHd3QXNmdHJ1ZU5XNk83RmJZaEVoeFJRbmNJdlhSMEZRNw?oc=5",
+     "date": "2026-12-10T14:11:42.000Z"
     },
     {
-     "title": "Bills Fans Raise Concerns of Ticket Affordability at New Highmark Stadium",
-     "outlet": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEd4UkZjcE5sV09SNFhNTG1DQVRkRmpKajhJdUVFbnNRR1U5cXdIRTZ1M0FIWkFKMzFxOHhGbjdhN21ieF9VbkJFUXBzY0o5NDhPOS1zbGFEWHNVSUtFcEVpZF8wT0NQUnVtRXd6V211ODhSVjhJbHZjbEQ4ODlENmRjWDZLTUk1cVdGN0ViQy1mMmJBZW9nZDZB?oc=5",
-     "date": "2026-12-09T20:10:48.000Z"
-    },
-    {
-     "title": "Little League® Remembers Former World Series Umpire, Marty Jones",
-     "outlet": "Little League",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2VybjY1SEpacWtjQ2hEN2UwMU9NUU1pbEx5SGhONHNoY1lFNlk5NXdlVUhULWJCWVVBWDhwQ0lVNFlpLXFYRzNaT0ZBakxhZmV0NFVXaHFibVZTZ1J1ejJXcGRpV0tTc1paWkFzcndQOHdxNDFNaG8yV3ZpNzJ4OGY4dS1JZG5FbFdONDRtZ0Rnclc2VkJYRWFGUFI3UQ?oc=5",
-     "date": "2026-12-09T16:17:01.000Z"
-    },
-    {
-     "title": "Premier Flag to debut at new stadium in Chicago",
-     "outlet": "The Stadium Business",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM2lmTmJISjJXWjhtWFpTN1FnODBYQ2pPMTZNYmUtUll5SlVlbURySGxYUW82blluRXk3LXBYYXJ4NzVKdGJESEtFYVdVOWhXVmVSNHZ4WG13ZUdsb0tPWS03LUhiSHlseUdwamxsdFFGbkFNalFHUDB4czFzUlJsenNNcWFYVE1wMXJBZ3NobGNLT2N2WFpxa0NR?oc=5",
-     "date": "2026-12-09T15:46:07.000Z"
-    },
-    {
-     "title": "Terre Haute's Sakbun on housing stages, new stadium, 2026",
-     "outlet": "Indiana Public Media",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXh4bnc3aWotQWpMR1RmN01ydVdZLXVZR0J0eWc4VkphMDlYcUI5a19YU2tJeC15T1dWQWVielJLNEs0eUczcWgwOTZqS0NkY1JUYU8zclJaNEp1NFl2a3ZnU3REa20zeTNjMnVJZmg4eG1Pem9RaEZPZG8zTjJjTWtHZmVIaFlQU1RENHNXZndoZFp4dHF1UktRemhGYk5uZ2JkRQ?oc=5",
-     "date": "2026-12-09T14:13:00.000Z"
-    },
-    {
-     "title": "Dallas taxpayers could be on hook for nearly $2B under Mavs arena deal: economists",
-     "outlet": "NBC 5 Dallas-Fort Worth",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeUx4MVZCME84SThwV2NPOGtFY2hCQWY2LURYMklTWjNnNk1mTGpmbFowYnZ4SVhCclVrQnpGNFlWVXY0Qk9vaUE1cUJEc2RCcG1HQlNPUkZMMWgtSmgwTFR4dVJLWU5Yb1pqTVkzRVFNUGpkVTlfT1dKSjZSbXFrV3FaUnZjS3hFcERhOWc1WmlWek1vY1NVYzV1ME1ycXFPZXB5X1JzcF9ta2tfRTBKaGRCeWdEUmhQaVVkU1hSaXUxWTRJVmxIakxfazRPQkRkZEdLSWY2Ry1qb0hTMUl4aHJ4WmxhV3hmd3RN0gHzAUFVX3lxTE43WFdUb1UzYi1QZWRkc2VJWEg0RzhEclNKam1KcHViN00tLVhRUTFtNTkzX2FudGtQVU9XSWNSNm1JVkpUUlBFWnhaU3E1ekRPVnRDcWp2MGlqYV90TEdnZ0dfLTRST3U4Q0ZhRHlOLUpHSkZZbmJhQWNsc01tODVSUUlJM1l2MkZWQVBVMW1xQWtlTVhDYXc0NERXSW1wZ3FfVDlHeDhnNWE0UzMxQjNmZEtGb1lFbjNBaGVZa09aLUFHeXRqcG4tR0VmVTBUOWdKQkFSLWV2RmRLSkwtUGpKeDBDWjNzUThQQjlkQm1TZWF1Yw?oc=5",
-     "date": "2026-12-09T14:07:01.000Z"
+     "title": "Deona Hustle Foundation works to remove financial barriers for young athletes and students",
+     "outlet": "KSHB 41 Kansas City",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDU0OC1ISlBVejBVY19oemZvMjJ1NGd2cUlzSXRieUFpVHhkV3ZMR2NvbUFSU25zT0lrVnhaeWlxaTROTHRJb2dUdzZNSGx0T2xMNzhvLUVDazQzTzZKX1dpSTJtUWNWWV9PQ25Zc05BanRGZnNTQ0Z6RkZ1ZWlrV0V4SkNreDE2c0JRSGtfR1lCbVI1WVU3V0dhcXlZYXBYN0R0aE9rMW1Ec0ZTQjBxdFMzRVdGMmwwNk1TczFDa0hhZVI2NV8wUXRiZkY0dF9BbUhkRTk4NEMyRmlkUE9NTm93?oc=5",
+     "date": "2026-12-10T13:12:00.000Z"
     }
    ]
   },
   {
    "id": "global",
-   "count": 122,
-   "fresh": 56,
-   "outlets": 64,
-   "ruleMatches": 121,
-   "score": 451,
+   "count": 113,
+   "fresh": 67,
+   "outlets": 56,
+   "ruleMatches": 109,
+   "score": 422,
    "sports": [
     "olympic",
     "soccer",
@@ -123,305 +123,254 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
-     "title": "Olympics-Los Angeles workers take Olympic strike warning to IOC",
-     "outlet": "WTVB",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE4wOWN5aTNhOTZyQXF3cVBySWpDakNwY3NfLVA5akhwblA2VlB1ZDRRLWZvSHlnZ0t6R0hTWVFSRWxUS1RLYWR5U0k2TUxmMmdWQUZkUnUxTkFVbGVXbkFLMW9CT0NMaHhDZGhnZEVvY0RMWmdMbUdvVGc5OG5ETGxubFhidGpmWm11cnpsNWxaN3g5SGlseUt3?oc=5",
-     "date": "2026-12-10T00:20:13.000Z"
+     "title": "Los Angeles sues LA28 over Summer Olympics financial records",
+     "outlet": "FOX 11 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mb184Z1NnNlE0RlRDd2ZhaVEzVDVYUjBRcTBBSjBtZDVzTTBlQ09KbDhmNzhXWmNNSnlodGZEUjk2Mk5kYWFTZUxiMGNhNlZLQV9RX3JVZ3V6ZFdGRUlKazJpSkNlQVM5M19lYTlNU2RzSmZWcm8wZHlDZ9IBgAFBVV95cUxNVC1qSGc1bFNyY2dhaVJrZUJwSTBTN2gzemU3NERka05WWldObWNZdVdsdDVLaGVaS0pZZXNSWEt4UHRic3JtekYwWWdHWC01d1pTODU1UGlKNXVnOFQwNzBUSWlkYjFGbFpCQnA4NVRnaW9POFVBX3I5RkREZTV5dQ?oc=5",
+     "date": "2026-12-11T01:51:10.000Z"
     },
     {
-     "title": "Fencing coach fires Olympic warning at Hong Kong’s Cheung Ka-long, Ryan Choi",
-     "outlet": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVNsUGNJbUl5UUdUYVo1QWVfdG9pVXJnMzA0VWl6Zkdvb2RYV3ExekR4Q3ZYMnNlOTBLZmVmWXdKM1dTdHdndlB0aVVsX0RPaXJYeF91Yy1SS0hvaHhDTEpSX2RwTTVfVWdKSDZyaUFxemM2Z3gtSlYwQi1rc0tyZTgxTkFBdFp0S1pTTnR5RTNTb0g2aFpGWnQyMkNINTFIdlV0TlpLX0dwTGRlT05COXRSU1lrTFFFdUVwQ0R6cEJkdS1Zd00xZzN1VWJZdWZaTWdNYtIB1AFBVV95cUxNT3BfUTZFWVdfdG4zWFU0V1B2Y1ZFTDl3NGkxLXl3R2drWHZpdVV2aDVleW9faDRhMlRBcDBoQjhfZ2RVYlMwYVVqaFljTEFkTlhzMEhFTXdMLVhtcUZiVjhPOV90RmFrcHNjREdjYnZlLVFkTE1PWkplQXVRQlZOdG1hYkl6MWd4R1h3Mi1YTW51bUVEWkxNYnRlOTVpQWkyUm95aDZVdFNvV281X2tSeUVDc3FsRE9BaWJ0WXpIbEZpODVLd1dzYl9Fa3g5QnVkWEg5Nw?oc=5",
-     "date": "2026-12-10T00:00:19.000Z"
+     "title": "How LA28 Is Diminishing a Cultural Giant Before the Eyes of the World",
+     "outlet": "CityWatch LA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjN1NnJnY0FPcHRqZzZsbzU5UW9RMndYVklMaG0zVWpvZWp6dS1ZU3otM1BUa1BHZ3RIOE1oaDRNRlJwOUZzb3VwRHh2VzFPcVJ1RDBjOWFuTExIclFRMkZBdzcxODZDWFVWWVIzZVVlUlBJN1lXTHJKTU9aMDNNQkpBeUdFQWxIQW5OYWtIMzdZSDF0U3pLNFl3M09lN0FMYmhTMkttdmVXU0IxWDZUVl8xcmJlUQ?oc=5",
+     "date": "2026-12-11T01:50:25.000Z"
     },
     {
-     "title": "PANORAMA: City of L.A. going to court over LA28 documents; USOPC lobbying for “Protect College Sports Act” with a possible House vote coming",
-     "outlet": "The Sports Examiner",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRzVNN1N1NTltUUFZc3hFQVNIT3F0WUZWT3lmYkt6bW5VQmlXcUUxS2ZJcXNlamluZ2pYMkNDaEsxdWtPN1RkYTJwb2tFSmM0ak1hZEl2QUNicVZLbTZzckZwMjJ3cFJfRGlDLUU0LVNDYVhEZEF6MWVtWkNLb2k1VF9NZ2JwMGMxWHBGek5zNUV3V3NqdkVXeFVZWUVEb0pSZEdUQlJjelNubkZvdWYtSV9NUmxsTHV1OG1VcF9SOU1LNjEtcFgtWW1FbE5Ld1dvMWs3LVJoWU01RFNiSENqcjJySjE2cXVDWHQwQTVGMVh1dzk5eXA1T1pyX2c5OWM?oc=5",
-     "date": "2026-12-09T23:41:37.000Z"
+     "title": "Q&A with Jim Scherr: World Lacrosse CEO on the road to LA28",
+     "outlet": "World Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2VqYjBvZUwtSHhSbEtJV0d4UERCMlFJS2xIcFdndTJjeWFBaGNUVXFBaHVmWUlCVFl2dnM5LUwtTDRHeWhGbzBXTnpuNmtSMXk0ZDQtYXVZdnZYSHk4UG9FMGJqR08tckhvMlRGbEhia1hmeWJab1JxeGNfcjlNLVRIU0M4ZW9hRlVfdEQzQQ?oc=5",
+     "date": "2026-12-10T22:57:24.000Z"
     },
     {
-     "title": "Los Angeles wants 2028 LA Olympic organizers to disclose financial records",
-     "outlet": "NBC Los Angeles",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDlmWk1Hck9XamkzQmM3QU4xZ3dvWE40TFlPdFBpVDJtMXZ2MlVyTktqaGtVVF94LU1zSldNX0JWOERMZ0sxbTJQMjRXLXFmQjd6bGlXU3g1cEZrWkMzU3UzQmVpVlFkbmtSdnc2VmdSWXI2bTl2ekoyUnpUV1Zxc1FsWmxlRUHSAY8BQVVfeXFMUFdUenV0OFh1cFBUSWxoVE80Y0NUdEFxdkE5U1VKNWpRTkJHVGpta21oUnRSTXVfaDRXYnlzMkZfSnNsemNOQWk3Z2R5SWNsQVZQOC1mQ211SDNiWlJ4WGNiUGt2UmtQZWlHZkdGZmZYREZBRWE4RFFhNFFjOXRxcmZtbGRMaFZVVkVZV2xBSmM?oc=5",
-     "date": "2026-12-09T23:28:35.000Z"
-    },
-    {
-     "title": "United States of America@Cuba - WBSC Baseball5 World Cup 2026",
+     "title": "Cuba@Korea - WBSC Baseball5 World Cup 2026",
      "outlet": "World Baseball Softball Confederation (WBSC)",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGFCREcza2trYmRlZWg1a1oyYXBVeng4V250R0FUeU0xLUJ5aDFQRmxrLWlQSTc2Yzc1azhWWjRnWmJYR1RxLUkwZEE2Mzk0enA1dGNPaWZzbDJKV2MtMDlPVVdpNWVhUTBvQm5rX1BtdmxWZURWWXNXX1FTVUxSNUExMGQtc2Y1R1Zwa3l2ZmROd1FkTjl1dXF3?oc=5",
-     "date": "2026-12-09T23:23:59.000Z"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWw1cUJKZEo3UThYZGFZa2VLdURBN3N1RFJhbnJQSi02TG9vM3Y5Z1Q2TTJYS0FieVZtWVIwalRoMEMzQzV2OENmb2M0aU1LbU9NRTVvb01ja0NoZEl2V2tZTk5ybTZ6dkx0X1E4RnFoMURYUmVJQ1NlcWxOa3ZrQmF0QnNYNUcwUXVvbl9KTnRWNkhTUmJvUTZIWXRCQQ?oc=5",
+     "date": "2026-12-10T22:57:14.000Z"
     },
     {
-     "title": "USA Shooting Earns Eight LA28 Olympic Quotas and 35 Medals in Lima",
-     "outlet": "USA Shooting",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYVNiWHRuNkQwTDJ2Vkd3MkREWXNYTUc4dTdDM1Vpa3UteVZFbUtQbXlmZHpmdnBTcVB6am5SYlhDTHdWcTczaGpfNllxd3VFdFpGaDBCczhKU0RtdkE5bG9FbU1LNkpmTXl1NjFhM2pNaXkyVy1PR0FNMXhxaDh4a1VsMVNmRU42bU0zRkNmS1hEVTNyOEE?oc=5",
-     "date": "2026-12-09T23:08:43.000Z"
+     "title": "Former Oklahoma Softball All-American Seeking Kidney Donor Ahead of LA Olympic Games",
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeW9rdDcyUzVMSEpmRU82VlpaMGVrVjVGZnhIZTJET2c4cFVHNEU4b3dQbU1Qc3RYWXkwSGdtNmE2b2NoRDA5aGZaZElxT2xfdGIxdUNOczJmQ2ZndmdnYVhocXhsQVhUZkljOTJralVtOWZORkxPOUVYRi1mcVNlWnBTWWZWWDJscFhIRzh4QnJTWHphbGVVczVoR2l2bDc0dHg2ek9oYVgwZDdBd2c1RmR6MW9zVjVzMmEwRXlwdFN0Sjc4MUJzeGJZelBzUW93NXBF?oc=5",
+     "date": "2026-12-10T21:53:40.000Z"
+    },
+    {
+     "title": "Little League International Clears Palm Coast Model Ahead of National Policy Shift",
+     "outlet": "Flagler County Buzz",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc2t6UkVmQ05yVmhld0hvMTRWczZoUGhGb01Ta1JMUHIwVTc1dUd3MVlaWGhnZGNvaDBMNlNqZHg5NUV2aHVZUUw2RkhOTzVfdlZPcUljVmNPamtDbUhkVkdKQklTRHhxTmZESDR1akFpeFNtVEg4UnREd0R3YkhjX3FmRE5WaVppWVFhWkdiSUk4ZlpET1NiWHlIaDVEUkIwVjV3UGl5dVRnX3FOT0RnZ1pnQQ?oc=5",
+     "date": "2026-12-10T21:39:08.000Z"
     }
    ]
   },
   {
    "id": "college",
-   "count": 94,
-   "fresh": 52,
-   "outlets": 61,
-   "ruleMatches": 93,
-   "score": 362,
+   "count": 103,
+   "fresh": 68,
+   "outlets": 62,
+   "ruleMatches": 102,
+   "score": 405,
    "sports": [
     "football",
-    "volleyball",
-    "basketball"
+    "basketball",
+    "hockey"
    ],
    "headlines": [
     {
-     "title": "Three Cal Poly Senior Volleyball Players Join Transfer Portal",
-     "outlet": "Mustang News",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yYTEwc3BHNWM3SFV6b3VsQVRNWXBxQVpwYW0xMnppcUNiXzB2X3ZmWUFKczV3OWFIQi1QOHRKNHVGR3VBQ3FjVl9VbDNkRV9sbzZiUmRySVNqWHp0TnJoczlxaGNqZjNGRXowb0ltZktWTkJKS0NV?oc=5",
-     "date": "2026-12-10T00:13:29.000Z"
+     "title": "What’s next for college sports after the death of a Trump-backed reform bill?",
+     "outlet": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTlNT3ExZkstRWJ0NnM1MG9fZEo5Wk9YbWFCa1dUUWd1NDROa001SXFMZjdtcXBMbThWV0wwM0gxRm9jUFc0TU0zVkFZWTNLMkpmUWhOWFpRSmxObFpLTFJySnpwVlF3c2hCUWxreFJMWGR3UGRyZklsTXA5MVljVzBDNGpLd1l6Z1FBYkp2VkZVVVdoeFVLOTQwNG5mWVJsUzd1cVhUU21LUVBvV0EzM2N3?oc=5",
+     "date": "2026-12-11T02:52:56.000Z"
     },
     {
-     "title": "PANORAMA: City of L.A. going to court over LA28 documents; USOPC lobbying for “Protect College Sports Act” with a possible House vote coming",
-     "outlet": "The Sports Examiner",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRzVNN1N1NTltUUFZc3hFQVNIT3F0WUZWT3lmYkt6bW5VQmlXcUUxS2ZJcXNlamluZ2pYMkNDaEsxdWtPN1RkYTJwb2tFSmM0ak1hZEl2QUNicVZLbTZzckZwMjJ3cFJfRGlDLUU0LVNDYVhEZEF6MWVtWkNLb2k1VF9NZ2JwMGMxWHBGek5zNUV3V3NqdkVXeFVZWUVEb0pSZEdUQlJjelNubkZvdWYtSV9NUmxsTHV1OG1VcF9SOU1LNjEtcFgtWW1FbE5Ld1dvMWs3LVJoWU01RFNiSENqcjJySjE2cXVDWHQwQTVGMVh1dzk5eXA1T1pyX2c5OWM?oc=5",
-     "date": "2026-12-09T23:41:37.000Z"
+     "title": "US House Republicans block sweeping college sports overhaul bill",
+     "outlet": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmFPSExreHlGN0Z5WmJYcEhxbFhTWUZabkJTVlJVUi05VU9wNWZuXzl0aTkyT0d6MmJkdGktWFlHekxuQXpTa3lUaXdkWThKR01RRGw3SUZVSnNfeUQ0aXVrZ2dZN2RnZXoydlpRbkRMT1NwT3FWVndob2dlN2R6bWNydGppT1RseDhMQkFqOHhPZEk0WTNCX0FwNXFhRi1fUnNIZQ?oc=5",
+     "date": "2026-12-11T02:24:56.000Z"
     },
     {
-     "title": "House moves college sports bill to floor vote where key backer is 'hopeful, not optimistic'",
-     "outlet": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTFkUHBLRV9pTGc5YnctTlNtd082bFlsSDNZM3F6Q1FMdmdFYmN5S0VPanN3c091TXdDb1drTWtmN3dLVDdsaWh0NGNHb2NQbV9NTnpiNTlMV29ZSVR6aTVBQ2tKeER0UnBucWIzNjlqcnBSV253dzR3NjNLcV9KdUJVN3VrR2NPSHJJdTY2bmxEb2PSAZgBQVVfeXFMTThBRm9PcU5FMGlKX082Z1VzT0hTbkhUbExZZHZqQW93bEYyRWg5a0FuaVhnalBHY2d4aHM4WGRzNGktTjZ5UUFyQ25TZ2Jhak5VZWJtbUNVMERnR0VkOXNCakUySFYyYmRVMkVCTXhkM1BkS2tsMHBsYXJpWGNVN0hDay1kWmZSNlhibS1jTjBqS1VGWEp2NV8?oc=5",
-     "date": "2026-12-09T23:38:57.000Z"
+     "title": "Protect College Sports Act does not pass U.S. House",
+     "outlet": "A Sea Of Blue",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlRnSG01NnZJVlFoSkQ1aUNpYXAwVURuMVpkRmVXakF0ekF5QzIzVVdfMFdHcFB5MFhEZ3N6TFNuSThFNUVfRUxjUTJVQUVwbVZqWTNHbEx2T2ZhR3FaMHpsUnQ3QmI0cUEyQlhvaDBNMWNmYWdZYXRGOW1DN3QzTVVqbTRmREV6UnVjV1NTX25KS2dtTXF2X1VOUFcyeWpDWWFYYWREOXN6dnRjREpzcXZwdw?oc=5",
+     "date": "2026-12-11T02:08:00.000Z"
     },
     {
-     "title": "Protect College Sports Act moves to House floor for key votes",
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWptVktsWlZDdkY2WU9HV0hpRU1WcGNaYU1lWXMwWHpoVklBU0Z0QlFLaHh6NllhR0UyWU81R0g2cTRrOVBGdWVmZ2dqLVpkSVg3ZThPMW9JZU5pVGctYm1EelhabEZhMEdRa3Z6elZEWERGUXJrMUNYc1VhaXlJd3NfQVZLZ00tTmhUTmhtYWpWVmY4X1JkellKQjh6T2NmUkdQWktaaFI1QktsbDRJ?oc=5",
-     "date": "2026-12-09T23:04:00.000Z"
+     "title": "College sports betting surge affects athletes, student bettors",
+     "outlet": "The Charge",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd1J0aEFxaXBHRm5KRDJnMVpYaXVNelZVUVVoS3VoYU1iU3VSNVpfWEFkQ1RyNWR3LUVJaW45TmpoaThONURaU0thUnAwWm1VNGNkYzZSWUJ2cnVuUUF1VjEtWldKNTItX090TkJ6aVBnZjFKZ2dnV3FJMnFCb0p3Y1dfSzRYcFhqMTZZOGgzNHgwM3RET1c5MjhkZlNLSTNVQUlBakg5X1ZVWFVTYkk3a0VoMndhdm5SQ1pWX2VtVkZ6eXdkWldGdHNmd2x2dFFobUdFMDlBLW80TlJjZ1hPNDVDSGExNGRlNjFERQ?oc=5",
+     "date": "2026-12-11T01:56:00.000Z"
     },
     {
-     "title": "Will 'Protect College Sports Act' bill pass House on Thursday? Odds remain dicey despite clearing first hurdle",
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamFFS3dvVWdvTjA4dVNBaENWMEk5OWdXbFg1cDlYdkFpT2NtTVc4YXhoRFJFNDE2NTIzN25UM2ZwdExySzVCeFFoRDl0WV9ycUhkc2xrM21IdGNXb0tyU2VLWC16dzZJVXc1dDRJSHRrR2Z2eTY1aFdfc0h0TUdHMW5fcFB2Z0dONFdReW5xQllKdTVVRTVoVnBxeTAzejZQS0xHUlNVaTBVOWxaXzF3YzVJLVpGV1d4Tk1zNWlnQ2ZNcjJRQTEtcFJHVEJLNDE0ZURSdnBaUjl2NG5uemVJRlhOMk9TZ19xdjVpb3hIM0dDU0FJQXVmeTRDUjlHVVFqSFE?oc=5",
-     "date": "2026-12-09T22:52:47.000Z"
+     "title": "US House of Representatives blocks sweeping bill to overhaul college sports",
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWRlX0l0SUNldnBuNE1Yb292a0dvcUVxdXFTNm95a0VOZ2JfV2Q5RVUwdjd0OUtjdVFqZmpfaVJZb1ZiLWFqTkZVTGdqSVZJS0pxdWFRSkFWOUhzOVBpY3RJdkJDY1p5aXA5aXM3YXJpV0lOOE55dEo0bU1ZX1FGMVRQMXgwdGViYU5fUHVGVWhmQmlqcWx1eDBqNHZCUU1IaWE1TmY4bkY5T3dpVHlJZA?oc=5",
+     "date": "2026-12-11T01:37:31.000Z"
     },
     {
-     "title": "Ohio State football quarterback Tavien St. Clair to enter transfer portal",
-     "outlet": "The Columbus Dispatch",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMlBnZU5LZDRWaHhFODR2ZTFLbkg2MnI4UnJ3V0JQZ0FrRDZkNjZHcEJQSzA1d0ROdE9ZdE15cTFHMG5TS2txSmlndXFtVDFhUkFmVzJnVU9mbDZvQnpyQ3NqbG1LbmVMMkJHdGJRWFRJNkNybUVXR2c3WWphbjNQeEpJN241SmIzOXJIX0gwS0M1eEg5VmpvM3ZoTWFRT3NQTHpubkV4TzJVMm1CeVM4NndkTlpWRU1RYXdwRF9mYW81RnBBd3duQUdoVXRfa0tYODFmeHBTLWE?oc=5",
-     "date": "2026-12-09T22:40:00.000Z"
+     "title": "Protect College Sports Act hits roadblock — 'Incredibly frustrating and disappointing,' Arkansas lawmaker says",
+     "outlet": "Whole Hog Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOanFUNlJxeDlhV0cwYjIxMURwc1p0SDQzdlZoZ3hpcGtCT1lnOXFMVF9HeFFkME03dzlvbHRQdmJzS1NlR1gtMDA2TFpELXZMZUx5R09HNUNBUHI5Y1dwTjB2RVBHZy10cGlPTWVkSnFGUWlvblMzVU5VOTVoMWFFcElOTDFJa3Y0YnFUVXVVYW9YbERvT2xHU3AyQ3pEZHJDczdjSTlfdUdaSlpNdktCeENoMzBUSXFaZi05ZlhOZmRrcVREdGRoQTd0aG1WajhrNExRekREUHNLczBDV3NRS0VkOV80UmVMb1E?oc=5",
+     "date": "2026-12-11T00:34:00.000Z"
     }
    ]
   },
   {
    "id": "betting",
-   "count": 89,
-   "fresh": 44,
-   "outlets": 70,
-   "ruleMatches": 85,
-   "score": 334,
+   "count": 88,
+   "fresh": 50,
+   "outlets": 69,
+   "ruleMatches": 84,
+   "score": 337,
    "sports": [
     "basketball",
-    "football",
-    "baseball"
+    "baseball",
+    "football"
    ],
    "headlines": [
     {
-     "title": "Former Nugget Malik Beasley pleads guilty in sports betting case",
-     "outlet": "9News",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZWtxSFgtbUNOZVJWbUFYNGY5MFREYmlkYkxzdjJZVU8xV1hobGRDNXJkQUhGSnJVb2RWVDZtLVNKZ1dVcXpJQU94d3c4elFZQkdrX0liNWpXUXE1bUVkbEp1aDNBTkhaVlRTMmxwWDRwUkFNc0hiYVZsUnI1Qmc1SEhRRWR1TzZHVWthcmMyYXZKSkEtRW9PUTRZc2JRZ0ZPX1BEYXpUcm5kQXNoYm9WM1VEenFDcnQwS3FtMkZrY2xuSUFFM05kTnBjVmwyWTZ2RGZCTFlPcERvNWtyYlNRTUNtLU9mY2JONUZidmhTaw?oc=5",
-     "date": "2026-12-10T00:34:00.000Z"
+     "title": "College sports betting surge affects athletes, student bettors",
+     "outlet": "The Charge",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd1J0aEFxaXBHRm5KRDJnMVpYaXVNelZVUVVoS3VoYU1iU3VSNVpfWEFkQ1RyNWR3LUVJaW45TmpoaThONURaU0thUnAwWm1VNGNkYzZSWUJ2cnVuUUF1VjEtWldKNTItX090TkJ6aVBnZjFKZ2dnV3FJMnFCb0p3Y1dfSzRYcFhqMTZZOGgzNHgwM3RET1c5MjhkZlNLSTNVQUlBakg5X1ZVWFVTYkk3a0VoMndhdm5SQ1pWX2VtVkZ6eXdkWldGdHNmd2x2dFFobUdFMDlBLW80TlJjZ1hPNDVDSGExNGRlNjFERQ?oc=5",
+     "date": "2026-12-11T01:56:00.000Z"
     },
     {
-     "title": "Former NBA player Malik Beasley pleads guilty in federal sports betting case",
-     "outlet": "6abc Philadelphia",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWVlNmRXaVRBZnlxVXdEZ2RxMmNjYVhOaTRWblZ3WlVTS0luLW1HeXBlelE4Z3piUS1PeTRPeHpweFdyc2wwTmZaZDVrZllaMGZxUWVPMWRIY1NTa2VCeUxYVU1sVXUydFFSTDBaZnVfbWpJMlBQYWtHRDM2X0V6Y1BwclhJN0UyNE1qNnFLY2Y1OHdhbWZiUFRiTW02dW1nM29jZXh5MEE1QQ?oc=5",
-     "date": "2026-12-10T00:33:45.000Z"
+     "title": "Apps like Kalshi: 5 prediction markets to use to trade Vikings vs. Patriots TNF",
+     "outlet": "AL.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX3RaQWtoQWlQNzJleFUxRlNvOUUxZ2hNMEE2c0RvelI3enJyYzh3ajJ2Ym81Q3FSYjF4QllNT01aenZkOVBxNzh4cTlNM1l3dURzMFQ4Tms1cVM5R2RzTVpsVnJaQmFFLXpLanA1Vm5lMzhYVWE1TGc2a3VaNXZrV2x1aDRjckpRN2VSMHAzZlprcFhKTDZMaFl3VzA2bFprOWlCdjJMWHgzc1E4UDdiS0hoOTdTZndt?oc=5",
+     "date": "2026-12-10T23:30:00.000Z"
     },
     {
-     "title": "Ontario gaming minister: Sports betting ad announcement coming next year",
+     "title": "As Utah fights prediction markets, voters split on legal online sports betting",
      "outlet": "CDC Gaming",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONm03ekNjVE8wa01RTHJhbVV4MDE4M2d4Wk1RbTdEMVhRZ0N4SG9nZDY4d3lLbGQyTGE4NEpYQ1JwSmlXMFVWS0xSaHI4NjBTMHJyLV9iOTY4QkVrYjZ5QU1sV2tSTVA2M29zalJiek9sSGQySXRHTjJfTGFTa2V0N29oZzZUamhTS00zSWZnSlkyM0VKS1YySUZ6Z245YnNkQkE?oc=5",
-     "date": "2026-12-09T23:21:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmZBMUtVYjk3OTE4RDNwSjBWNmdLX2R0ZE4yYWROcms0QzZ1WXlhNld0MDdfQXlaWEpOeUhvVUUtbmNyaC1LcXFaVVdjc0VuWm1lUHVxRl9PSWdkZzlwdFViTkgtWW9vSENMYWc5eHpGNExMbGFoeTdtVWxiZXU4ZndFd3RxVXd2VF9CUzBlS3dxMkt3RGlDOFZhMUxmc1ltNXAyQ3gzVEl1QQ?oc=5",
+     "date": "2026-12-10T23:22:08.000Z"
     },
     {
-     "title": "Former NBA player Malik Beasley pleads guilty in sports betting case",
-     "outlet": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1NYc295VFNiQ0xuQTdGUWxvNHZhbkFETldhNVlHdVFZMUtycGZHYWJKekgtQU0yNm83bExfVy1Hd0ZrMTVIdVJnYUF4QjVZeUVYcTJJeG1XNHc3a0ZQZ2pyalBhNE5zQVhCOTZ3X29TNFNyWWRMRnhLZUlJRkdBLVhVdXBCc3VZWVUzUTNQZm80bHlXUkYzVHlmS1FxaU1KX1lMbmR2ZTVqZmRjSC1hcmxxenV3cVk?oc=5",
-     "date": "2026-12-09T23:06:00.000Z"
+     "title": "Pistons vs 76ers Player-Prop Picks & Injury Reports for Dec 10",
+     "outlet": "Sports Betting Dime",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLW94SFB3eFNwRjA3U004c2E2bmplVHE2czhBWENseEVrZEJNRy1IcTdRa3VoQjNGeDhNWmdIdTl6TnNrOGQwS2k2bnhBS1I1NVRPUjBGQWcwbDNpZmVyZ0hQS2RISzB4emxzRWVIOGpObWNIdnFITlg5V3pSclhuOGpCUklZZmFiVEFwb1k5ZDFvbXFqQWh2THFUSjNNVktzYXc?oc=5",
+     "date": "2026-12-10T22:33:08.000Z"
     },
     {
-     "title": "Fanatics launches mobile sports betting in Arkansas with Saracen",
-     "outlet": "KARK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjFvZjQzM01URUZHb1BRZnNjSjFnUlZlOEMzWnhYaWFEOWNmWjB4X21tbHJZelQ4cUVFQTBRNm1fcHMxdXFlalZVZTRKWmhhcUNGRmhPRGhiVDBjb3pqNEhkbkJNZGYtLW9vclViZVZXd3J4SFNaSWJfNHNpdVIyakMyN3l2TnItbUhaZkxwMjBsY2o5dURFb0Q2NXVDOEc1VXZySmZ0cEM?oc=5",
-     "date": "2026-12-09T23:00:24.000Z"
+     "title": "Former NBA Player Ed Davis Pleads Guilty For Role in Sports Betting Scheme",
+     "outlet": "Sports Betting Dime",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlJEeGxHZGc1TWNFc3lRemk2Z05sTXExd0NZb1FGb0NCREZLaDNaZzlIY2x1em5EcDI4dkhqWU53UTdoWmNhVDhiMkctQ2taTzhjUHo2dVZFMXd4RlU5UXNlNmlJZnl2cVltTklvZEVfUGJpNFVOU25SLWJKWEx3YkdXX1JFMVhiRXNmREpqRUluRjVqZW9vUFVZUEsyelN1Sm1iV2hiUmF0a1paaUIzalI1d3ZwSmZpSTBlUVE3WkQ?oc=5",
+     "date": "2026-12-10T22:02:00.000Z"
     },
     {
-     "title": "Will 'Protect College Sports Act' bill pass House on Thursday? Odds remain dicey despite clearing first hurdle",
+     "title": "DOJ Charges UFC Fighters for Rigging Bouts in Sports Betting Scheme",
      "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamFFS3dvVWdvTjA4dVNBaENWMEk5OWdXbFg1cDlYdkFpT2NtTVc4YXhoRFJFNDE2NTIzN25UM2ZwdExySzVCeFFoRDl0WV9ycUhkc2xrM21IdGNXb0tyU2VLWC16dzZJVXc1dDRJSHRrR2Z2eTY1aFdfc0h0TUdHMW5fcFB2Z0dONFdReW5xQllKdTVVRTVoVnBxeTAzejZQS0xHUlNVaTBVOWxaXzF3YzVJLVpGV1d4Tk1zNWlnQ2ZNcjJRQTEtcFJHVEJLNDE0ZURSdnBaUjl2NG5uemVJRlhOMk9TZ19xdjVpb3hIM0dDU0FJQXVmeTRDUjlHVVFqSFE?oc=5",
-     "date": "2026-12-09T22:52:47.000Z"
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb29HNW5feXExSGVFVF9RanVSeXo1YUlYN3I2enoxUndEcXhTSzlpdGV0T1VJODZrNHVOUVJ0WFU0M2xaUlY2NlgwTHc1MlhRLTdDZ3hDVW1LOWNrbTlmQ2dPVmhsOG42cEJVbjhqbjVHSHplSjBTQ2JRYllxNnNtNWFqbWNsY2JzbkE4QlBuQjFaWnM?oc=5",
+     "date": "2026-12-10T21:38:04.000Z"
     }
    ]
   },
   {
    "id": "youth",
-   "count": 109,
-   "fresh": 51,
-   "outlets": 79,
-   "ruleMatches": 81,
-   "score": 334,
+   "count": 103,
+   "fresh": 62,
+   "outlets": 83,
+   "ruleMatches": 77,
+   "score": 335,
    "sports": [
+    "olympic",
     "baseball",
-    "soccer",
-    "olympic"
+    "soccer"
    ],
    "headlines": [
     {
-     "title": "Pop Warner Championships Make Youth Sports Tourism Charlotte's Biggest December Draw",
-     "outlet": "Youth Sports Business Report",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnpKbTdTQ216R24zXzF1QV82OWlBVzJGbTZmSENVM0NxdXdkVXBDTG95R25lcER6a0lEUzdvUGFtTUFLLVdfelZNWFBOTTNDOTltQjNsZ2RLVWpUYXVFZDhKdWxuQ2puOUQwcGp3MWhWSFh1MW91aFZyekwyU2FwbzJKQzFuczg2TFctY2dXV19Od2JTVl9YamZn?oc=5",
-     "date": "2026-12-10T00:22:06.000Z"
+     "title": "Holmes Beach 9-year-old wins $25,000 grant for Anna Maria Island youth sports",
+     "outlet": "ABC7 WWSB",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzU5WFpCRWF6c3JOVTJwbkFacThmYlVkUGRNTmg3YjJMak9QWkJWcEtGQmI3SWVwYjFHU2t1Q2Y5UDFPZG1wVXFaNlB5RXBNWDhoUFljN1pQb2xQcDIybXlkT3o2dmpYNWNhMnpvd0lNbldsSDF0MHVEbk0xbnBaV2pOdkZDN0htYkxuMkdHa1huVXNEamJhUHdsb2NGdTE4NWdLYVZsVDdySGxqcXFZ0gHDAUFVX3lxTE5LQllEdVgzMENHUWdsYXJuai15LThLLThISlI1N3o0akFYNE90ZDRFb2VvNE9WSXZ4UThoWU5kbk9oeFNSVGFHYXBLbXpuR0s3VjR0MWFPUF8yeVNvRWNrdHlDTk5lU3ViOU9sLW9yemJ1RDZocnBpdUc4Q1RsQzY4SDNLUHVZN3pjTkF4aVU4RF90bzdJOFMydW16Nzd5SnpBVVduX2V0clMzUHl5ZmE0bWhwN1BxTlpsdXVPSlVyM1JmWQ?oc=5",
+     "date": "2026-12-11T00:35:00.000Z"
     },
     {
-     "title": "Local restaurant owner invests in youth sports groups",
-     "outlet": "wjfw.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTDhoaUlZLWhVWE1UQTNfV1BBUUtUUm1nUExLbGZGNk9jTDhHaFZoYW1EQkYzaHdjeHhRTHhCWmZoNHcwVTIyc2puZ3A3UWRicHNfZ0N3YnlxaFFkbUItTV9XekRISUc1NzB1a1AwUDcyNTBrdG9kZ1Q5OGJvY0tDVGNzSjF3NHpqTFE0R3NRUTBSTTJ3LXEyb2xJTHVxei1XZGxiT1VySkJBdDZ6NVJ4WHMxME5TaVFxWmRNd2xmWklvTTBkMDM1LQ?oc=5",
-     "date": "2026-12-09T23:38:00.000Z"
+     "title": "McHenry man pleads guilty to stealing more than $14K from Huntley Little League",
+     "outlet": "Shaw Local",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHY3RzdsbmpuN3hJNnJXczh1R0JPY1dzdXU2NlBvTkd1Tk1tYk5sZFZDaWJEM0FPMmFwcFIyTTEzTGpJcWJfTmExYmxyWERacnJEdzBpbHRUMmRIR0FTUVJpWFhrcFhuV0dkb1BINEVLZC1HR2pFVUJhRUxPNWhFXzJDeWtrSVd5dkRtVnpsVHR2ak5zazE5ZzIxUldYeWdUSGZPWmEzT0QyZUJYZU1TbVV0VmhZZ1hFdWEtZ3pYWFlETnd5a3pTNFFJS2dkdw?oc=5",
+     "date": "2026-12-10T23:57:58.000Z"
     },
     {
-     "title": "Youth soccer program opens new location in Orange",
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTdKRVdlZnhHN1lmbG9vaHZoa2NLMEJCYTMyQmt0Skw4UFcyUktST001bjRHLW91cmVrUldZdEpFcFBVZGQ3UURuRUxNM01OZ2hFT0FjT1JmLW5rR1VGVzNPUG9lQ2ZnQjZZbnpib01hVTl4YS1tOVFHMlY3cE1Ka2lvQ3dpTjhmX281SEM5YTNFMWdqX0E?oc=5",
-     "date": "2026-12-09T23:31:16.000Z"
+     "title": "The Founder of Signature Athletics Is Rebuilding Youth Sports From the Ground Up, Starting With the Uniform Order",
+     "outlet": "Grit Daily News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00R2ZldXloX1ZHMXVxV0ktZnRBU1VJZGNaeDNuYlAzbk9idGkyZ1BHS25Vb3gzQ3FOUHhnSnRxUWd5VVlidDBhQXllekw4UWhPaWZSOXBZRTJlcjJIU2ZtRjgySk5pY3k1RHpYa2Z6QVl6aFJZaWc?oc=5",
+     "date": "2026-12-10T23:14:56.000Z"
     },
     {
-     "title": "Chelsea Gives 1,100 Free Soccer Balls to Its Youngest Students",
-     "outlet": "chelseamass.net",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0pYd05fSXdDMnA3TElSQXBLT0MybXVJUFVNZTEzeVRCMC1tUURFNWVNZFhWUExmel9ReXI2ZkM5M2M5UkRvN2hEbFZqUmVGWTItTWdSeGlmSnBFRXMyY0JNT2xtVmw0Zm0wN2RSVHJxQnU5YkpuZzVTeURfc3VzR0VkOE1CWGZGSVpxcDdKOXJrRFRIUVVvM1VfOXJTNFEzT2dtMDN1bm5PLUM3Z2REeWxCUTZ6eVh2S194Sk5mbUdyQ3pwWGVQTmRma21tV2ZzOGVPOA?oc=5",
-     "date": "2026-12-09T23:23:32.000Z"
+     "title": "Sheffield High School Accepts Bid For New Stadium | Dec. 10, 2026 | News 19 at 4 p.m.",
+     "outlet": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVE8tV2lDUGZZQkdyNzloeGRzVWtNRTgtRm5iLVZFU1hGaHNCV2Ezd2tHXzlQRWFNNjc4LUFmMmF2R1NrQS1Rdm5Cb1RJRjgtdTQtMVJZMkZfRFp5ekpnZHcxLWd3R2lzV1BKY0dfTjdNeWNQYnRNYUdfeTJjZWhzbXNFb1NINUNXQUE?oc=5",
+     "date": "2026-12-10T23:05:01.000Z"
     },
     {
-     "title": "Bellaire approves 10-year amended, restated agreement with Bellaire Little League",
-     "outlet": "Community Impact",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS1loT3huWW9sQ1o5U1VoWlNOempiM0tPZllYbFJKNnlDWkZEWXNJM045RmRtVUtsMUZoMFBXT3BOUlJGUkdQY2p0OEhBcjdVWG1FSnF3bDFFNEk4eG5GZVNzc21WS3VHUnBCVjFhMU9NNy04em9rcUYzdWl2QV9EbGYwYmhlclFtckx2N3VxalhiWU5jc1hXNHJSRFZRUV9qTEFEOU44ZFFyYkt0VXpnUmVQVDJmQTk1MjRBckhtcTctSEpMaGFrQXNjUTg5X2hkcE51UjZxdW55TDJNOTZfNnNn?oc=5",
-     "date": "2026-12-09T23:09:56.000Z"
+     "title": "YOUTH SPORTS FUNDING: New Britain Police Athletic League awarded more than $12K",
+     "outlet": "New Britain Herald",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONURtdS1aZGZGdmdLU2Y1TUNRaEhpR3dsVkFOY0tWT0EyM3N0Wm40VWZpTzBvNFVMWHJWWS1wZGg2RG5yR0s0V2FfbUVyOGtIa0ZRQUFXMlpqV0dtY1ZQcjY2UWNFTzA2ZjBnRkhOaGdhQVZZMlJnWmg1QV9sWkR2djBVRDhVQS04ZHh3dFllQ0ozRWxqYm9jNmZBTTdEUzB5YnNEaWM0dU9UQ3NpZEFBbVI1Y0VOVW5KSmZreU5JUkt1M1dEUXJlYTdUc1VsMlJMSjViY2FrQWJpaVdDQWhnNVNYdzlrSXhhYWFBT3BvYTh0VFpCUW1VRA?oc=5",
+     "date": "2026-12-10T23:00:00.000Z"
     },
     {
-     "title": "Firefighters donate AEDs for little league after thefts",
-     "outlet": "fox5sandiego.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNkRJZ0gwOE82aERfeGwzdU5BTjczanZlUXYtVzIwUXVta0N4NmEtMzN0MnczWnp0MHhiZ2ZsbkZpLW1DN0FKbDhYeEs1T2ZUblM3dF9UZWVUOFFPRVJWbXpydGZGNG9jTkl2dm9DRzNtQ2xwWVVvQ0hsR0dpMm5PVGowSlUzQW4taWIzR3VseUdfQXRIaEtBWmZ5b0g?oc=5",
-     "date": "2026-12-09T22:11:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "media",
-   "count": 93,
-   "fresh": 28,
-   "outlets": 53,
-   "ruleMatches": 72,
-   "score": 271,
-   "sports": [
-    "football",
-    "soccer",
-    "baseball"
-   ],
-   "headlines": [
-    {
-     "title": "Ontario gaming minister: Sports betting ad announcement coming next year",
-     "outlet": "CDC Gaming",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONm03ekNjVE8wa01RTHJhbVV4MDE4M2d4Wk1RbTdEMVhRZ0N4SG9nZDY4d3lLbGQyTGE4NEpYQ1JwSmlXMFVWS0xSaHI4NjBTMHJyLV9iOTY4QkVrYjZ5QU1sV2tSTVA2M29zalJiek9sSGQySXRHTjJfTGFTa2V0N29oZzZUamhTS00zSWZnSlkyM0VKS1YySUZ6Z245YnNkQkE?oc=5",
-     "date": "2026-12-09T23:21:00.000Z"
-    },
-    {
-     "title": "Colorado Receiver Announces Transfer Portal Intentions After Freshman Season",
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSWFwdV9iT1lKamxaV016aHhWLVd3SFZEbGtDS2pPN1czZlR4TGVGQUVaeG5Yc3dxZHNLVUotQ0RyUzdWaDF6NVJXYUpjUmlRQWZBUVBXYnd4NmE4MUVOSkZ6VW9UcmFXMnhERkxVcHd3MlNUQkxsdHVxVHdKN3lSNjA3XzhKSzlYT0lPeEQ0WDBXWXI1Z2d3cUh0ekRFRDNHeGstVUo1UVMycGFaZ2dMYnR6TExDN2lralRnajNsTGkwWS1UazVMME9n?oc=5",
-     "date": "2026-12-09T21:00:15.000Z"
-    },
-    {
-     "title": "NBA regular season audience sees marked increase in year one of rights deal",
-     "outlet": "Sports Media Watch",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1pKSWE2elo4UkNsVkxiWUMxSjhvSVBNeENjYjYzaTlNeElobXZsRElfd3RVTHlZY1gyZFpkV3NLWmFyNjBNdFo1YUQ4eE83UVJ4N1lOZWxCRWR5TFNhaWJjQTFwY2cwazBDUU5UazY0LWN6UG83ckxCYmYxb0FUS2JwLUhDOXBka19qU0VucTBZcU1nY0JLRE15VkR2dWZ6R0wxSjJn?oc=5",
-     "date": "2026-12-09T19:17:31.000Z"
-    },
-    {
-     "title": "Arizona TV Deal With Amazon Shows Deeper College Sports Media Cracks",
-     "outlet": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUtUeV9BbmFkdElTSWIxSGJxQ2xSeXJhY2tlTkNQd3FXekVmejl0YjZvaVhURzlMYTBMZUpjLTZwV0hXV0lnNU9PMWozRktIdTBaRWlpQk16S3AzNWJzbXdRTTItTkxSVm5FLVh4SEZKU2hHcHVmY3FXNlJCa25FR0NnS1EyejVtSHdEMFhIRlNhZklzazAxWTlDVnVpak44OENpbFlKR2VncGJyekRXZFc1cXpRTDh2cEMwQzFyWQ?oc=5",
-     "date": "2026-12-09T17:58:39.000Z"
-    },
-    {
-     "title": "Fresh NRL-Super League deal detail emerges as announcement looms",
-     "outlet": "Love Rugby League",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjlLc3QwRDNmQS1FSVhqQjUxZDhCZndOYWNHYU5BWnFNbkxBelBCd2tqWkN1QUM5cTF2UW40MzhTeVNIS1llNnVZd05QY3NtMXNqMmdiMUxvQWU0SWFqN0hjdDdyUGRVQ3BDUjJFNk9WVnp5c3RETEZmbTJOZ0NpMUtBMFMtVWdJVTZZcV9WN21lMHdVM3R0R19JQXduRFB6TFRz?oc=5",
-     "date": "2026-12-09T17:58:34.000Z"
-    },
-    {
-     "title": "Southern QB announces plans to enter the transfer portal",
-     "outlet": "WAFB",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTldncUU2VE1IXzFPRXl2NzFyWkN2SjJScE55UlZMVzd1NWVFUi1CVDI5cHhtSXBwUnpWX29EV3pMWm1ob2RGMlg0eTRTdjhvUVFucW84TzI3V2QwQlplUm1xaXNLWWNINXAtdWl0TmxOX0xVQXZvbmxPaXV5ck5odThWTnVGaE1TMmc?oc=5",
-     "date": "2026-12-09T17:57:00.000Z"
+     "title": "Priced out of playing? Rising youth sports fees raise affordability concerns for Central Florida families",
+     "outlet": "WKMG",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbWJpYzZmQk1XVW1veWJFWHpIQzVQMzFEeUtTYW9vTzJlSDN6bUJ1eFFrVWJvaVNURlNKM1dvTVhIc0p6UHRSM3ZRMFdOM00yRXFGV2dKaDhqdVNudlNMZmpFQWY2MVByel9BSFVxdVBNd1VSWm0ybGtnT0tXSk4wanItUnFZdjdPazB5Y1QyUDNSOUdreTFvWXotMzdHOGNfOVE2Y0NPVHN2RThOZV95eEdLdU43SzhSX0c5REVEendxZDV5Tzg1SlNZUmgxMFZoNS1TOE1mVjRDVy1hU1lYUzFRZ2w3RU1oaW9ocw?oc=5",
+     "date": "2026-12-10T22:37:43.000Z"
     }
    ]
   },
   {
    "id": "women",
-   "count": 78,
-   "fresh": 24,
-   "outlets": 47,
-   "ruleMatches": 71,
-   "score": 261,
+   "count": 83,
+   "fresh": 36,
+   "outlets": 54,
+   "ruleMatches": 76,
+   "score": 291,
    "sports": [
     "hockey",
-    "soccer",
-    "basketball"
+    "basketball",
+    "soccer"
    ],
    "headlines": [
     {
-     "title": "PWHL deal reinforces ION’s growing identity as women’s sports destination",
-     "outlet": "Sports Business Journal",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFZYMWFZQlZHS19CNktCMXg4a2tqYjJPblhESWl5QkJ1ZEZwMEhTQWZmYzdWRVhwUUQwV0x0bE1rSmUxbExlS1lsRC1xVzdWanhLNVdhQ1hUY1c4dG1EQlFSdEVqZTVGQU9zTXdwMTdVa1F1R1dKS0NocXAtTFg2cmtUS3Jxa2dfTXIyQXhBdTJ0MEx3UnJEQkZBUlU1OHRBSFhKWGhuR1k1dnNqUFE5d1R5cmFRc091dlVqbEhIdnRPaXFfOV80cmJB?oc=5",
-     "date": "2026-12-09T22:00:00.000Z"
+     "title": "KC Current to open 2027 Coachella Valley Invitational after bringing home NWSL Championship",
+     "outlet": "KCTV",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzBJd3lDWU5TNjc0LV9KOXBQbHVKM3dXa1R2TzVvTzRVdFdLdU8wRU55TlpGWFpPUUpTb2xjZVBBaGszZ1ozWm5DQTAxUDhlMkxkU3Q3ZUo3VE5EUmx3YXV4SXBudmtOVXBJemhUT2hSaHA1M1FiZ1NLZzZwSkxfZUx1V2hhdDVDcnZBbHM2N3ZITDBBb1k4V2gwX01Wb3pjeUpoNy1TZFN4ZHR1MC1PYzVDR2d2aWpfamZRUWVhSdIB0wFBVV95cUxOTHFmcThIX0NOVWJIVlRNNm5lME1CNDdKQno5eE1LdjhyczV0LUVlTmlDMy03TTh1ZWE4alR0aFE0LVdHOHdPZVdOTWFwS3hUeExQNWFBRUFMZjZKWmlJYW5adlZkOE9aUFp2UlVVQm9MQVMyODBqWG91azZDaVRtMW9ESkpDM0ZNTjM4a2d3ZFppTTJObFE3TjBFRko3WndEZUg4SW1KMEVfdmRoVkprejVpZ25NbnVHVWZBMERzLUtZZVRhTmtFU1N3dFc5RTR0Wkln?oc=5",
+     "date": "2026-12-11T01:24:00.000Z"
     },
     {
-     "title": "Democratic Women’s Caucus Announces Opposition to the Protect College Sports Act",
-     "outlet": "Democratic Women's Caucus (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN3FHMVRkelZOaTdNY3VCOC1UWTFRNTJJTTYtTFJNZzJ1VFRJN0J6UFBlUVNlR29ySkh1bkJ6cE9fX1NXS2pRQUZ5N29mTElVTWFvUFRNeFd0M0hsZlZuS1c0T2ctNzFYNm80cjAzN1FJX09HQV9SU19EN2Nrc2E2dVdYekpDdVE?oc=5",
-     "date": "2026-12-09T17:51:47.000Z"
-    },
-    {
-     "title": "Inside Scripps Sports And ION’s Blueprint For Women’s Sports Media Rights",
-     "outlet": "Azat TV",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHdDY0RlViWThXSG5JRXA3ck9rR216akhoS2t5TjlPTVc5M3pneklZeTdGS2lYWXVmMjZjMW9EVXhmQjJ4NkM1dWVnVEFmdFJqTEpNYWZ6R19oYUc5SVZkMFN4N1ozRnRHSDF6Rm9DWQ?oc=5",
-     "date": "2026-12-09T17:15:00.000Z"
-    },
-    {
-     "title": "NWSL Champion, U.S. Goalkeeper Mandy McGlynn Returns to Gotham FC",
-     "outlet": "GothamFC.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXI1MkhLWDZZOF94WXZFaEs4YktuZWpfQlNOc0taZzZOcTNwRmwzczRWeUVpcWF0UmUxMGM2SWwteFdIbk5oel83am8xM2tCb3hFSm5tUVFNYWVneHQ0dUVSNXI2SlA4YVNhREE5QS1pWGhVNVh2V3M0OWYtN2Z5SHZ4VGlnMzhCN1VwRU9INkF3M1VPRDJv?oc=5",
-     "date": "2026-12-09T17:01:24.000Z"
-    },
-    {
-     "title": "COLUMBUS FLIGHT: 18TH NWSL CLUB REVEALS NAME, CREST, AND COLORS",
+     "title": "WASHINGTON SPIRIT WINS 2026 NWSL COMMUNICATIONS TEAM OF THE YEAR",
      "outlet": "NWSL",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZURhY0tYc1Z6Mm50Z3JaN3VjbVZrVjJwNUhlQ0swcHpvT2tOWjJyd25LaEZsOEVmRU5YZGVtOWExR0dQelVybHhmSXZQZWxxN3NFZXVIUVpEUzZwNVByalFsT2NWSlRoVUNrc0QxTWpma3V1ZzVYU0ZyYnlGYVBiUm9NeDgySm5YaW9FUHNrTzlNNnRfQlVZ?oc=5",
-     "date": "2026-12-09T14:59:36.000Z"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOExNdzVwQmpkSnNYX0hXQ3VicGwxT3RaVlV2LXZlLXgyU1lTZWs2WlVVejBJUjgtV0paajJfdEYyUzhKaW1tUEhydGV2NTNld3poWl9TTmJzUjFLLWhLWDF1cHpDRzRvYjNhbDE5MDBoUDRtdE94N1dpTXNDMEFiT3gtc2diUmV3akQ5OGhtNFFmT0lYTzdVRXRLTXU?oc=5",
+     "date": "2026-12-10T23:36:31.000Z"
     },
     {
-     "title": "Rookie Kirsten Simms breaks PWHL record with hat trick, 2 assists as Sceptres drub Havoc 10-2",
-     "outlet": "Newsday",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHY2OGVudnVtalNZWlExS1daUTBGY0NhZkNlc25lenZOOS1nU0xtcjRkMGRqTzJwNFZxZC1pR0Jwb1hKY191cEFMeTRCSlk5NnlGc3BoNFB3TnNndkw4NlNMMGJsVHZ1MkJMaDR4ZV9zM0hTZHNjTUIycm9HbS00UmEyWQ?oc=5",
-     "date": "2026-12-09T14:50:58.000Z"
+     "title": "Brittney Griner makes WNBA free agency pitch for former teammate Sophie Cunningham",
+     "outlet": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjN3cnNQeUdwY0l1aDg1NDRpYW9taEkxdlRtR19oclZtd2Y3aWFRZlNMVGlSNG5MLVB4UThuNUVMbkxjOGs3aHA4MHh0d2QyM1p2cjNpM1ZleExKUlpZVVlQUG4ydENHVVozMXRTVnc2QklvY1NyQ2s0ZVFCMWVKYmhsenhQMFc3LW1PNEJhODNKUDczUUt2SnFpcS1tNlp5d0NZS3Mxaks1N2hGSTNTQ2Vfb2dLQ1hP?oc=5",
+     "date": "2026-12-10T23:31:30.000Z"
+    },
+    {
+     "title": "The NWSL introduced a league-changing rule last year, but most teams aren’t using it",
+     "outlet": "Deseret News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWZ4RDZtbDVXMjI0NC0wZVM3am1kUnhiX2dYLUg1VWN2WDdpZlAtTWpGcjIxaGs3ekFXMTFfUzFjMHNwVGY0amhjaGsxWVhlbUlLLTBJS1BPYWhWTEt0UHpIWDBEVEJqRURHUTJSeFhSSlo0LXJlbHRYMURodzhoaGdOaWl4aHdDMThkdEtibUY3UUZzMnFLYVhLbTVWX3JRZ19oRno2Zw?oc=5",
+     "date": "2026-12-10T22:32:27.000Z"
+    },
+    {
+     "title": "Why James Wade is a good fit as the New York Liberty's next coach",
+     "outlet": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHh0YjJ0elNQV0dKV29CQ2paX3d1ZzBkUW10b3N5X3R5OWVwVmU4R09PLWZQekNYQXVocXFlcUw0VTRwN3VFYmV3cFRfenZuUEdLRnQxNmtYblo2dU1ucGotb2xIOE1YSFFJbGZ5Yk5UQ2FZaXQ0Mm4tTmxtcTJOZjdRVDFSbWtBd3FtQw?oc=5",
+     "date": "2026-12-10T22:30:00.000Z"
+    },
+    {
+     "title": "The New York Liberty welcome James Wade back to the WNBA, hiring the former Chicago Sky head coach",
+     "outlet": "Swish Appeal",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTVltdE1CZDl3Y0Q0aGlpTUdJYkoyYU1taVNtUzliLXN2MldsUHFpdjFPSmhONjIxR0tESWN0SElXZXgzUVhFMXRRaU5vRmY1S3VnRDVMaHJEWERNdS1lbkd2cmFadjVBdk8yN1g2b1hPSFEzdGxHQmN2djh5Ni0tY2NkQk5JU2NDUHhXeUpFd1FZMjFUVWhkRzB2NHk5LUFsS0NqZTlDVVc5bTA1N05HTXdqSHZSRFlLbnpReU1PNDE1VGN3WU9BYjhzbVI0Q2Y1TmFsdmdocDNrbkZwWUxfN2dMX2U2WjVrenA0dlFiUWFFWnNueTVGVV81QUk2elhfd2c4ajhZclNQS0NyTTJsaThqWElrX2V0NTdBN21BWEU?oc=5",
+     "date": "2026-12-10T22:25:00.000Z"
     }
    ]
   },
   {
    "id": "athletes",
-   "count": 77,
-   "fresh": 19,
-   "outlets": 54,
-   "ruleMatches": 69,
-   "score": 253,
+   "count": 73,
+   "fresh": 33,
+   "outlets": 55,
+   "ruleMatches": 70,
+   "score": 271,
    "sports": [
     "baseball",
     "football",
@@ -429,50 +378,50 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
-     "title": "Baseball mega-agent Scott Boras warns against private equity amid MLB lockout: \"They're financial wolves\"",
-     "outlet": "TAG24.COM",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1lPOHVaN01JRkZ1ckVvaVFjd1JBSXJtSHQ2UklVcEZCak11RkhXMnBqQWZVeDRYbFB4c1NBbVpKUXdXMnlGbFBPSEhWX0hCZjRzWWx5XzFmZmdjWlhGbzdFVEJCLVNYSFB0U1lHa25CckZLcnFFLU5UaWhydVdfYlNYTUpCTFYwRzcxazVrdW5PYnJVNExXSXV2MC0zbHNNNVlSQUZOeVVyVVpLTXE4V1FnakRtYUlPQndkc0plMHQzZmliVG1jd1o5V2JBUnRoQUpyMDRndDkzbWZLRUE?oc=5",
-     "date": "2026-12-09T20:27:00.000Z"
+     "title": "First labor-management talks since lockout end empty-handed... MLB players' union formally rejects 154-game season and expanded postseason plan",
+     "outlet": "스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJS2tnWjZXN0RsVGtBUHNKVDN3Q3N1Q2J2UlRxSG1tZEF0dW9oaXNQYlhRTExMSjB3S0ZmVzBkZzdEV0MzcHFhbEZkcDNiZExWSXpMMWV2YmhnWnYySGJEZlM3bTNLV0hxUUw1Z2RGUTJoTF85cThHUTBB?oc=5",
+     "date": "2026-12-11T01:56:25.000Z"
     },
     {
-     "title": "San Diego firefighter union donates $5K to replace stolen Little League equipment",
-     "outlet": "NBC 7 San Diego",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXYxOVJ4M045T2ZDWC1DanZ2TWZoSlhzODBuNFJ0LWtLRy16RWJlaTdObnMwYjNxQ0JDcS1OQ2lUbVNrX1NjaUw2TnAwNVpPRFNPYlZGbzF5Z3VhaldVNV9DekdlNENTNU43VjYyMXRST3JRNmNvLWxvZkUzYTZXZ0lJakVFTG9SbV9lUEJwQ3B6VkRKUWJzYkV6NFo0bk9RdnFaako4akZpUkthbnNRNUNwaUNRdTBfSURJQUUwYUF4U2tVX2RB0gHPAUFVX3lxTE1SSTBneVAyd3c5ZzRLT3hIbi1QNlRha3BaUUgtMmk1X2lReS11MjVyaG5MLUMxSUl0ZTJMSWxkQzZETW5FSzFUdDRYZWNnQmVrUVdYbTdSRjZqYzZxRU9kMU5mRElLX0JkakJSWWxHNGw2OU1QQ042ZHBrMGU5N0loRUhqeW1MRk5xdnNjTF8tMWVYTFBzVGhVX2ZEMnRiYzNHWWIwN25jbWQyeDFRLWxUWi1YUkpPZlFQaHNVb1d1NXZxeWVINVRmdjM3c29TVQ?oc=5",
-     "date": "2026-12-09T20:10:15.000Z"
+     "title": "MLB, players union remain at salary cap impasse after first lockout meeting",
+     "outlet": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVNOTERsRzFWb29BWUkzdW5sTmJ1WEtJeFlYMjNGQkFudGtVVkVpSXdablZjUEkyeHJpeDRSeGkzV2RfRHV3NndZckg5QkhfVEdQMF9NbHYtYlhlU0xaWjlwU1RDNThWZTM3R3ZDQUZJc1d1RWR2UWc0TDcxM1V4UVdaYjI3dnhybEVaQ0NISTFfV0liQWNydk9raF9oSUFjMmFIS1BVZWhfb0JiOGJVR053?oc=5",
+     "date": "2026-12-11T00:02:00.000Z"
     },
     {
-     "title": "MLB lockout: League, players’ union to meet Thursday",
-     "outlet": "amNewYork",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NREhRWFRxT3hYNEcyWVFIVjZSUFhMZnJZTjBJRnF0dThzQXZLeU5hX2VGcEVVNWxGQXVETHRqS0s4LWZ4UGdGSkh4WVdFcU8tQmVIcWNiNEJDRXZaUTZvQkdSaElCbXBRSDdYYTRB?oc=5",
-     "date": "2026-12-09T18:26:02.000Z"
+     "title": "Brittney Griner makes WNBA free agency pitch for former teammate Sophie Cunningham",
+     "outlet": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjN3cnNQeUdwY0l1aDg1NDRpYW9taEkxdlRtR19oclZtd2Y3aWFRZlNMVGlSNG5MLVB4UThuNUVMbkxjOGs3aHA4MHh0d2QyM1p2cjNpM1ZleExKUlpZVVlQUG4ydENHVVozMXRTVnc2QklvY1NyQ2s0ZVFCMWVKYmhsenhQMFc3LW1PNEJhODNKUDczUUt2SnFpcS1tNlp5d0NZS3Mxaks1N2hGSTNTQ2Vfb2dLQ1hP?oc=5",
+     "date": "2026-12-10T23:31:30.000Z"
     },
     {
-     "title": "MLB superagent Scott Boras projects league’s media rights value will ‘quadruple’ in next deals",
+     "title": "Players Union Escalates Tension; Rejects MLB’s 'Shorter Season' Plan in First Meet Since Lockout",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwXy1abG5BZTBBOTZIUjJRV2pZNy1qWVlCQWxPb0FiS3hyN0pZa01PdTZqR3lieWduaEhKSlU3WVExY0xKZmxWM1RCYmpuOV9wX2Y0?oc=5",
+     "date": "2026-12-10T23:10:45.000Z"
+    },
+    {
+     "title": "MLB, players union meet for first time since lockout; MLBPA rejects proposal to shorten season",
      "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORVVJZ20xV1hQRzJwbFJMakRTdlN4R2ZiRFROdjFzWWVBYkxtM2x6a0U2aTRJT2V2WThXdjQ5OFVya0RTcFhvU2dRZEF2cnRFMzZXcndPdUFsd0wwbnpyODIxWkpJOTA4SnZyNEw5TEpvYVBNZWY2TkpuSm1haVp4OWIybGJkTWV0X2ZsUmloN2RZZ0E3SUlzUlRwMnVlRnRSZlE?oc=5",
-     "date": "2026-12-09T16:00:51.000Z"
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGdIVHVKRC0wT3dFLXdybjh6SUFFb3BIM280U1dVVkFsN2NPUjJacFpiUXEza2o1S1FwbHNrMTFUdkFXV0ZWZnc3LXF5VTV0MUt5c0oyejRwTHpjQ0lMTkNSYndwb2JoZU5iV2JYb1lRbDZrVXBlMGViOWtDN2NVQjQtbFUxbmhK?oc=5",
+     "date": "2026-12-10T22:00:00.000Z"
     },
     {
-     "title": "The 5 Worst Contracts in the WNBA Before 2027 Free Agency",
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG9QNVpkVWVsT0xBUFhEczNPWUVibWQ2dU5jc2p5dnhKVFRXTjJsTkVPamhSMTh4bjVsRGp3cmVtWkdDQ1V1OWFfYnhvYkJfaHlMZHRHSjg2d2lhM29GQ1Y3cTJHN0F6NDl1aUJaUmxSRGJFY05FaXQtMVVpWWtzOXRycUdIVVlZYV9haXVjeGpGdFgyTU5OMTAwYWlGOGVDUExEMnNSQzFDcm1Ia0FXaDQwVFJPaUk?oc=5",
-     "date": "2026-12-09T14:00:02.000Z"
-    },
-    {
-     "title": "MLB and players' union to resume in-person negotiations Thursday",
-     "outlet": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54MEQwRVBNR2FqMTZ0aVFMREdGZTdXT0dDMUhJcmRUV1hBdHB5bWd4eXRNeWg2MFJ2MnhjZ251UUtoZmVIWlNlQWpjM0VIR1VYLUhyQlhhdU50TmV0VUw0bVF3?oc=5",
-     "date": "2026-12-09T13:30:08.000Z"
+     "title": "MLB’s three-pronged lockout offer hits a wall with players union",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJLWW0xRXlTSFRBNVJ6LUJkdkFVYV9Sc2tfZUR1WFI4LUkwTy1qaG9CWV9zZEJqQlRpNVItM2N1YmxmR2FFYWU4OE4xdVNPLWRPRnUzSmQxR0xGdURyd3hiX1NvZnFEQzl1TEpBdVB5MUZEc1NPaHYtZmVzZXBSakJXVUhMYWFVLTBObQ?oc=5",
+     "date": "2026-12-10T21:47:18.000Z"
     }
    ]
   },
   {
    "id": "roster",
-   "count": 108,
-   "fresh": 43,
-   "outlets": 49,
-   "ruleMatches": 50,
-   "score": 218,
+   "count": 104,
+   "fresh": 49,
+   "outlets": 54,
+   "ruleMatches": 47,
+   "score": 217,
    "sports": [
     "basketball",
     "baseball",
@@ -480,101 +429,101 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
-     "title": "Pop Warner Championships Make Youth Sports Tourism Charlotte's Biggest December Draw",
-     "outlet": "Youth Sports Business Report",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnpKbTdTQ216R24zXzF1QV82OWlBVzJGbTZmSENVM0NxdXdkVXBDTG95R25lcER6a0lEUzdvUGFtTUFLLVdfelZNWFBOTTNDOTltQjNsZ2RLVWpUYXVFZDhKdWxuQ2puOUQwcGp3MWhWSFh1MW91aFZyekwyU2FwbzJKQzFuczg2TFctY2dXV19Od2JTVl9YamZn?oc=5",
-     "date": "2026-12-10T00:22:06.000Z"
+     "title": "KC Current to open 2027 Coachella Valley Invitational after bringing home NWSL Championship",
+     "outlet": "KCTV",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzBJd3lDWU5TNjc0LV9KOXBQbHVKM3dXa1R2TzVvTzRVdFdLdU8wRU55TlpGWFpPUUpTb2xjZVBBaGszZ1ozWm5DQTAxUDhlMkxkU3Q3ZUo3VE5EUmx3YXV4SXBudmtOVXBJemhUT2hSaHA1M1FiZ1NLZzZwSkxfZUx1V2hhdDVDcnZBbHM2N3ZITDBBb1k4V2gwX01Wb3pjeUpoNy1TZFN4ZHR1MC1PYzVDR2d2aWpfamZRUWVhSdIB0wFBVV95cUxOTHFmcThIX0NOVWJIVlRNNm5lME1CNDdKQno5eE1LdjhyczV0LUVlTmlDMy03TTh1ZWE4alR0aFE0LVdHOHdPZVdOTWFwS3hUeExQNWFBRUFMZjZKWmlJYW5adlZkOE9aUFp2UlVVQm9MQVMyODBqWG91azZDaVRtMW9ESkpDM0ZNTjM4a2d3ZFppTTJObFE3TjBFRko3WndEZUg4SW1KMEVfdmRoVkprejVpZ25NbnVHVWZBMERzLUtZZVRhTmtFU1N3dFc5RTR0Wkln?oc=5",
+     "date": "2026-12-11T01:24:00.000Z"
     },
     {
-     "title": "Yankees add ex-Astros skipper Joe Espada to front office",
-     "outlet": "Field Level Media",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOW1kZDUxRFViTHpHamQyWENyNEF6blV2TjJtYy04Q3BTVzBZVVlTZWZKX0ZETklCb3I5WG5Jb2lyX1dFZmVmUkVZclJQQjZCNk1pUkpZUkNxS21FOVo5YXpnVV9YRnpVYkZxMk1FOHNWUmZwS0tGX2loSGtJbWJ5YkJ6aHR3d1Z5LWVyN1d5cG4zTk0?oc=5",
-     "date": "2026-12-09T22:28:11.000Z"
+     "title": "The Founder of Signature Athletics Is Rebuilding Youth Sports From the Ground Up, Starting With the Uniform Order",
+     "outlet": "Grit Daily News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00R2ZldXloX1ZHMXVxV0ktZnRBU1VJZGNaeDNuYlAzbk9idGkyZ1BHS25Vb3gzQ3FOUHhnSnRxUWd5VVlidDBhQXllekw4UWhPaWZSOXBZRTJlcjJIU2ZtRjgySk5pY3k1RHpYa2Z6QVl6aFJZaWc?oc=5",
+     "date": "2026-12-10T23:14:56.000Z"
     },
     {
-     "title": "Ohio State QB Tavien St. Clair plans to enter transfer portal",
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWFqUk1HcHdDOUJaVWVSa3NxckJWUjhINTltWDhCazQzUk1IZFdpbHl2bEVOQnFZZThVTlRsU3lNLXhKM1hmLVNEZ0pFSk5UXzNyT3RVQVNtOW1lY2ppZGQtMGVoOFZLOVlVeXl2MVV2QlY1enVFR0VTZGtybVpwQ0thenk4OElTYlNKemNobXhYRV96ZnM2MlQwLWs4YXJuYUlxdWYxNXZVWHBFQlgxV3lHSDMwdw?oc=5",
-     "date": "2026-12-09T21:25:00.000Z"
+     "title": "Protect College Sports Act Fails in House Ahead of New Congress",
+     "outlet": "Front Office Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGswaUF6MlZDWTNlMENoaXhfUE9leWlIX2VkT2RURUJhOWJCSnFnak9ObzFBT2dBdjRnaUF3YmFVQzhqWlpCLTZLTlAtcDBtUzlZeFA5c2VFN1VBUGlLT2Y1TElXdG13d3JIcXBQOG8tLUp1VmZwMzhyRE5lU1dYOU5kdlhfREtXOWRVWG5qYUVzYXRYOE9KSEJueTJiVUFvRWc?oc=5",
+     "date": "2026-12-10T21:57:57.000Z"
     },
     {
-     "title": "Ohio State QB Tavien St. Clair plans to enter NCAA transfer portal",
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeW13NGR3dUY2OWZXUEEzODY5TTdUVlBpYWJBdWo3M0lrTmNKNzQyYkdCVWdzTVY2OEV3aElPZHlUaVNmc3FvNUI2MFYtVVJYVzBGZGFBeU9zazJwa1RJUmZrZjVTdS1NVU14Z0xMZUxaZ012SnJnN1dpTWU2TW1zVTkzNUpYai1rbU9Z?oc=5",
-     "date": "2026-12-09T21:06:57.000Z"
+     "title": "Liberty hire former WNBA champion James Wade in coaching stunner",
+     "outlet": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONEdIaUthX2pxZVV2MGVGUkVqRkhtbWVXbkpXWnk2MThaQVZzS3R1allwY1VpWkJuOVJtOWRnOHBYRmdhZUtmV3QxRGM3Q29DM2FtVUhyRXBOZ1JnRkNnT19xT2VpZlR0aE1SaXdIMGRlRXIxNHZPWm1WWWFiN29mV2paeGZva1ZMdHc?oc=5",
+     "date": "2026-12-10T21:38:59.000Z"
     },
     {
-     "title": "NBA Trade Idea Gives Warriors A ‘Plot Twist’ Target From Bucks",
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQXpqcXZkOXNjYnNEdGRldGoyOFFzVDVaQzRvVVJkNkJWMFN5bjh3S29KdjNTTjlEZnB2a2R0OThGYkdxVXJWVmgtOXR1RjVmdVc2UkNsVlhiemtpR2dTLTBONGhoUWdQMTJaNk1TVjF5REZ6RUJXT0J4endPZU9CRXdJVDBWWV9yUEE?oc=5",
-     "date": "2026-12-09T19:05:22.000Z"
+     "title": "MLBPA Rejects MLB Proposal For Shorter Season, Expanded Playoffs",
+     "outlet": "MLB Trade Rumors",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYi1LOC1qVXNnaWN4bnZOWjlmRVZCTFdORjZyY1dvOHBfYXlkZnc0czVzWnoxY2tsNVQ5ci1oNzNfQXpOcGZEZ0h4RnNXOTFRVGRkTEhReEQ0NkxjYmtVWHNoRUYzZXp5MS1SSG84YXlsUUd6UnN4OWRtRTY4eXN4SV9IYWdvTWxhSTk2RFYyeGg3Nkw4ZGRUNExINTAzVTRtQ0FGa2lEY0tqanc?oc=5",
+     "date": "2026-12-10T20:45:02.000Z"
     },
     {
-     "title": "NBA Trade Season Unofficially Opens",
-     "outlet": "Spotrac",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TN1NOT1E5aVY0YnVhVjVVcGlSNXI2VVJsbmhFa3lCa2RVRkE4b2VDblZQYjJQWXk1UElXQVJpblNXR3NmSENXdEZ2Z21RcWhtUjFWUW4xM3FOZUhXTXBMNktFWTdWc0VwNmpSczgzeU9RSmlsNVFTQkdiX28tbDQ?oc=5",
-     "date": "2026-12-09T19:02:47.000Z"
+     "title": "Six St. Cloud State Women’s Hockey Alumnae Named to PWHL Opening Day Rosters Ahead of 2026-27 Season",
+     "outlet": "St. Cloud State University Athletics",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHF2RGJFXzMwaV9nRjdicDMxdkFrS0h6d3BIaVhrc01qRk5pMVVhTUpmbnVtY2RkTWY0ZWpNSVFuYmJLczhKMkNlclVqVlAyaWtQeVZNb3RsdDRQZ2kxcUlYb0xaQ0d0RXY5Z3BIOUpKTHM0RTZTWGFFU21UTDREVWRVWkxCSHQxX3A3bXkwZmY4QXA1Z3VDSTlteDlhYzdSMEphOE1Lbno0S2RYSHV2ck1kYl9pUW9zWkhiOHBTSHJPXzh3MHY0cUV1LTJBbHJ0bnh6VFd3dlhVNzhrZzZIaTc3XzBLaU0?oc=5",
+     "date": "2026-12-10T20:35:30.000Z"
     }
    ]
   },
   {
-   "id": "sponsorship",
-   "count": 45,
-   "fresh": 12,
-   "outlets": 39,
-   "ruleMatches": 41,
-   "score": 155,
+   "id": "media",
+   "count": 75,
+   "fresh": 30,
+   "outlets": 37,
+   "ruleMatches": 54,
+   "score": 211,
    "sports": [
-    "cricket",
-    "chess",
-    "football"
+    "football",
+    "baseball",
+    "basketball"
    ],
    "headlines": [
     {
-     "title": "EXCLUSIVE: The Onion Unveils First Holiday Bowl Commercial Taking Aim at Sports Betting",
-     "outlet": "Inc.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFVvZW5Qa3o3UTN2SWc2VllPTER0cDA1MFFGalNHQjZiTFBuTWV6R2pDV3pEVlJvcDBHU2Q3aWNnX3lqX19xRGdBckduTWFxM3c1bm92WjI0MVptU3JwRXBxdTlNeFpxQl8zbTZvMFNPVEppVXlubmk4SGJCMnNoZDQxc2stMW5nNUJMZnNYWUlKNldaakpMRlh0SjZHV2xTWTVybWYwYThTMkNnN1lhRFVRZmM1b0dZc3JLV3BrM3Fndw?oc=5",
-     "date": "2026-12-09T20:25:51.000Z"
+     "title": "News: Fox, ESPN, NBCUniversal and more",
+     "outlet": "Sports Media Watch",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb093WGdyd3ZDZE9SSnFiLWpDZms0SS1zdTctS2lYZ3Y1NDBMSGtVQzJISE5iMFR1aEpPVDlpODFTR0Nrdkt0czh3QzBXS0JYeDNRTnNBZnZsLTNoWmstN0pDY09LemE2ZVltZXlCUUR5MktOYjV6NlFTTGhXNkNOQ0I0aHdtM29DZ2JjN1NreW9uRGYwc0tfU0g2U0NkTmN6NUZFZ1V6OWdpR3pRbkNvMw?oc=5",
+     "date": "2026-12-10T21:15:19.000Z"
     },
     {
-     "title": "Massachusetts: Gaming regulator fights sports betting abuse in partnership with NCAA, IC360",
-     "outlet": "CDC Gaming",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR2hrRE0xeDNqMV9Xd3Z0eVRiZDBpZWZvNVpsQlVqYXk3TzlLdnhuYTBhR2FTek5rVGphNTdwdkJTRFV5RjBXVUFURHhHNDdCOGdiQU5jbU1TcmVTa0Z5dVVCRzc2M2lhOGFCR0hjUl93WWdaUzA5Y2lQbmluN2s4ZUtnTEIzc2pBUll3TzBXeDNoWDJ1T2hpS3ZLSVBSX29nU3VLaGNjZDFqWV8yQUR6d0dn?oc=5",
-     "date": "2026-12-09T16:40:26.000Z"
+     "title": "USA Field Hockey Announces Pathway for National Technical Officials Ahead of LA28",
+     "outlet": "USA Field Hockey",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeUZJemo3ckxRWklXTnZyd2RMMEd3MDNNNUE2Z2tPTU9pbkxyWm1RdFExNDBBT3FtelhVMnZrSjl0SVlBVTF2X3JSVGJUMTBQdkxwaVlaZHd5SktJa0pxd245VUROb1NzVExyTVU5RmhBdWRTdW1lcHQtZlhTNmZFSXJuXzhtNWtVZndlX2h2cE5uTzRhQUVpUXc5WlR0Njl2ek0wdW0wSXF5eU1HaU5GekM0WHNoYThFNVRPS3BIUFp1ZVlsaXNhVnFjS0xSSUE?oc=5",
+     "date": "2026-12-10T19:03:03.000Z"
     },
     {
-     "title": "Major advertising study puts Germany’s sports betting rules under scrutiny",
-     "outlet": "iGaming Business",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOFdsLXN1dWxjdzNfMVgtRW5xWXhIaWFacjFtVEcyZVZVSldHOGU5bVFza05xaXM0Sm5kVFZFQmNoeHgzSlpmUjUzZjE5R1NIVERENFFkVE1mcHM1N2tabnhVeGJjaHMteTRSTXY2Umk3WVZnOWlHa2E4M3dINGVmYjUwU2pOVGJsaHJDVjctdkRNSWZmQUhzeEFiclFpYWRSWVpWYnJJNWJRaXZ1cmR6cC1tWkxHR2tQ?oc=5",
-     "date": "2026-12-09T12:10:18.000Z"
+     "title": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
+     "outlet": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXZFWC1kR3VsSzBHN0RmWUhudVMzR1VEWjVYVXJvWWFaOU5VSTZkb3hLSm9Ya3djMm9OQkNzeS14UVpPMklJOUVtTUtzeF9DNzF6MUpfaXA2QlgyNzk5cGRFZDZJZVdwWGhNRzhpaTRrRC00OHJJRy11SVFLRzRmZXBlMVp6eEs1WlhvUDA3eXg3dmVjZXRaRG10bFU3aFFOVV9LanBHQ05kX3pEanRaVzcxaw?oc=5",
+     "date": "2026-12-10T15:13:40.000Z"
     },
     {
-     "title": "Mayo Sports Partnership celebrates 21 years of growth and inclusion",
-     "outlet": "The Mayo News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0VBMlJBdHE3R0owbkt6enl2Si1iVF9MN0FNT0pVYTVNNFdfQWZKc1BPZ2xhcUEyUDktSGlCelh2bm5aWHAzNEg4QnNlWGVFbEJZS1FtampPQk5jU3BKLXdjNEN3TmRxYmYxa0RJR21GZVRSMmZOdVdiLW1GUTRmODFETFd0X1hXZFBoODY2eUxZa2tsZnRhcHl1VTA4X3l3UzQ1ZHp6cw?oc=5",
-     "date": "2026-12-09T11:00:00.000Z"
+     "title": "Man United announce exciting pre-season plans to face European giants in gigantic new stadium",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZMSFBkc3VZUFBsaENackQyTUNHWGt1aTRYbTFQT0dSNm1VQ3RIS0xjWTFwNmtfZURUSjdzQ0ZSNl9NQkJ6ZUJwY0tnY010YVJzaEhmc0doU29mY29xeXdKZDNlRkRVVUFraHhuY3NhNXhDQWxtUkFQMUVnZFlVdTVZbU81Y29kd3FuZ043THQ5UQ?oc=5",
+     "date": "2026-12-10T12:30:00.000Z"
     },
     {
-     "title": "Emirates signs eight-year sponsorship deal with New Zealand Rugby",
-     "outlet": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZWI4aTdmN3RvYUdPd3NiNnZGaXdnd09VVm42ZTFjSHJDUjdydzBjcDZ3MXZXcVNDWG9qRkRlMHF4NU03c3FrSmdmQnQ4NTRPcElZTjlKQkVtTnU3eFJRSld0Tm0yVXphOElFUDJqMU15Q1F3ZHdBd09abjB1Wm9UMXg5Rk5PajIwMktvV25tYXFMZ0lOYWdNS3QzUzdabkp2cVY3enFqZXpoQk10by1B0gHCAUFVX3lxTE9VX2t2c0NzRUlZRFFjT0cwSzVLb0ZET05WRHFSUXJIVm5RM2plNjJiSFFHRm96TkhlZlBneDV0c19Qa2Nha0otbHlFNzR2M0htQmMweEpCWHBHWHdOU1FCRUU3V2hNbGdwd0hOY0tfdVZuS0JiY0JsN1ZPTnc3aEZJM0lFdGNLN01YcjZxQUhKdFJ6OEVXUndXOWtEaGNhQmVFSkVRTlU1ZGZiVGNoQlBMNlJuek5OX1puR0MzTE5jb1h3?oc=5",
-     "date": "2026-12-09T08:42:38.000Z"
+     "title": "News: ESPN-NFLN studio, Phillies RSN, PGA Tour and more",
+     "outlet": "Sports Media Watch",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEZiTVZQcmFvYXlGSWV2d1VfNGpiU2ZYaGI0cFFXc1NCNFozSEJWV0NnX01qc1dQS09ZRjcwNXZ3b0tKRTBTZVVOaXc0U2JxWW9WWldGUXVPSzBkcVFwemlvOWpaQThyUlEtdGRXYWZsT2V2TFlZczZnNTZLZm9VcUc0YkFfa0lTdlk2ME9MVnFZSkhU?oc=5",
+     "date": "2026-12-10T06:03:44.000Z"
     },
     {
-     "title": "New Zealand Rugby lands major Emirates sponsorship deal",
-     "outlet": "The South African",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0lPMExFZ2lUS2JtNDRWZ1BBcm8tT3ZaVEdhalA2NkpCczJmYjFzSVIxYWJVZmJxcWVMU1dqNGplcVZMVEJ1ejJtNGQ1X01Yak9KTzhyM0Y1SHhzU2c2VGRGdzV6UmJKQU9VSHV2cFpYOV9yRDJRQWF1T3phWlNXWFZPemhjcWdEOXJQMnk5bjZFUkUtNkEzVXIxUGN4b3QtMUE?oc=5",
-     "date": "2026-12-09T07:35:47.000Z"
+     "title": "Opinion: Does every sport need a broadcaster?",
+     "outlet": "https://www.manifest-media.in/",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQem9BMUFqYXl5X3RNeG1lM1FIU3J2SW5DN1N1ZU45aXMyUDl1bGp2eVlGZlktV1d2NnhmRC1KLUpKWGRpXzF4Mm9taEwtSFNrQVV4cFE1b0ppU0o2Rkk1U2tfS0pia2sxQ0pVSDVWY3hkTkY5ZHJWYUVFYjNUTi1kWXJsdUJ1Zms5VmtvWVNsa2NqdlFvek44cjcydWpWWHd1LWRrbg?oc=5",
+     "date": "2026-12-10T04:46:00.000Z"
     }
    ]
   },
   {
    "id": "leagues",
    "count": 55,
-   "fresh": 17,
-   "outlets": 45,
-   "ruleMatches": 37,
-   "score": 151,
+   "fresh": 22,
+   "outlets": 41,
+   "ruleMatches": 39,
+   "score": 160,
    "sports": [
     "football",
     "soccer",
@@ -582,158 +531,278 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
-     "title": "Saudi Pro League changes approved that could have major impact on transfer market",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWpGeUExWlZ2dzJKLWZZX1VVdU1VcHB6YV9udEQxUl9qQTF6SWRPczl2Ty1COGJfeGUxWFpHeGhwZ29uOThHakVFS093aEsyNmlDRWo2eXFMNkJPdHRjOTU3N0RyR0R5c0xTTmhxZzlPVi1BUy11S3hlaF95RmtOY3ZweHFBYThNSlc0eVZuQjlBSWJiWUdIZUtuRjhxLWt1?oc=5",
-     "date": "2026-12-09T18:31:12.000Z"
+     "title": "The NWSL introduced a league-changing rule last year, but most teams aren’t using it",
+     "outlet": "Deseret News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWZ4RDZtbDVXMjI0NC0wZVM3am1kUnhiX2dYLUg1VWN2WDdpZlAtTWpGcjIxaGs3ekFXMTFfUzFjMHNwVGY0amhjaGsxWVhlbUlLLTBJS1BPYWhWTEt0UHpIWDBEVEJqRURHUTJSeFhSSlo0LXJlbHRYMURodzhoaGdOaWl4aHdDMThkdEtibUY3UUZzMnFLYVhLbTVWX3JRZ19oRno2Zw?oc=5",
+     "date": "2026-12-10T22:32:27.000Z"
     },
     {
-     "title": "Fresh NRL-Super League deal detail emerges as announcement looms",
-     "outlet": "Love Rugby League",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjlLc3QwRDNmQS1FSVhqQjUxZDhCZndOYWNHYU5BWnFNbkxBelBCd2tqWkN1QUM5cTF2UW40MzhTeVNIS1llNnVZd05QY3NtMXNqMmdiMUxvQWU0SWFqN0hjdDdyUGRVQ3BDUjJFNk9WVnp5c3RETEZmbTJOZ0NpMUtBMFMtVWdJVTZZcV9WN21lMHdVM3R0R19JQXduRFB6TFRz?oc=5",
-     "date": "2026-12-09T17:58:34.000Z"
+     "title": "Group gets $15,000 grant to start youth sports leagues",
+     "outlet": "WWNY",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVNwQ3plVEVfVU1IbW9sQXBaaEVxam0tT3dLRHJMRnNGRE5CNkVrcFhwVzJfRi1VUWUxSnJISHB1alUxSEZidFlIdTNSdGJJeGN4a1pZZ0pVeUxYYlhRclBjQUpNLWVCNGlvSzJST0p4OWpVME41Ry1xSmZ0WDF4M19zTkdRTXB1MklucA?oc=5",
+     "date": "2026-12-10T21:39:00.000Z"
     },
     {
-     "title": "Little League® Remembers Former World Series Umpire, Marty Jones",
-     "outlet": "Little League",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2VybjY1SEpacWtjQ2hEN2UwMU9NUU1pbEx5SGhONHNoY1lFNlk5NXdlVUhULWJCWVVBWDhwQ0lVNFlpLXFYRzNaT0ZBakxhZmV0NFVXaHFibVZTZ1J1ejJXcGRpV0tTc1paWkFzcndQOHdxNDFNaG8yV3ZpNzJ4OGY4dS1JZG5FbFdONDRtZ0Rnclc2VkJYRWFGUFI3UQ?oc=5",
-     "date": "2026-12-09T16:17:01.000Z"
+     "title": "The Saudi Pro League Rule Change That Could Dramatically Disrupt the Transfer Window",
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnNJSTlyWHllTFFFS0k4MWo4MEVXVDFXRGNCWFVoSU1jVzhKYjRfSWtzT0p5Uk90T3EyNFZvLW41dnF0ck55anVvamx4NnhIMWlZSV9kTGw0eVM5d19WVDNsMkRyX0VkNnE5U2tMY2xrUFVmTHRRc1lzbm1janVBaVFxMFQ?oc=5",
+     "date": "2026-12-10T21:30:50.000Z"
     },
     {
-     "title": "Cristiano Ronaldo could benefit from Saudi Pro League’s new foreign players quota only with long-term Al Na...",
-     "outlet": "Bolavip US",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNGxNNTZEWVl2WU94andCR1J3T2xvaTJhLWczUU9mSmFSWmZJZktJbWFRd3BqeUFIblA1MkdvU0otdUQxM3hCQlF3SDZ3VTZFNElUdjNnSXdHVnhTR08yUzFlYWpnellYa2hPYnFYU1dOYTZTSTVld2daTGI0MkJIZUZwSG1WR2dfemJiRUdJVV9wbzVNcjRxNV9JZU1xb0RScm5FRVZGWTBaWF8xM1R5eXA3a25mUHBXb0NXa21xYWpNNWJ6elI4Vlc1dTFQd2ltbEtWTE1WZUVxU2FjYnFydXJDdElrX0VW0gHoAUFVX3lxTE00bE01NkRZWXZZT3hqd0JHUndPbG9pMmEtZzNRT2ZKYVJaZklmS0ltYVF3cGp5QUhuUDUyR29TSi11RDEzeEJCUXdINndVNkU0SVR2M2dJd0dWeFNHTzJTMWVhamd6WVhraE9icVhTV05hNlNJNWV3Z1pMYjQyQkhlRnBIbVZHZ196YmJFR0lVX3BvNU1yNHE1X0llTXFvRFJybkVFVkZZMFpYXzEzVHl5cDdrbmZQcFdvQ1drbXFhak01Ynp6UjhWVzV1MVB3aW1sS1ZMTVZlRXFTYWNicXJ1ckN0SWtfRVY?oc=5",
-     "date": "2026-12-09T16:14:17.000Z"
+     "title": "Players reject MLB’s proposal to shorten season in first meeting since lockout",
+     "outlet": "WDHN",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPal80YjJwNWttQWw2NXlKUHhPTUZxSXNaSGpBd0J5eVBsS2EzVlBkSmRSSTlIaW91elpxWXF3NldEQ3ZHUjd0cEpqZ05zYURGSnMwdFdiNGF0LVBxQW4wOVhUX09YOXd1M2QyU2VrSkVYUUxjZmEzd3ZvVWMwZS1OUEFmNS1BVEpVNm5UWEQ1SnNUZTVSUUNtZHRSenpIa1FNQVNmSTdaNXV4NXluNHc?oc=5",
+     "date": "2026-12-10T21:14:44.000Z"
     },
     {
-     "title": "Saudi Pro League approves major rule changes from 2028-29 ft. foreign player quota increase & more",
-     "outlet": "Khel Now",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTBCVVQ2MDQxd1d6OFFqX3I5Wjg1TUVyeUJfZzBNR092bUFKcUtWamhoTHJLbGpNOXlFMXpsT2hvTzZiWGxnM0JQN2tyaEhPaEZ2OXl1TFgtNDBvd2t1UXlSbzRZeDR1WjhWb0Y3VUZYNG5LRUtNOV9xa1RLblZ4X3NGamNSSVBQ?oc=5",
-     "date": "2026-12-09T16:11:00.000Z"
+     "title": "2027 WNBA schedule to be released Dec. 14",
+     "outlet": "WTHR",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONXB6cEFaby1JRUo4dmJUdVRKMG1EUTJzZlhzaEwzTmhCYzZJNkFGaGFZWWFBV1ItWUl0VEctdG8ydWpDeDk3STZ5SEl4OFZTTVExRXZ5bW5PZDlIU2NlbjlxVHlESHJlbkUxbG1vSnROemZzb190dGV0SG4tRTF1TFRiOS1xRUl5RDFiT3JfT1dsYWd6bmo2dGRpSzBoSDdaZG5jMUtLVWNnX3dHZHozS3JublFiQUo3ZTcyZGZtNU5GQQ?oc=5",
+     "date": "2026-12-10T20:14:55.000Z"
     },
     {
-     "title": "House Rules Panel Takes Up College Sports Bill",
-     "outlet": "Legis1",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PU2pPQmlPN0NqSi0xbmlfNWFsd09tdEJJZ3U0dWYxY0E0ZGJ3d2Nldk4wYkVYVjB5QzBVVWR2bG9yS0tDRlVvUGdydW11dldNdlE4eFVWVjRkTE1oenY1UmtYMHhZbE1XN1J1emkwT09tVmhGSXlj?oc=5",
-     "date": "2026-12-09T15:15:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "health",
-   "count": 43,
-   "fresh": 11,
-   "outlets": 38,
-   "ruleMatches": 33,
-   "score": 129,
-   "sports": [
-    "olympic",
-    "hockey",
-    "basketball"
-   ],
-   "headlines": [
-    {
-     "title": "Ilona Maher targets LA28 Olympics after season-ending hamstring injury: “The goal remains the same”",
-     "outlet": "Olympics",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbklBM3E0N0Jkb0JaNkdvbUhacmNGQWM2enF2emdwNkdxdThnQnFza1pTWHY4NXRwUnpVUmpVSzI0c2tmNGc4WDVESVJTYlZZMWRVVGFJQThTc2NDaWh1eUJ2anBfSFlubGlOOVdZMzBtU1Voa1FyYnF6Qkc4V19VaUZ2Y0xncERHdlZWTE4zMzBtazU5VnZNT0JR?oc=5",
-     "date": "2026-12-09T11:37:00.000Z"
-    },
-    {
-     "title": "Youth sports injuries skyrocketing as need to succeed reaches fever pitch. ‘We’re crucifying these kids.’",
-     "outlet": "NJ.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV21zcXJsZG9WRFF1ZVE5cjh5RWRkZ2NmazNRRnI0OGtRaUw5QWF6ckRjOTQ3R3haMTlYdlA1blRyVWZGYWd3clFQWEJLbFkzNXktOVdrdzBIUm9hdGV0VGJZd3UtT05WZ3MxT2ROV3hKUUMwNVFQSHdNcFNaSi1HQldiaVkxMzVHeVo5VGx1RDMzY1JmMVZGVHdIYXBQcmNHZUdlbm94TWpjb3h6WkZDNW5QQ3cxMnJpREl1SF9vMno4RTlUMjhIcVMteWhKdzNsczFZaC1PYw?oc=5",
-     "date": "2026-12-09T11:00:00.000Z"
-    },
-    {
-     "title": "Board-certified pediatric physician discusses head injury prevention in youth sports",
-     "outlet": "KBTX News 3",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTERRbjVkMGc3MkVUXzg2S3hqYmVqS2lPVmVXQi1SeDhSQ2FrYU9aTGFYLVd4bFFiUUtEYl9aM1k1anZXcFhuSnUtck54cDFpeFlBSTZ5c2twdzZHdm42LXhVNnlEb293N2Vkdm9vaTF2OFFDWk1XaVgwUkQydVJBSklNS203aGN5dTlzQVRpRkYxMTZ3X01YVU1rRVZLaUUwbDZtRTJYTGZrZTd4WGZ3SXp0U0PSAcgBQVVfeXFMTl9yOG11enZaUU40akQ1dVJOTlhDTDlWZW5rZlFsWXBERFhGVDBhN3RZV1Nja0ZqZ09taVFKcTloV185aC02Zk9PNnB3c0plS0c0R3hMUlVPQ3pTMExyYjZaY09XSFM0MHlfUmFLOU41QkFYM2J1d1dXU25ncEUwNnFfb25VTlVTQlNkbERDZk1Lb08ydkNRNS15RjhNeFZBd3dYWUlyQ3VCNFR4dF9FdHpvVEpYV2hPN1BJUWFVZU5Qd3B1T2hxcU0?oc=5",
-     "date": "2026-12-09T03:41:00.000Z"
-    },
-    {
-     "title": "Latest Round Of Call-Ups & Injuries Test Devils & Their Win Streak",
-     "outlet": "The Hockey News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUE5MdjJxZXpxZTFfNkVOM2NiOERVclFaZmlHX05nbHFyVVlFOU9aXzYzWkpMSlZoWWdMQXlYdzJiR2Z3UGt2X1BlM0ZTeEUxN0d6TEJGNDZxNG5GamgyOWtZckVhOXFIMHZsdDBsUjI3cnB1NkpuQlZER0hzVHlwajVMclJ4cVMxOWQ4YlhvM3FNZHJsdG5fTFd4V1AwbDZuTE1jM2hHTDVDYWFxaXZBbVdDME9uMFdWNHQxVm9SYw?oc=5",
-     "date": "2026-12-09T01:53:55.000Z"
-    },
-    {
-     "title": "Khelo India National Conclave for Sports Academies to be held in New Delhi on December 8",
-     "outlet": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXFkNmxycmRDWlhQOFExejBWeXlVQ29kLWRuV1RHNnhaWWFwRnRBc0Jad3lVelViZTAtQVV6SldvNDZDb0lKOVNJTHg5VXlOZVh4WTB5OXFyaG10bC1XUmQ3Zkp2Ty1WbGtjWHdBSmZ2eEZxSHRxTDluQm0tV2prd283UnJDODlTQWtCSTNtT3V1SXJCMlFYdTJSN2FSZ25MSFhhRng3Yk1Bck8zZUEtbTF4V3E?oc=5",
-     "date": "2026-12-08T18:32:07.000Z"
-    },
-    {
-     "title": "Special Olympics and Lions Clubs International Foundation Mark 25 Years of Advancing Health, Sport and Inclusion Worldwide",
-     "outlet": "Special Olympics",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbm9weDVVU09IU1ZLbVNSMEVzSzZ6MzhqN3MtMkxhYmtsVENQY1dweFBHZTI1ZnVDc0NUN2xDRlVkRXZQellWd2s0YUNyUVBkTzZiXzh2akZ3OVlvYUExTEJ1d21QdExrZjZlSndTOGVKT2VLdkZGblVfbm1CRE5uX0dwaEphVUlpWm03XzlUS19ybDZiMm14RlA2WFZ5RVhuSmxaYlBUTzRZVkU3YnZDZnB1M01YTjFtNnpmVmpuRXJoY1NnS1FjYXI3ME5pS2NXX05CdzJDVTBOUjFHekVUdGJYTGt3VU81UFJheVlhcDNkeEI5MDZNbFBDQnhPM1c2bWRBSA?oc=5",
-     "date": "2026-12-08T17:18:35.000Z"
+     "title": "Players union rejects 154-game schedule proposal during MLB lockout discussions",
+     "outlet": "The Atlanta Journal-Constitution",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGNzNC1odXFBelJjakpOcTZYU0ZYWF9TY05zcHRrc0Rid3dsQTJFVW56SVN3Ul9VcFF1YjZDZEZDbXJ2VWQwdUg5RlJkQ3J2Ymh1UFRuT0hrYUxXYnBMT2tidGNXa2R5Vno1NzRwUUQ5S3VzMEx4SDZsOWlOM01KN2IzTi1wZw?oc=5",
+     "date": "2026-12-10T19:50:44.000Z"
     }
    ]
   },
   {
    "id": "ticketing",
-   "count": 36,
-   "fresh": 13,
-   "outlets": 26,
-   "ruleMatches": 34,
-   "score": 128,
+   "count": 40,
+   "fresh": 14,
+   "outlets": 30,
+   "ruleMatches": 39,
+   "score": 146,
    "sports": [
     "football",
-    "soccer",
-    "olympic"
+    "motorsports",
+    "soccer"
    ],
    "headlines": [
     {
-     "title": "Opinion | How Trump and the NCAA plan to sell out college athletes",
-     "outlet": "The Washington Post",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXRpSFMwbGdwZE1qUWRvY2RsRGZWbjR2RkEtWjI2eEQ1dTMwUkl6aGxUbmMzTGZqbTRTVDZjZ3pCTm80YjM1dlh6SVZReXFBdjY0UlpuUUlfb1NHcEdweUJhYkJKekVpWG8yWFBvR0tIckg3QzFqWVJnN3Z3Y1VHbDBRa29VX09DdF9sVnZiZjd5c0RLblVYZGxCSGZuSXNWUjJ4V1p1UXhJM29oWWRURWFwSnVBazJQTkpMNmhn?oc=5",
-     "date": "2026-12-09T20:30:00.000Z"
+     "title": "TCU Football Keeps Ticket Prices Flat and Brings Back Jersey Spikes for 2027",
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXVBMHZqUHJqRS11NlhZWmZ1MG9sNENHcTJzdGJyRWVZeUhHV2dFN2o5VGNDYUR4Y3V6RzVjVldZV3hhYUFiUU5tRHlnUHU0aWxaaWhNTW9ER3l6b2pYTHFRblRiNHg2NXFhLW41YWtlQkV2TkxleXJFU2dLWUt4R0EwTXBVa24tTlBUeWNTTlpLOEpERmtIV0JR?oc=5",
+     "date": "2026-12-10T23:45:00.000Z"
     },
     {
-     "title": "Bills Fans Raise Concerns of Ticket Affordability at New Highmark Stadium",
-     "outlet": "TicketNews",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEd4UkZjcE5sV09SNFhNTG1DQVRkRmpKajhJdUVFbnNRR1U5cXdIRTZ1M0FIWkFKMzFxOHhGbjdhN21ieF9VbkJFUXBzY0o5NDhPOS1zbGFEWHNVSUtFcEVpZF8wT0NQUnVtRXd6V211ODhSVjhJbHZjbEQ4ODlENmRjWDZLTUk1cVdGN0ViQy1mMmJBZW9nZDZB?oc=5",
-     "date": "2026-12-09T20:10:48.000Z"
+     "title": "Fans Aren’t Happy About Ella Langley’s 2027 ‘Dandelion’ Tour Pre-Sale Ticket Prices",
+     "outlet": "Holler Country",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmwwS3hyQVNIbktyeUZjRlNHZ2NmTzc5amJSdmdabVBoZE9nSlhEZXBNaHk1VF9FaGhYbFFKejFLc0NqQlFzWHc0cGNpMUp6a194QlZkRTdKRmZTM0lJZFloWVFPdE1FTVp3QTUwMkhpNzZrNnd2bDdxMGpUT1VXZGZHcnVzUTZrOG5vU1JESW9HcFUtQU9zYTZXdEF3VFBUVFVOMGp4TktTdG43ajBaYW1GN3RXWHM?oc=5",
+     "date": "2026-12-10T22:36:00.000Z"
     },
     {
-     "title": "Indiana and BYU Set Ticket Prices for Playoff Opener",
+     "title": "As NHL Trade Rumors Continue To Circulate, Dmitri Voronkov's Performances Earn Him A Seat In The Blue Jackets' Press Box",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzFTZ2RoRklsd2JMT0ZGM3YyY3lIZ3JMSzVoczBZamo1UTZNTFA2T3BreVNuWWo4OXk3cE5xR2Znb2t3VkFFbFVsVTZDT0ZsXzI4a3V2X2dDY2FhYUNCcWRpN1BtdUU3dG9sZm1XM1BBamhHVTFDZ2VqMmRNbmRxdlpfX0NfaDBFVDlTaTdKb3czNHZT?oc=5",
+     "date": "2026-12-10T20:19:01.000Z"
+    },
+    {
+     "title": "Ella Langley Fans Criticize Tour Ticket Prices Near 500 Dollars",
+     "outlet": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15cndQaTJDcG9tN0Z4MmFqaF82UFdQUmJaRl9yeDR2ZDIzWDZXeFVvQmE5aVJFbkZhQU5yYjR6Z3llX1JwMXNrTnpQT1JkNGpnSUtiMVpaWjNBQk4zTFZOY3owRW8?oc=5",
+     "date": "2026-12-10T18:38:00.000Z"
+    },
+    {
+     "title": "Ella Langley Fans Criticize High 2027 Tour Ticket Prices",
      "outlet": "Peradaban.id",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rbE02TVRCWGN2UGtWY1FUMDd0WXd2OHdWelNJbWZCOUtaOEV6T1drVXVlLXR5UUNUVzRFMFk0QTlrREsyaTJYaTJiU19pNTJ3MVpuRU5fQWVSeGZ5djJVUg?oc=5",
-     "date": "2026-12-09T18:57:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05UlhnNXB5VUNGNzV1bTYtbXQyaFNSYnoxbjlkamRJNWt6YzBfMU5YejNkVkNyUFVOelFiM1htQ2tFOUFpZDJEYW54SUc0OV9vNlJQUi1DRWdYMDhWaEwxM0xfbERvUQ?oc=5",
+     "date": "2026-12-10T18:35:00.000Z"
     },
     {
-     "title": "L.A. wants judge to demand Olympics organizing group LA28 release financial records",
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT3UwLUhlTEozQWFTbE0wN2RTRVI5Q0FpREExbi16Y1FjRk1xbjUyUFZ4UVFiSEViN2J5VG84bXdZOE93U1k4aVEzWFZLdGpERl9YeWdzMENPdlVOSDN6dzRwRzdDeWVnZlZPc3hCYl9vbC1oaTIwWEdBUDFjOEpMRkZiOFV5QzVrSzR1NWZQMXM0N2M?oc=5",
-     "date": "2026-12-09T17:53:44.000Z"
+     "title": "$480 Nosebleeds: Ella Langley Fans Slam Ticket Prices as Tour Goes on Sale",
+     "outlet": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JTUVXeVBTUkZRZGFYNGdwYkJBSzhMUUw5TFFfaGt1NmMxQUJfQ3F2QjY5T1JuSGtGQzhTUmJsdUZBVndiVlNlOHl4T2VIb1gtOHg4R2NZZmxWMXE5ZGdlQUNMV0M5RktPQnEtTUlaam85ZmdUR0xtYlgyRQ?oc=5",
+     "date": "2026-12-10T16:19:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "sponsorship",
+   "count": 38,
+   "fresh": 10,
+   "outlets": 33,
+   "ruleMatches": 35,
+   "score": 132,
+   "sports": [
+    "chess",
+    "football",
+    "soccer"
+   ],
+   "headlines": [
+    {
+     "title": "Activate Consulting: 15M Prediction Market Users Are in States Where Sports Betting Isn’t Legal",
+     "outlet": "Casino.org",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2xXRGtTUHpxbUlLZnRpZ1pZMUl2eEFQXzVRSUtHRm1vbVZxbUVwWlFHcGRYMVpid1IzUlNXZzZjdGMzcE5hRENBTTdsQ2R3a3Fqb09MSEppU0NvX01QVk9wTjluVzNRdmgyLU9hc2pSNVNoQnVuN2dHQkpjUWFHR19OTGhDSDZRTHhnTzJVX0lXSmRqT1lJbGlYY3ZrZnp6TU5vcw?oc=5",
+     "date": "2026-12-10T19:03:17.000Z"
     },
     {
-     "title": "Charlotte FC internship gives student a front-row seat to a historic season",
-     "outlet": "Inside UNC Charlotte",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1udnR0Ny1xSENXTHlGbTNOZXNKNGdzdEtybVBkYTBFeFlKbHJCQ2ljaXBZRjNMNXlsU3plSlRaaFJrZ0pwd1l3LV84bzN1TEhIV2VKckZRaFpYZmxEd1N3bmRSYWxwczQ1b19jRVVTZXVabTA?oc=5",
-     "date": "2026-12-09T15:55:31.000Z"
+     "title": "Oysho deepens connection with winter sports through new sponsorship deal",
+     "outlet": "FashionNetwork - The World's Fashion Business News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWZSLXJkOXJtbDFsSkFkOFpoQ0Q5aFNVa1kwWEpvTEhENVNLdzlQWUpEMTdEeVowY01iaGRNZ283RU5WaHJ2RUVVNXJ6a3liZGg4VXNNSU1ZV0N6LWhYNWdOSnZjcEV1aVV1TnRRQUlEaDloZF9TRERhRGNweW5Eem5DYTN4MGpHME1FVjVRLUl2ZkVVRXFacDZFWHd3QXNmdHJ1ZU5XNk83RmJZaEVoeFJRbmNJdlhSMEZRNw?oc=5",
+     "date": "2026-12-10T14:11:42.000Z"
     },
     {
-     "title": "How to get Liverpool Champions League 2026/27 tickets: UCL league phase fixtures, ticket prices and more",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Xb1V4UGNxMDVrMm54Z2pqbDhydWdNM3c5M0dKZlNHZEEtV096SVpsTy1KTWtRMWpDT2JfUy1jdUt3Wk9qYkg1ZEx3aFZKYjJSVUk4?oc=5",
-     "date": "2026-12-09T00:00:00.000Z"
+     "title": "St. Louis CITY SC Wins MLS Marketing Initiative of the Year for Tina Turner Kit Campaign and Match Presentation Team of the Year for Energizer Park Fan Experience",
+     "outlet": "St. Louis CITY SC",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQX2NsaWdfWTh6X3dzUUktNXIyNDlKd0M4MWRqNElSTUVMbFZRelY1WGFTS01NNDVxT051b3dBbW5ZZ0x5cFJVVjFZQlBhSVE3cUFWRGpyUE03aUlZaVRfSVZKQmx5aFJmaGF0WWd0LXRUTnpHV1YxWUkwU1RSYzRoQmIydDJ3TEFfbE1uY2V0ZEcxUi1hT2hTa0FBR0UyOFdjUUpCcWNtbVVBNGx0RFgtR1VOYkVsU1QtX0loZHZTeGFRUGt4SWM1RU1sNUFTX1YwcmF4RVNxT0pRMHR6b0txa3lrLWhFdGgxTVBKbnhESFhRYV9TV01oMlJjUVlSZHdIYUVVNU1MaF9WRlZqREZlMDRRQ25lU1RoR3hCMg?oc=5",
+     "date": "2026-12-10T13:31:49.000Z"
+    },
+    {
+     "title": "Manchester City financial case: Premier League commission made error over Aabar sponsorship deal signatory",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmtNcFB5X2JuQmk1amZPZmhlNmE2d2kta2NwR1lBYTdYX2ZmNHhCNDJfZ3hyMlR6UHJ6SFdMM2RrQ0RzejB0VDU3Y1d2aUYtYmY3R0JpdFRBUnZvbHRHNG5uVDAzQkljTnUwWW9fMXI2OHByVGdtSkczb2JCem5wb0VaWGNzTGVXT1VlaEdHdGYzVXFEX0xYa3JBYVZVYjdqcUktR25B?oc=5",
+     "date": "2026-12-10T06:35:00.000Z"
+    },
+    {
+     "title": "Major advertising study puts Germany’s sports betting rules under scrutiny",
+     "outlet": "CDC Gaming",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalZleldCQzdPd2ZkVHBOSV9GYzdlTVpMSVlSeXV4TFgwTFlSUTVBMzVnSmlwSThKYVltc0g2VjhveVd1MmdYR2cyN18xVUszdDdPT3pXRmRsQmRmeV9ISDdkamdnN1pKcnpnZTBaS3VRYTNqblo3Ym5NekNmUUxtZTh1REFvYjZwNVJQd2ZSTG1nZkc1b3V6eVpuelFFeTBCb1RSYQ?oc=5",
+     "date": "2026-12-09T23:39:04.000Z"
+    },
+    {
+     "title": "EXCLUSIVE: The Onion Unveils First Holiday Bowl Commercial Taking Aim at Sports Betting",
+     "outlet": "Inc.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFVvZW5Qa3o3UTN2SWc2VllPTER0cDA1MFFGalNHQjZiTFBuTWV6R2pDV3pEVlJvcDBHU2Q3aWNnX3lqX19xRGdBckduTWFxM3c1bm92WjI0MVptU3JwRXBxdTlNeFpxQl8zbTZvMFNPVEppVXlubmk4SGJCMnNoZDQxc2stMW5nNUJMZnNYWUlKNldaakpMRlh0SjZHV2xTWTVybWYwYThTMkNnN1lhRFVRZmM1b0dZc3JLV3BrM3Fndw?oc=5",
+     "date": "2026-12-09T20:25:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "count": 36,
+   "fresh": 13,
+   "outlets": 32,
+   "ruleMatches": 28,
+   "score": 113,
+   "sports": [
+    "olympic",
+    "basketball",
+    "hockey"
+   ],
+   "headlines": [
+    {
+     "title": "DU plans to launch AI, sports science departments; moves to merge 3 disaster-related institutions",
+     "outlet": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3FudnNDa2lOLUpQbFBWQXpab3VKYXpPQXN0NHBXVXNwdTQyaDd0MzZYSk9sR2xnTFZnTHljN1hYY2doTXhvSzZWTE9sT1ZEQUtNS09iWllabEUwN2kwbXpSQm5ENnFKZjNkaGRqUU01MDZYUHNNOUFZdlhJcV9sVXRSZHg4cklMcEpROXRQN2tkam1oU3pnYXFhV0RzTnVGSnFyeE5wY19SWjNudzlnX3dNaklBUTNodGtRRzN3?oc=5",
+     "date": "2026-12-11T02:36:00.000Z"
+    },
+    {
+     "title": "Pistons vs 76ers Player-Prop Picks & Injury Reports for Dec 10",
+     "outlet": "Sports Betting Dime",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLW94SFB3eFNwRjA3U004c2E2bmplVHE2czhBWENseEVrZEJNRy1IcTdRa3VoQjNGeDhNWmdIdTl6TnNrOGQwS2k2bnhBS1I1NVRPUjBGQWcwbDNpZmVyZ0hQS2RISzB4emxzRWVIOGpObWNIdnFITlg5V3pSclhuOGpCUklZZmFiVEFwb1k5ZDFvbXFqQWh2THFUSjNNVktzYXc?oc=5",
+     "date": "2026-12-10T22:33:08.000Z"
+    },
+    {
+     "title": "Carlos Alcaraz’s Physio Reveals Key Off-Season Plans as Spaniard Prepares for 2027",
+     "outlet": "Sportscape Magazine",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNktSZEtMQXJLcENxdDZYa21rUXBNTFlTMy05Y2IyOGxsS1gyYk1wVFRRbU94WjdxX1NYZUFXeE82cUdqeEdITDh2V3FVVGdCN1ViM2tzVkdRYmxpSWJTMXZibnQtQmlTYXJ1YXhVSmY2d3NaZm5NUGd5RC1Wc3lzTHJGSC04c1ktRV9KV0FXdmZYLXp2NVFPTVlucEsxUmxIRUt1bjNYOFk4MFQw?oc=5",
+     "date": "2026-12-10T21:27:48.000Z"
+    },
+    {
+     "title": "Morgan Scalley studied Utah’s past to refresh strength and conditioning, sports science departments",
+     "outlet": "Deseret News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcEVYR2xIZHJMRmpJbDFnbnp5SHZyRUZmR1JDSDJuRGxvd3JFck44QkUzT2xwbjJucERseEVyUTNXRzFmRmw1WjVHRWUwTUVlNFkxdHlnSDN5WTM1akJsWjlGOHozNG1md2RiRVFMU3ptVjdTZ2RFYXltOWZnUHUtZ0dKa2tpcjM2Nnh2NVh6Sl9WSzBTTEFZYmlOQmxmWlFTb3kwOVl3?oc=5",
+     "date": "2026-12-10T18:00:00.000Z"
+    },
+    {
+     "title": "KJSEA Results: How KNEC Calculates Learners’ Strength in STEM, Social Sciences and Arts & Sports Science",
+     "outlet": "Teachers Arena",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUtKYTZFN2xyQzA5Z2FRVDlrNmd1MFR5aU5NaTFvZGt3Q2tPRHpLX3NVVUpCZFJJMkdKZmtYaVVmV2VFY19iTTQ1dzNjZEVSRHU5SjNqYmVVYVp0Mm80WTVPN2JQMzJyc1V6ajRLQl9fb0xuWU9kbUtpUE9hS3BZU0JLMnEteXVyRkZrZjY2MElvNjlqcERPS0lkZUloLWQwSTEtcjJoQ080RnZCN19PenVOdk5YN3BIYWVrSg?oc=5",
+     "date": "2026-12-10T15:15:11.000Z"
+    },
+    {
+     "title": "BOA To Host Athlete Mental Health Workshop",
+     "outlet": "Bernews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DWEJIcktKY3V1bkJZb2NRMmJVUmZoek00c2w3Qk1wMHZReF9OYWxRRFVhVmQ2d1VqYzM5TV9TZjJ2Q21IZlNkTnd2djAtNHhyWFp1Ml9xZml6NVhIbWVYcWVYWWt6bFpscnljQ0h3UGd0dFZlaWpBTFo4eXI?oc=5",
+     "date": "2026-12-10T11:22:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "count": 27,
+   "fresh": 10,
+   "outlets": 24,
+   "ruleMatches": 24,
+   "score": 94,
+   "sports": [
+    "hockey",
+    "basketball",
+    "football"
+   ],
+   "headlines": [
+    {
+     "title": "DU plans to launch AI, sports science departments; moves to merge 3 disaster-related institutions",
+     "outlet": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3FudnNDa2lOLUpQbFBWQXpab3VKYXpPQXN0NHBXVXNwdTQyaDd0MzZYSk9sR2xnTFZnTHljN1hYY2doTXhvSzZWTE9sT1ZEQUtNS09iWllabEUwN2kwbXpSQm5ENnFKZjNkaGRqUU01MDZYUHNNOUFZdlhJcV9sVXRSZHg4cklMcEpROXRQN2tkam1oU3pnYXFhV0RzTnVGSnFyeE5wY19SWjNudzlnX3dNaklBUTNodGtRRzN3?oc=5",
+     "date": "2026-12-11T02:36:00.000Z"
+    },
+    {
+     "title": "Six St. Cloud State Women’s Hockey Alumnae Named to PWHL Opening Day Rosters Ahead of 2026-27 Season",
+     "outlet": "St. Cloud State University Athletics",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHF2RGJFXzMwaV9nRjdicDMxdkFrS0h6d3BIaVhrc01qRk5pMVVhTUpmbnVtY2RkTWY0ZWpNSVFuYmJLczhKMkNlclVqVlAyaWtQeVZNb3RsdDRQZ2kxcUlYb0xaQ0d0RXY5Z3BIOUpKTHM0RTZTWGFFU21UTDREVWRVWkxCSHQxX3A3bXkwZmY4QXA1Z3VDSTlteDlhYzdSMEphOE1Lbno0S2RYSHV2ck1kYl9pUW9zWkhiOHBTSHJPXzh3MHY0cUV1LTJBbHJ0bnh6VFd3dlhVNzhrZzZIaTc3XzBLaU0?oc=5",
+     "date": "2026-12-10T20:35:30.000Z"
+    },
+    {
+     "title": "Stephen Curry Tops Warriors' Most Efficient Plays in NBA Tracking Data Analysis",
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEtJZ21oM21haFVXN2R0VzNmdC0zbGtCNmNaVEUxRGRWdzdVU1ZDZk40UjNTc0JpZEttLVZNbEM0ZjdKcVRySHNaNDBSZjlTOTR3UFd3NFJoMTNqR2g5REVrd1JZMTRBSVhsZWFZTWJZTTBxTVB0RnBHeHJRRWlvT1NBR1NvM1RhZEczMjFESQ?oc=5",
+     "date": "2026-12-10T15:07:00.000Z"
+    },
+    {
+     "title": "Kerry GAA Signs Three-Year Sports Technology Deal",
+     "outlet": "Radio Kerry",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFhvQTdPTGNqRUhkZTdzYlJLMWh1cGxETDZKcWE0Qkstb2pRb2ItcEQyZVlabkltT01ESU4weThkYm1zVm50Z0hWVjlWcC1lVXJUZU1VZnJzcUtHZWlNdFRTcnYyanA1OWZHaWVGR0ZfVkx5Nm5yRnBsQlBGcnZ6SGVYNUV2VHNkaF9RdDhPM25qQQ?oc=5",
+     "date": "2026-12-10T12:58:51.000Z"
+    },
+    {
+     "title": "Sports Tech Insights: What the 2026 VC Report Reveals About Funding and Exits",
+     "outlet": "GP Bullhound",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkJEVGV5bzNyR3hJeTU4WkZfNXRIWnpKVlM0LVNQNEdTc0V0bmhfMXZqcl83a2F1MkJzUl9WOGYteHhlS0RjZDVoZkdaTy1RakpqUndMY3RDM2FPSkhSSXpaclpCZ19sT01mSjJGd3NOMHJHbm1aOURqZXZHa04tbi1qcHFaeXlUSU5TN3hKak5URmtfZ3RZQ1A0UFlHZ213eExtdk9fNGRsaXppYS1UcGhKd0U?oc=5",
+     "date": "2026-12-10T11:02:27.000Z"
+    },
+    {
+     "title": "Oman NOC conducts course on AI in sports workplace",
+     "outlet": "OCA Asia",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWI3em5wVzlYeHRsNDV6QXdFSFozZGhZUWpDUTYxVWNxYV9RdUtua01VNmdtLVhSU09uYVN2WFlmNkdPeXlSZm5EUk4wWXZzMjZlYUo3bS1mbUx3eXI4bWg5OVVLT1JINFdMNUQzNFU3UXlEdHprSFRfeFhSUlJLSHE3ZkU2QXFUanc?oc=5",
+     "date": "2026-12-10T07:51:28.000Z"
     }
    ]
   },
   {
    "id": "impact",
-   "count": 33,
-   "fresh": 16,
-   "outlets": 32,
-   "ruleMatches": 28,
-   "score": 116,
+   "count": 26,
+   "fresh": 11,
+   "outlets": 25,
+   "ruleMatches": 18,
+   "score": 78,
    "sports": [
     "olympic",
     "football",
     "soccer"
    ],
    "headlines": [
+    {
+     "title": "Boulder camping ban heads to state supreme court; Lawsuit attempts to block transgender youth sports law; BLM to accelerate extraction on CO public lands",
+     "outlet": "KGNU",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORm5XWXNpcjExa1A5dTdqTEpGWkd0eTI1S1ZWRHdLcHNMRXpEMnFtRlJJcmYyVEdvOEsxMThkVGdyMjJSTjNsN2t2VzUzc1RJbXlpQ085T2FXMGJ2Yi16UXJaZ0p6cHkwakQyTmROekUwNlFDaXlxS0EzQ1U4T08yWDdDZ0lsRWpYOEVHRlRPb0dCTGFxNHM4ZmFydnh3WjV3TzgwQlZmdGtvQkNmYTJ2RGdHV0ZFTEd4dEN6bm5FUEpmYzFyRVl0cXhNOFRwcC1nZlV2UGRuT1pjeDlHZUNXRHB6MFZhRHFoODVFcnhJUU4wbnVaRnRUX0FwQ3ZmUQ?oc=5",
+     "date": "2026-12-10T16:36:51.000Z"
+    },
+    {
+     "title": "How Sports Transform Local Communities",
+     "outlet": "Stadium Talk",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDdjNUYTREZFJuWXE1T0dCRHFqY2RnRjBIdDNoYnRfc19jc0toZ1FhTENRWXZGQVdxQXM3VHZ3aUp5TThvcGdhUjBaaUFxQzFDV0FDRGNJMnlvQkNUTEZjV1I0cXFTRzNweENoVU80dkwyeXo2VXdVeXB3?oc=5",
+     "date": "2026-12-10T04:33:50.000Z"
+    },
+    {
+     "title": "Khelo Tripura Para Games 2026 held in Udaipur to promote sports participation among persons with disabilities",
+     "outlet": "ANI News",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbGg5MjcwN3NEQk45WHJRR2pmWC1nR1FVd1h3TFFvNmJ3T2xGekFtSEptUnVlNGxfV2h0TjAyTkw1bUZ2NW5TYk5Cbm94VVNCa1Z0Qk1qN0FvZFZjZS0yWWNkcndmcEFqdVppclVtTkxQSUdVMlBQU0YyTVFnZ2lhNXhBbkxuTTY2Y1hsb19OejhFdDRFemk4bnRXdWRCNWhOSEk3ZVhpRzFTZGlOTXBCT0ZCYU9vUXpPSVpuMU90aktMZ0VnUDAyVTJFaWZpc1oycFJCS3Y4VzRTbW1mQlY1QTR5bmFKb21wV2oxZVRJUHVGSjYxYl9VblpaVjg2a3JnRE83bA?oc=5",
+     "date": "2026-12-10T03:50:00.000Z"
+    },
     {
      "title": "Registration open for winter youth soccer at the Community Fieldhouse",
      "outlet": "Central Nebraska Today",
@@ -751,136 +820,67 @@ window.SSAC_TRENDS = {
      "outlet": "apg-wi.com",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVHgtMTRkdm0ybVByakdTWXctcmxXejJYNldHNlZESVNkVVpRVmM1Q1NqVjRkV21Dc1RJWVJYZlVwT2toM2VVMzlWeW92RzB2bWVLTjRtN0FuMFItNURhTWFVdHNzQXNrNF9JeGlVcVVNQXlQVWNBeWRDdDhVblpJaTcyMkhaRUtybjg4ek56ZlRWam9NaTlhRkh6dWpXbkZQOTFGUlQ0ZFE0a21sSlEyd3BwLU9seXdwOWlNUVpGVXpTQ0NOZE1iRUQ4bmlJaHd1YmdQeGNzT2czR0J0aG83OThhUVpfOWQyYVJPM0ZFSkwyTlNtNXV0RW5jZw?oc=5",
      "date": "2026-12-09T17:20:00.000Z"
-    },
-    {
-     "title": "Olympians, Asian Games Medal-Winners Welcome Inclusion of Sailing in Khelo India Youth Games",
-     "outlet": "Hindusthan Samachar English",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ1dBcW9uVnhLRU1PaDg3ekJacmRhNnJyRkVHTU1ZODhKb2dVLU9tYnVteVJIdmVrM05yOEhNV3IwUDQ1aWRZbWZ0U2F6cHBtNms0dGxHR3RfZ19JQzR4U3J0RlM4akpqNVJ0VEw5amlLMFUzY1BmUTB4REpIRXRxWkt3OGROX3FtY3QxUjZiNTJhQQ?oc=5",
-     "date": "2026-12-09T12:39:55.000Z"
-    },
-    {
-     "title": "Olympians and Asian Games Medallists Welcome Inclusion of Sailing in Khelo India Youth Games 2026",
-     "outlet": "Lokmat Times",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXFqVHNweEtscWRLNHdsMk5QUVBRak4wLS05aFlJVFlKcDRCOUxtbFlabXF3OWk0X3dvTWYxYUdHSlhfS2Q2Rk1lclB0aURtcGVsVzAxUEdST25tY0JGQW9yeTBnNm03d3NUQjJqQVZPV3FoU3hkanBmNG42R1ZDMV9lbDN5RWhGcGlyVG1PODY4Q0pySURXOTBYanRPMWx2U2JXSVp5WlBORThfM3FMMTM5cUpOQWZ3anV2cDAtMkxuQlpJR0hZMXZ4V19Rc19IZE9NTlV4Q3FiQ3FCSW94cEVB0gHnAUFVX3lxTE96eDBmbjZGV1R4QmQxZGFpZFpoWGtVbHVPU1prVFJ0cndwWElwOU1VbHB1bHMxT1BlTHctbEVXbEF6ZXVTVWtnTGRISUhLZlcwSnlKVmJ1WVFTaEY4TWNqZ1hrZ1ZKVFBYNkJuVXhIb0dPLUdTaFlxMG1pNzZUV3FmMVNOOVYwREVDZUFmQ2FEYTNfTFFYbDlkbWtZWWdUbHNrLW5YNzRmUEx3TGViUmxXMUlrQzhyQ0ZZMm4tazloYlM3MFFyQ09yMVF0RFV0WG1qSVRSR2xlakYtc1lRQUtZVEVSQTRIWQ?oc=5",
-     "date": "2026-12-09T12:34:02.000Z"
-    },
-    {
-     "title": "Olympians, Asian Games medallists welcome inclusion of sailing in Khelo India Youth Games 2026",
-     "outlet": "ANI News",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaHhERnFyX0ZfN1BJejdsMlBhbWstLWtqQ0FjaDd4UmlMY1lodnZEalRVOVRpVlFhRnRaTDN1ZENtWFdjNmVjby1MMlZtaW4yRG0xd2M1X1RXWU9uSXBhUzI3SkxtNG5XM1FMWHpGU1FpWjJ6Q0RaenBxeTBDa051RDFpUjJ1bkVkUGp5Y0ZpWkVrWXdFQnhqWS13NkdZOXJXaDg2NzBjLTRzOGVRNzZFUVhiWWc5Y0VIM0FLXy1SZmN3a0U3cHdyNWtTSk1CUDZacVk4WjFiYU5HOXlWQjYzVEt0cjZhUdIB7AFBVV95cUxQSGN5UThIY2ZUWEl0Yk9PNHNEMGtLdDRkMGtwUG1OT3BMY1BWeWpWUnBfbS1tOS05TEQxUXpkZ2FxX1BjMHQ2V3RYUGFZVFN0WHNUSk5oS0RXdlJKVGFIeW15SlFwbE9mOTBtVjhhZDdTa20xcV94NlB4eEZ0TTN2T2V1WnEwcGV4bUszQTlwaGxzMkZnNUdERGNQV0NEQ3JwcEFWVTY2T0JNX25JckI0M0FZdVV3QXVhY2RjN2xpbkhSNlBwdXFXLUpNQ0VpaWRqLUVkTlpXcGpqc1RXVTZyNU9nZlB3bGVycGx6Vg?oc=5",
-     "date": "2026-12-09T12:24:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "tech",
-   "count": 26,
-   "fresh": 5,
-   "outlets": 24,
-   "ruleMatches": 23,
-   "score": 86,
-   "sports": [
-    "football",
-    "olympic",
-    "baseball"
-   ],
-   "headlines": [
-    {
-     "title": "Texas Tech's support of Protect College Sports Act could hurt Red Raiders in long run",
-     "outlet": "Lubbock Avalanche-Journal",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlo0Qno3RXY3MUhOdGtlOS00SnBVNmh0U2hINFFZMElUSlFHNWFaRFhCc0JRRGU1bGdyaVhKWS1vMVdCV0k2QlJsMTU2X2JVcGhEM1BmWW9qQW0xLWxkTmg0LXVWR0pGeUZ0bXFuVzdObWpjMzd4WDFRclI5LW8zY0VEWGxyN1hNa1Vyd3owSHNYY1hhcDIxVGp5c0llUDFfNE0ya1B2cjVOMTE5b1kxdnF5blNQOFpvd2Nja0FoTEpaaXF2SE1MVERWZ19BZw?oc=5",
-     "date": "2026-12-09T10:03:00.000Z"
-    },
-    {
-     "title": "From Nyjah Huston’s crew: Why Youth Olympic champion Julian Jeang-Agliardi could be skateboarding’s next big star at LA28",
-     "outlet": "Olympics",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWJIc3kxNXFCaWpqQk5nQTVBT3N4WExkdTNibzBXVEVhZGdmVEhRQjlkN2N6MmRHa3EyZUhFUy1KcXhkRTFDQ0xOV0dIT3MwTzdHYllmYm85ZGxYSEFTNG9DX04xY056bzk0cVhwQi1XbTN6eUZxZnFPX3FDb1NHNEFiNVRjRVE0VUNaSGRpSFZOVGpESnhNQkNIcGxiTXQ4N3ViYUMwdDZZQmVQT2VkemJzbnMxUy04ZkRDb3BSTEM?oc=5",
-     "date": "2026-12-09T09:06:00.000Z"
-    },
-    {
-     "title": "Freeport WGBB site, MLB salaries, Trump ballroom, speed cameras, youth sports",
-     "outlet": "Newsday",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkJ3Ql8ya1JmYTdsSFNZbldTdzZ6MWZLQjBWUVVwYzg4aWZmWlVSdjlJWXhNbXVkVXNKc2hndjNGYkFyR2lkY0ZlVEpWbkNBbS00cnNNTFFRUnJsUVBSUWtOSzZuRURXVjk1Vm9jbnlyclNYaUs2NDZLNTkxVUlRUEVKQV9yWE9JOVF5VnJKbjVVNHRQMFAwY0xURGlrTC0zVk9kcGdlcElYWm1vRUFnZ1owalVWLW1waTRCeUxhRTZqTWM?oc=5",
-     "date": "2026-12-09T07:00:00.000Z"
-    },
-    {
-     "title": "Catapult (ASX:CAT): ASX 300 Sports Tech Group Lifts Its Contract Value",
-     "outlet": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXFVeU8za0NLRFFJWFdTRXNGWVBpNVZuRWNqek11UFdwbHNfWjFBTHkxSHdYYWxGeEhTUEVES3h1a1dRdndiclF0TDF6Y3hYbUNXUmplUzZ3Rzd6emRDRnA5UGJrMWNrTmxTTEdqRmhqT1FnMzdOMTVkRjB5eTYwbWhSZmZLTXR0eno5dXFXOS1KamdrcGsyRmVqUUwyYW1TSTdLRm9iWjhUeTc4?oc=5",
-     "date": "2026-12-09T01:44:00.000Z"
-    },
-    {
-     "title": "Miami vs Texas Tech College Football Playoff ticket prices rise above $200",
-     "outlet": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQmxnWHdkeTk4UWpCeEZUandrY19KbFZHX0wzcEw0TUhxMUV3eVpzR181ajZCMnIxelhUaTAwc3JUeUhKMmZYNzJNN1JfbkFZeHEyNExvY1JGSkMyYTgxb2N0Z18wck1wSFNMbmhJMm9qcnNHeW5VZTV5bFJYeWdxdEFfcjA5aGItV2ZpTjhiUzFiZmJUQlNlRFlxMTN5WkpGV2ZKQldwVVFQN2IwLVl0cHZEVHgyWlZLcXNCMXUxZC0zRGlyM0FFTjBXWlEwZ01HTmNJNUh3?oc=5",
-     "date": "2026-12-08T15:16:00.000Z"
-    },
-    {
-     "title": "AI-powered sports technology aims to ease transfer portal challenges, UCF football weighs its usage",
-     "outlet": "The Charge",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUkxEczBFczh5NDNjZWxjcHJjZzhXOE0tR0Rpc0owLUU1V2o5SHFzZDVKbkJGanBuTU5ZaFFlYl9yaUF1WGJEVWVYMUZXMlU0MElKQ2JUOXpkM24xWWtpQmtrY3ROZWNFcjRoU0FGRmp0b045YTBJbEZDbTRUbTFZaDF5Vm1GWlZ1VXd3WHVYN3RvakR5dWNpNVoxaUFFN1lncExjMFBGQmh4LXVXdzYxRk5SaUNHYkthRklIalNNbFBVNHdCaXkxQjQzSEdZaWFQdHYzbnF1RWVPd2d5R0FORGN3SW5faWd0R2JIQXdqMnlGMFFkWnFCQWQyNi03UTV4aHNZTS1fVjI4aXZCWlppT0IwSndCM1B6SllEUWFR?oc=5",
-     "date": "2026-12-07T20:50:00.000Z"
     }
    ]
   },
   {
    "id": "climate",
-   "count": 15,
+   "count": 18,
    "fresh": 8,
-   "outlets": 15,
-   "ruleMatches": 14,
-   "score": 58,
+   "outlets": 17,
+   "ruleMatches": 16,
+   "score": 65,
    "sports": [
     "cricket",
     "football",
-    "olympic"
+    "basketball"
    ],
    "headlines": [
     {
-     "title": "Atlanta-based sports betting company to open first NYC office at SL Green property",
-     "outlet": "Crain's New York Business",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXpkZlFMSkFQMl9OMjdrYTZzbmVmWkV0QXZWc2lzRnNEUDExcG85S2V2SUc3TUI2bTZlX2x5UHVZckpRZ1Zib0NnSnlJNThhZENEWkNGTm5EbkR6Mk42cHRfSWZLSFpKMHJCWUkwZ09GNG4xWGJBc0NmSHpHZ2tCSWFWUjJETC1aS1BCbTlseXNvSHZfOExIeEhn?oc=5",
-     "date": "2026-12-09T16:51:00.000Z"
+     "title": "Swoyersville man accused of stealing pickup, damaging Green Ridge Little League field",
+     "outlet": "The Citizens' Voice",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHRUeWdGTEVCYTE3bW5xUlVJSVA3eTB6VDQ1c0JFMDJRNndHc3NhSFBMV2hVYWo3UE9YYjN6X1dtZjFLVkkwYzNZdnEwWG4wVTFjdzNQRlVlOWUwMngxd21BaGVObV9seDNzX3d2cHV4UzV6M0luUHVqS3dzQnAwR0tkVUVxTU9jNmRCVlJ1c2pRWTlaSUV2dG90WHdjNUFJVVBkcUx6b0xmMTk0YU5QME0yMUlvR2NGdlV5NEhMYWYzdzQ?oc=5",
+     "date": "2026-12-10T20:50:08.000Z"
     },
     {
-     "title": "Cricket Players Push for Climate-Resilient Game as Heat, Smog and Storms Disrupt Matches",
+     "title": "English Football Clubs Risk Going Out of Business Unless They Adapt to Climate Change, Experts Warn",
      "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMnF1dWJKa2QzMTBDNUFHQWtNdWRoYm4zOS1tT0M1Q3l2dEN3eWVPVzVDd19Vdl9mcHlRaWlOZ213YndaeE9UMDRObnJWZUpId2VyZTAxdndzNnZwa09fZWdnM2dreDc2SWhCZmx5ZFpCYk9uclZmLWZUc0N1aGJldksxaVFwOUdKLXNMVVBZUQ?oc=5",
-     "date": "2026-12-09T03:04:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0FDYkV2NEhnaFl1MHVHQWdfajFnY0dZby05RDVKR093TEVvN1NoY2xWUkIwa2FkR1FiUE51V1FfdnhNMUx2a2hjNmpTYVpxVUxwRG9BNjdlWElWbGw5REYwYVlyT3l0SVd1aU9rODZPcHdWN29FbV92ZXJ0ekhma0tJYUNIREoxYXVvTQ?oc=5",
+     "date": "2026-12-10T12:44:00.000Z"
     },
     {
-     "title": "As climate change causes problems for cricket, players are batting for a safer game",
-     "outlet": "Audacy",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3cxeV95UlhvdUhWcVBoZG5mbVRFNDd6a09lLVNVTUZIS3lYUklvVkJIak02bTZjNFlNeTc1NllscXc1N25KNzhPWWRXeWR2eTkzellSQXFfdV9ZVWhwRk1VTVRsOGllbHBfUk9XVU5pdFRrMVkxYXExVkJfMmxDU2hDaWw2ZGVXY1Ywa00xX3hDZlhWMWxPZnYzVDNlY3ZTREl2QTF1OFRnUGNXNkh5c0xIamM5TV9FZjlaLV9KcEZCbWhZbHc?oc=5",
-     "date": "2026-12-09T02:04:00.000Z"
+     "title": "Ghana Sports Fund: Transparency key to long-term sustainability – Prof. Anim-Wright",
+     "outlet": "GhanaSoccernet",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVZMTGRIMDhfWlpHZTM4SEpXeDJZXzloaTZZbDl2V00yenVha0VRYWlHWUphV1hsd24yV1hKNURnUk81aE1RWVBiWEVRTmRuT2ZqckNvTVZqemNMZVBPaEZUSm9NZW9yNmd5cHZITmQ0ZUlTY1dvRzh0clRmcTBoSjRab091OGZKbnhnT2tsSU9qRVBDYU9aa3o5bHV3U1JGNlRSY1NoTjV5dw?oc=5",
+     "date": "2026-12-10T12:19:52.000Z"
     },
     {
-     "title": "Climate costs threaten English football clubs with financial ruin",
-     "outlet": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjEyMU56MzA0dUU2QXZXdWtPNk5hcHZYSlBsLXc2Zjh6cnVIaW5iMmhYeDN5LUUtU0FvdHpSbWRPQUx2U183X0t0bnVHc0pnZHdpaFlfcVkzNVo0bDA4MzFWd0Ixb0FuVHV0NURvb0xucXotRk1oV3JQM011d0FMTmJlWXFxSFBvcDZHV0FBc01GMzRFbXR1YmpZclp0dWxaanZIMFJ0emluUW5a?oc=5",
-     "date": "2026-12-08T22:18:16.000Z"
+     "title": "Transparency key to sustainability of Ghana Sports Fund – Professor Koryoe Anim-Wright",
+     "outlet": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW5sLWMtZ09nSVJON3JUd2dCRHVQVlhwLUwzbmJvYndoM0lnakd6N2tidTFjTVJMZ2p5U05XcjRuY0N0QXpibzlPTmM0d3hDUUk4Wm5EOVd0VElHN2taUEJQR2Q4dEY3VkRqY0dGZVRlWmhWWGVIZ1Q3UVhhLXpaVzlnOWUyZC1rM0pjNFd3U3hLN1ZucEttamIwXzNKY2fSAZ4BQVVfeXFMUGlXMEtOcEQzT21CUE9RZ2hFUzJjd2M3T0N1dEwxRmtaQnJQdzZxOW42VzRUUGpESjI4NGZ3eXlNTTZ1SFBTMVhOc1R5RlpxeGN4Zm5CT1VqMGY4RkhKV1BnMlVhY25nWXRYYnU1MXdZaHVlRkR4SU9qVGJFN2pxeXJyNno3dDI4WUdmaElDejdETWlicFpoX0U0ZGh3bEE?oc=5",
+     "date": "2026-12-10T12:10:00.000Z"
     },
     {
-     "title": "Football's hidden climate costs - could clubs go out of business?",
-     "outlet": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1acGlpcGx0VGt3aF82ZGQzczQxU3pSeUVFYzI3bE5RZkdFdlFWUjNVazYyWnY3dmhHTmp1dVM4cFRnV1hfVGFqeW9SZExQM3dHSW8yR052aDNYTmgwRktBaEF0eDN0ekdf?oc=5",
-     "date": "2026-12-08T12:54:30.000Z"
+     "title": "Brighton's £80m women's stadium: Champions League ambitions, sustainability and fan experience",
+     "outlet": "SussexWorld",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGZjcTJnZ1Z6b2dxU3FkcGlLMWFZMGcteU5YczJvb3VuQ1V5clI0ODVTQXNWdXN3a1RxNFN3WWoyc010ejZKN0JGUG5wZmE4enNmcGFXalRUX2tyNHRrUEhhdWNWMGF1VVNEd1BCeWY4YlN1cGlEOXo0Ql9XbzBfUU8xb1d6bmNHY3gxY1dzdVlRc1pkeWlkRU1JcG9vRkZwNlNPeEVpbFVGQVF6N2Zyclc2LTRkU1kxVWlBci1sa0JNeUpRYkZNX0JwN2x2T0tSTC1NTlo2UDU3MW9Nb2l4SFlPWG12dmhYd0c0dHJZZlNzUG5sWHI4ZnRiQUFpM3Aw?oc=5",
+     "date": "2026-12-10T06:00:00.000Z"
     },
     {
-     "title": "Houston’s World Cup 2026 Sustainability Blueprint",
-     "outlet": "Sustainability Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXd5QmlSNTVaNzVEZmxyZmlVWmk5OHRQU3AyWTVsTjBjV3o5d3l2RlJMSHpWMS1ENjFjVW10RHdoNlppdzk1U1hBNG5McE01a0xBUWVzeWl4aFFtbmZRT2x2WVRqQVFHRVdWajloS1ItYnlabVoxYjRtZ2lhWnREZlg3YzdqVXExUHJn?oc=5",
-     "date": "2026-12-08T10:00:00.000Z"
+     "title": "New NBA Trade Rumors on Trey Murphy's Availability After Pelicans' Dejounte Murray-Jalen Green Deal",
+     "outlet": "Bleacher Report",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRGtQTDl0T0R4WXd0RDB1NHotY052OEhxS21jbUNiNTdoQ2RTcFBVMFVpbVVBV1ZFbVBhSEtscjRwbnZTaXloN0ZvWnZVVEZkYXFhNElPb3RRNDRQRXg4cU51S1F3dDJVd3Zfb2paUVdKMTE2SUNiRUh3RFpkLXQ2aEd5R1VMZzZoblJDb24zRUkwazZua1FaNC1lQkdjaDQ4R2Q5WVE2Y2hPZTBTYjFabFdqQlB5eEFESnRyT0pkV0x1c0JHaEgxZnRxb01BWURzMWQwTTNn?oc=5",
+     "date": "2026-12-10T05:20:35.000Z"
     }
    ]
   },
   {
    "id": "strategy",
-   "count": 22,
-   "fresh": 8,
-   "outlets": 15,
-   "ruleMatches": 7,
-   "score": 37,
+   "count": 23,
+   "fresh": 3,
+   "outlets": 16,
+   "ruleMatches": 8,
+   "score": 35,
    "sports": [
     "football",
     "basketball",
@@ -888,16 +888,16 @@ window.SSAC_TRENDS = {
    ],
    "headlines": [
     {
+     "title": "Clemson pro re-signs with NFL team",
+     "outlet": "TigerNet",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEhrRm9qOWJ3OTAyU3AyMUNvaHdpbExVckJOaEJINUJVU25ybnRXb0xyc3JxeV9UNnFJV2dBNzN5Yk92VGc3Yk5ILTNsQVhTcWM5am5QSzMyVnZVVVB6dFNyTlpLOW03ZzdOa0haaW56eGFfMlgyU0dBb2sxVEVfOGxQUkFBdjNINDlfSFdRR2pPZWtWRmJTT1ZXaTA?oc=5",
+     "date": "2026-12-10T19:45:01.000Z"
+    },
+    {
      "title": "Knicks’ James Wiseman Ranks As The Worst NBA Player In 31 Years According To Advanced Stats",
      "outlet": "Fadeaway World",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWC04NTlial94RjlSSTlDcldWZGhlRHl6OGdnV0JJRFFGQVVqOG5DTV9vVjFQUUJ5aEd1WTFkaWV3Q3AyNXNRb1lHQ2lnZzR2QUVnZFhnX004UHRZVDd1WWJhWlc4NUpkSndacVN2SHV4eVh6RWZRWHZ3Y183NC1iSlBabmRVdXJKQ0lRM3phaXpGNzE4WDlpU2lVS1ByaU1vTkNyUEJ0TXdWbDN4MWx4alFYMDY3U1ZKb2lKLWNydkxSSW5EcFpqUzRRdmFGbVNDZmc?oc=5",
      "date": "2026-12-09T16:35:39.000Z"
-    },
-    {
-     "title": "Clemson pro waived by NFL team",
-     "outlet": "TigerNet",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR1Q5T3VPWFZqbC1Oa3Nrb0FlS3ZPMzliTmlYZmV0NDVXdTY0ODdEOGtPcHd5dEJjREo1U2F1ZTRmYmdVTnc3RmxXNDRWTnpiUFI2anRIMWJTc25oLWo3UmRvaVhVTEJFTXh3ZDk3OHZkZUJkTmpnSkwxY09qdHc5aWdMOVY?oc=5",
-     "date": "2026-12-09T16:15:03.000Z"
     },
     {
      "title": "Charlotte FC internship gives student a front-row seat to a historic season",
@@ -912,32 +912,38 @@ window.SSAC_TRENDS = {
      "date": "2026-12-09T01:53:55.000Z"
     },
     {
-     "title": "The Knicks Are Giving Minutes to the Worst Player Advanced Stats Have Ever Measured",
-     "outlet": "5x5 | Royce Webb",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTOXNjai0zb196U0hMRGRvOXl6WGpBa3B5dHhaSHZwMkpWVUhoeU1BakR2M0t4TjN3VDBZU3E4TUE3RDdHNkU4RmphSFFmbHBNWENRaG5WclBXN0RpNkhYWllpQnhZTEZBUmhJTTlyazl2T2c?oc=5",
-     "date": "2026-12-08T16:34:23.000Z"
+     "title": "Data-Driven NBA MVP Rankings: Cooper Flagg Cracks Top 8 as Luka Doncic, Victor Wembanyama Battle",
+     "outlet": "Sportsnaut",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeW03WWw5WnFIVmNuSGdOZVk2cGhaSU9PNEdONUw1dVd3ekVudU02aTF1NHgxdXRtTHl1VEJUajQ3RkloY0hid0tKMXNwMmZSWGdIems5dXMxa3FzZmVQa3ZuVTIzYVM0eGdCS0JvT0J6RU1wSmhlek1ET0c2UnlwYWR0UFhlSXdUX1BkUmJYaDQ0QTlzbldsM2t5STFBdGNubllEVFYybkVXaWd6VzVraHh6Zl95S29HYU1rcWdB?oc=5",
+     "date": "2026-12-08T22:55:15.000Z"
     },
     {
-     "title": "How Did Mason Rudolph Do in Week 13? Steelers QB's Advanced Stats Point to a Late-Season Spark",
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWRGUEc5M0dNeDdCdml6dHY5bEtTSDNyT19HZnI5cnVDbUY2TVJabTRQYTU3ME1NWHRicnFPRk9TcmltSkM5dlFXTzV0bUJIckNjREhMUUhJeTFGTm1ab3Jqa3VkYXdYUFpucDAwcmc1RktlWHNWM1h4T0lKY2NSVzN0OGRhcFJkTWwxd19XSEpfNVAtT2x3QVhlYllIUzFqLUQycXI2T3NWYjVncVdtc0VGakFCUE9GQlRMR2dB?oc=5",
-     "date": "2026-12-08T16:00:00.000Z"
+     "title": "NFL Defensive Metrics: Best & Worst NFL Defenses",
+     "outlet": "Sharp Football Analysis",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03dWpYU05lRUR3dC1WZ3lSN0FpU2NqQzRwV3piV0tzVF8zYUNNQzNlYmNCY1BHV1JCeW8zSUxjWVpFSXpvY2s3MjUyakZhaEZQYlRLUVJDM29vcS05X0otNDVDSzVZMXRxMjhGdzRGWXpCdWJHOXRB0gF8QVVfeXFMTlI2amtJeUk1U0RqV2k0dFhZMnBjSmxXSUREZXlUc1RiNFVrV3pSMm9vaG9BX3V3cklucHhOVTdBRUVNeUxpdUNWUFl1eWd5QlZvRGJpWllRU09oSVpLQzZSMFJpdF9JZUdkRHB6SE4yV25lbmRHOFBDbzg5Mg?oc=5",
+     "date": "2026-12-08T17:56:59.000Z"
     }
    ]
   },
   {
    "id": "mind",
-   "count": 12,
-   "fresh": 4,
-   "outlets": 11,
-   "ruleMatches": 9,
-   "score": 37,
+   "count": 10,
+   "fresh": 2,
+   "outlets": 9,
+   "ruleMatches": 8,
+   "score": 31,
    "sports": [
     "hockey",
     "cricket",
-    "tennis"
+    "motorsports"
    ],
    "headlines": [
+    {
+     "title": "BOA To Host Athlete Mental Health Workshop",
+     "outlet": "Bernews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DWEJIcktKY3V1bkJZb2NRMmJVUmZoek00c2w3Qk1wMHZReF9OYWxRRFVhVmQ2d1VqYzM5TV9TZjJ2Q21IZlNkTnd2djAtNHhyWFp1Ml9xZml6NVhIbWVYcWVYWWt6bFpscnljQ0h3UGd0dFZlaWpBTFo4eXI?oc=5",
+     "date": "2026-12-10T11:22:22.000Z"
+    },
     {
      "title": "Idaho State University Launches Athlete Counseling Certificate Program for Summer 2027",
      "outlet": "Wisevoter",
@@ -957,16 +963,10 @@ window.SSAC_TRENDS = {
      "date": "2026-12-08T22:01:59.000Z"
     },
     {
-     "title": "Competing Alone: The emotional pressure of individual sport athletes",
-     "outlet": "HS Insider",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUpid2l3MVRkalBPZTdNNlU4aWV6UXhqOV8xV1FHTkVwbklpV0tZYUZhd2NLR0NhMjFrWXg3ZHloVWFxNGFLdU1XVTNveEdsdWlqMWo1LWFkVEhJOGVHa3ZyY0dEYUlvaFBxRWpIS3lLMUlreGlnNG1Cdmpkemp4eEFzaHZ3UUFGdUVQQklUVnhpaXotU1BRcFl4LXhpUzB6SDl5VEdVRU91UXp4?oc=5",
-     "date": "2026-12-08T17:32:39.000Z"
-    },
-    {
-     "title": "Detroit Clutch fall 5-4 in overtime to Vegas in PWHL inaugural game",
-     "outlet": "FOX 2 Detroit",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekdkc2JGZ2FLbjMzbXRpc0drY3BmQjJmTXdmUUhvdHBaWmhFVzlDM3RPVS13NVJjUVdVcGZuRzluQmhtTHhYc3VKV0RHSWFTTThWOHYwQjJFb1BwZ191aEJ0YmYtTUxvY29GQ0ZHbEpibi14cTVqUDBXeHJRcnUwV3NKQ2s1S1RQM09qNEFheklSRFU1OXc?oc=5",
-     "date": "2026-12-07T13:18:45.000Z"
+     "title": "Russell reveals how sports psychologist helps him handle F1 pressure and maintain belief",
+     "outlet": "news.gp",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdy1qTWdaNmlVdVM4Z3pwbjV0cUxIRVd1RUVOYkExSlh2ajFHZzRlQjBncUgzalF0QTJVTHJvV3BkYV83VVlwSkRGZU9IR193VmlLa0Z6M0Zrd3pFc0tVN3VvOTNvMFBsOTc3elZRQjBoOW5fLUFObWdXRVhzSlNMQ0VfQ3BvTVl3OS1NUU9JcDlVSy12V0pVajV4S2Z5TkZxdWo0eXBDaEJBZHRiVXBwYw?oc=5",
+     "date": "2026-12-08T07:08:00.000Z"
     },
     {
      "title": "Detroit Clutch open PWHL play with overtime loss to Vegas Vanguards",
@@ -978,27 +978,39 @@ window.SSAC_TRENDS = {
   },
   {
    "id": "startups",
-   "count": 13,
-   "fresh": 7,
-   "outlets": 12,
-   "ruleMatches": 4,
-   "score": 25,
+   "count": 14,
+   "fresh": 4,
+   "outlets": 13,
+   "ruleMatches": 5,
+   "score": 26,
    "sports": [
     "cricket",
     "basketball"
    ],
    "headlines": [
     {
-     "title": "Australian Cricket Infrastructure Fund Opens 2026-27 Applications to Victorian Clubs, Schools and Local Governments",
-     "outlet": "Ministry of Sport",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMWg3X2tzWGlzUElYZHJRQnBQeXFrSGNqQmEwV2ZCVFh6N1hnOXcwbGlGMnEzcjZzeTVCV3NlcFBGVWJxaVUtMF9hRWl3dTBVM0NScXlFTWFRZ2NYOWJQNzBOVnJKdE1WLS1UbXFEOFFCZXp0UGNVaVphWWYtX0tnaDh6RDlOT1NLZ0ZQX0tkaUhjeGhlUmdFUEY0N2F3Z0RRSndJN1RFLWFJXzlGMnJBdUc5OHBDMV95cU1wYWJMZFhTcktUdHNfWWNxZmcwdXl0Qm45cms2N2hPNzg?oc=5",
-     "date": "2026-12-09T22:03:05.000Z"
+     "title": "The Founder of Signature Athletics Is Rebuilding Youth Sports From the Ground Up, Starting With the Uniform Order",
+     "outlet": "Grit Daily News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00R2ZldXloX1ZHMXVxV0ktZnRBU1VJZGNaeDNuYlAzbk9idGkyZ1BHS25Vb3gzQ3FOUHhnSnRxUWd5VVlidDBhQXllekw4UWhPaWZSOXBZRTJlcjJIU2ZtRjgySk5pY3k1RHpYa2Z6QVl6aFJZaWc?oc=5",
+     "date": "2026-12-10T23:14:56.000Z"
     },
     {
-     "title": "Kalshi Promo Code MILE: Claim $55 Bonus in December 2026",
-     "outlet": "Mile High Sports",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q0lSQ2FiWkpESXdnN012cXlMdzkxcWNpYzV5bmhMcGFRc3c3ZGlxRUZBd2ZGeUJZS3pZbzVQUXYyXzJLU2V1TkpsblJLZHl5eHJUVVJDSmw?oc=5",
-     "date": "2026-12-09T20:16:14.000Z"
+     "title": "The Saudi Pro League Rule Change That Could Dramatically Disrupt the Transfer Window",
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnNJSTlyWHllTFFFS0k4MWo4MEVXVDFXRGNCWFVoSU1jVzhKYjRfSWtzT0p5Uk90T3EyNFZvLW41dnF0ck55anVvamx4NnhIMWlZSV9kTGw0eVM5d19WVDNsMkRyX0VkNnE5U2tMY2xrUFVmTHRRc1lzbm1janVBaVFxMFQ?oc=5",
+     "date": "2026-12-10T21:30:50.000Z"
+    },
+    {
+     "title": "Sports Tech Insights: What the 2026 VC Report Reveals About Funding and Exits",
+     "outlet": "GP Bullhound",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkJEVGV5bzNyR3hJeTU4WkZfNXRIWnpKVlM0LVNQNEdTc0V0bmhfMXZqcl83a2F1MkJzUl9WOGYteHhlS0RjZDVoZkdaTy1RakpqUndMY3RDM2FPSkhSSXpaclpCZ19sT01mSjJGd3NOMHJHbm1aOURqZXZHa04tbi1qcHFaeXlUSU5TN3hKak5URmtfZ3RZQ1A0UFlHZ213eExtdk9fNGRsaXppYS1UcGhKd0U?oc=5",
+     "date": "2026-12-10T11:02:27.000Z"
+    },
+    {
+     "title": "Her Circle Bizruptor: Megha Gambhir, Founder- Stupa Sports",
+     "outlet": "Hercircle",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1RhenMzblNMdWs1dDlPUXRydUtZRGtTbjUzUjZUX2dVN2FndG9uSWhpQXZHc190dkQ5TElGS2U4bXo3aS1oMzdHd3ZvZFo2aUFQSWg2TnVueU00dW42ZjViTzdHQXBwXy1JaUh4ejhkbmpyakozZHhLd2NLREJCNXdpYnRxamgtb2RqNFJLakJESVp1SV9jV3NTeWZwaU5nbi16a2hCVEtzRzhiR1Nvb1hJWWQyLUxHMG0zWmRB?oc=5",
+     "date": "2026-12-10T03:30:00.000Z"
     },
     {
      "title": "Cricket Players Push for Climate-Resilient Game as Heat, Smog and Storms Disrupt Matches",
@@ -1011,39 +1023,32 @@ window.SSAC_TRENDS = {
      "outlet": "Kalkine Media",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXFVeU8za0NLRFFJWFdTRXNGWVBpNVZuRWNqek11UFdwbHNfWjFBTHkxSHdYYWxGeEhTUEVES3h1a1dRdndiclF0TDF6Y3hYbUNXUmplUzZ3Rzd6emRDRnA5UGJrMWNrTmxTTEdqRmhqT1FnMzdOMTVkRjB5eTYwbWhSZmZLTXR0eno5dXFXOS1KamdrcGsyRmVqUUwyYW1TSTdLRm9iWjhUeTc4?oc=5",
      "date": "2026-12-09T01:44:00.000Z"
-    },
-    {
-     "title": "Nepotism Controversy Hits NBA as Report Accuses Joe Dumars’ Son of Disrupting Pelicans",
-     "outlet": "EssentiallySports",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnAwMnNhcGlkZ3ZXR083UUJyTFhrNGVqNjhuN3JEQWZHalZEZS0zdUxTdUJ6NHQ1T3ZpdDFSbHZnZTk2V05tX05BaW8tWUNUdW00T09KZVkxMUEtcnI3UUlMakpKQXZ2V0dBclJYcWlLMDdCNjJ5dHoxeVI1dTdTWHJDZXlJUnJrZ2V3Vlh5YW5oZmhST2JjbWNoSUJUQnNkWnRIMzFJX2RLdzVHbXB0YlJ6ZUFyMmRpZjdjamgxZ3RpeWpZdzE1dmFjT2hpOWZxUC02VlF6S1ZNcjhoTHY5RQ?oc=5",
-     "date": "2026-12-08T15:20:00.000Z"
-    },
-    {
-     "title": "From Web Summit Lisbon to local playing fields: making Europe’s digital sports revolution accessible to everyone",
-     "outlet": "Business Review",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWjJaeFZmZGY3LTZRcWtqbUh3RHpBbTJ3X3lDM0cwV251VmMtZy1oOUNRb1M1MENxcXVfOEZiTV9NR3N5cVlpYlFpOHdPNEpCTWpzcHd0Y29iSFVQWTRJRmVTUTk0TXhHblljcmZHdHFsNUZpaVk0VXpLRWRPZC05ekRYSm1oa0hGS1dndE9XbUZJT2xsNHhCdjAwbXFJU0Z4T2N3V2UzT1FZbU1zNEczSkgyMGpvUWZfakFocVVRTE9MOUVwU0w4VEJDMUJzbk1DdF9PNDhLeUZ2MDNZTy1QNTlPQWFqT0U5d3o3WXZqbnQ3QQ?oc=5",
-     "date": "2026-12-08T09:48:01.000Z"
     }
    ]
   },
   {
    "id": "careers",
-   "count": 10,
+   "count": 7,
    "fresh": 3,
-   "outlets": 10,
-   "ruleMatches": 3,
-   "score": 17,
+   "outlets": 7,
+   "ruleMatches": 1,
+   "score": 10,
    "sports": [
     "basketball",
-    "olympic",
-    "baseball"
+    "olympic"
    ],
    "headlines": [
     {
-     "title": "Dick Ebersol Resigns From NBC Sports",
-     "outlet": "Sports Media Watch",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXUwVU1Rckp2V2NlUnk0R0pjYzJfLUpaLTAwZnBnQy1YV0RxcFBFVm4wSUFYN2ZWZEtseWplQ3pjN1JHQUJKanlmUmlQYUhpWnZZMDhQZFg5S1VfSUZ1RnkxSlBXU0pRQi0zLVJPUW9rdWlobV9RdlB6SkNHQUk4SlRsTUY?oc=5",
-     "date": "2026-12-09T19:06:01.000Z"
+     "title": "New York Liberty hire James Wade to replace Chris DeMarco as head coach",
+     "outlet": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkQzWmFMMU1mN2hyWFlCUm9IMng3eWlEc25YMVpmYUxackxKTWt3M0VQOTFPbEhabS1VVWtGMngtb3l6cEFNQmJJd3lMM0pEYzBiZEY3TjM5b21OYTJkSnI4UHVrTzNEeUlZLXB5T3M1MWw2N1FvVXgtd3NmbkNEY3hXdnNBZ1NoVDBwSTFFejJUVHBVRE5MWS10T1BFNkxocXkxRkU0UmlXWmc2UE1DcmZUMFZrUEVrcXc?oc=5",
+     "date": "2026-12-10T22:46:00.000Z"
+    },
+    {
+     "title": "Michigan hiring Jake Dickert from CFP No. 4 seed Wake Forest as next coach",
+     "outlet": "Chicago Tribune",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS1U3aXpuS21FMVZqdF8tSWdPRU5KZFZZUnBYUHpQUE1XZEkwcnljc1hBMTdxZ1JndGx2Y0R4Y1d1X2xIa05mZGw1VWJkdmY4cWotTExmbjlhc24xZmRmeW1VQU9OVFlVWW4yWUVBS19FMGlvTXJuSFdHcmVKRXFFejNPOVhWZE9vMFZKNlZB?oc=5",
+     "date": "2026-12-10T21:20:19.000Z"
     },
     {
      "title": "Indiana Fever turn to NBA executive to build winner around Caitlin Clark",
@@ -1068,12 +1073,6 @@ window.SSAC_TRENDS = {
      "outlet": "Tuko News",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTBJVjVPdUhNZVJlSUZzZnVMZDExR2k2cXV2WnNnQS1UOVJLak5ILXEzN1hvdm5PNEZZR3QwZFdxZExOMWhhb0NnMlJRVzBtZnM2eWI5OEMtRjRXU2pSMmphRmVnQXd4Y2FDTkQ3ODg2YnduZVFWeGhsM1Q5SmY1UjdHTWRqeHpsYm1nOVEwZHJIRU52ekpSTHM2bHhwb01NUmFvVzU3d1Y?oc=5",
      "date": "2026-12-05T08:26:25.000Z"
-    },
-    {
-     "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
-     "outlet": "Deadline",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkVDMkhXTGRpNFFvSXdvaG9Gb3owTVAydno5LUx1aU9xNTZSRzdRcWZ0RF81enlxMXVMWkxNYUg3WWRkcEkzeks4TjJ5QlZVMDRMQS1iMkpGRXYtZHhvNWlRTmxRQ1FjUDJEQ3lzY181S2tON2dMcTdteGpDTkZ6MFE1dWRoX0JrYmV4bA?oc=5",
-     "date": "2026-12-04T19:59:00.000Z"
     }
    ]
   }
@@ -2559,6 +2558,32 @@ window.SSAC_TRENDS = {
     "mind": 37,
     "startups": 25,
     "careers": 17
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "scores": {
+    "fans": 450,
+    "ownership": 446,
+    "global": 422,
+    "college": 405,
+    "betting": 337,
+    "youth": 335,
+    "women": 291,
+    "athletes": 271,
+    "roster": 217,
+    "media": 211,
+    "leagues": 160,
+    "ticketing": 146,
+    "sponsorship": 132,
+    "health": 113,
+    "tech": 94,
+    "impact": 78,
+    "climate": 65,
+    "strategy": 35,
+    "mind": 31,
+    "startups": 26,
+    "careers": 10
    }
   }
  ]
