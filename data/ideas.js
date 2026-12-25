@@ -1,500 +1,425 @@
 // Written by scripts/write-ideas.mjs (daily). Panel ideas drafted by Claude from the week's headlines.
 window.SSAC_IDEAS = {
- "updated": "2026-12-24T17:06:59.470Z",
+ "updated": "2026-12-25T17:08:36.129Z",
  "model": "claude-sonnet-4-6",
  "source": "Claude via MIT Parley",
- "newsAsOf": "2026-12-24T17:05:45.782Z",
+ "newsAsOf": "2026-12-25T17:07:23.477Z",
  "ideas": [
   {
-   "id": "n-2026-12-24-global-1",
+   "id": "n-2026-12-25-fans-1",
+   "topic": "fans",
+   "sport": "basketball",
+   "format": "panel",
+   "title": "Public Money, Private Vision: Anatomy of a Billion-Dollar Arena Deal",
+   "pitch": "As Dallas advances a $3.2 billion arena project and Chicago weighs multiple stadium sites, cities face pressure to justify public investment. This session examines how franchises model economic impact, negotiate public financing, and design venues as year-round urban anchors.",
+   "why": "The Dallas City Council vote and the ongoing Chicago Bears site debate put municipal stadium finance at the center of sports business conversations this week.",
+   "questions": [
+    "How do teams separate genuine economic impact from inflated projections when making the case to city councils?",
+    "What revenue streams beyond game days make a $3 billion arena financially sustainable for both the franchise and the city?",
+    "How does the year-round district model change the risk profile of public financing agreements?"
+   ],
+   "headlines": [
+    {
+     "title": "Dallas City Council Makes Headway on $3.2 Billion Mavericks Arena Deal Downtown",
+     "outlet": "Construction Review",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYy1YNVRRaEpPVDNTQl93UGJrNUVGTy1wTEhSVEZwdTZoSHJkMTI2UE5rSW9CcU9pNUl6NW1kZ2VwZlI3TVA5cDlWc2REN2EtU2xxcmJYcjVOZEd2Z0xvZTFxVTcwT3VKSXFVZDdub1k2WUdKS2NydWhYbVlUaloyWWd4bFB4NTNzVDBCVlB4YVFvcjBNNENvbnVwWUlmbkFPbFBWVmJ5OUJ1MWpTb1hPMmhGbjVhYms?oc=5"
+    },
+    {
+     "title": "All the Chicago Bears new stadium sites proposed in 2026",
+     "outlet": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenBQMVZ0OGZ3aGU4bzNrNjJxY2UtdzhQS1c5YWtPZlZ5QjBmOXhiSEVIU2xkR05NOXdYMmJEbThXU24yQXVpUFNvZmRaME5tZUxoSUc5ODBodjFnN3c5czBxd2xneHBKNFk0am5rUjdJWXpwWG03VmhWbjZFdDcyQmNUR3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-fans-2",
+   "topic": "fans",
+   "sport": "football",
+   "format": "fireside",
+   "title": "Ticket Platforms as Experience Partners: Beyond the Transaction",
+   "pitch": "The Rams partnership with Vivid Seats signals a shift from ticket vendor to fan experience partner. This session explores how teams are integrating secondary market platforms into first-party data strategies, loyalty programs, and in-venue spending to build lifetime fan value.",
+   "why": "The Vivid Seats and Los Angeles Rams deal announced this week reframes secondary ticketing as a full fan engagement layer, not just a resale channel.",
+   "questions": [
+    "How do teams structure data-sharing agreements with secondary market partners without cannibalizing primary ticket revenue?",
+    "What metrics determine whether a fan experience partnership is delivering measurable lift in satisfaction and retention?",
+    "How does integrating a resale platform affect pricing strategy and the perceived fairness of ticket markets among fans?"
+   ],
+   "headlines": [
+    {
+     "title": "Vivid Seats Becomes Official Fan Experience Partner of Los Angeles Rams",
+     "outlet": "TicketNews",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWl9RRWNoZnpETmdlNzZaMUhWYlhwUGQxYUlXVDdfRDYxSmhxYmR5WEtTdU0weWtRa096Z1JpcndyeHZkaUpkU2poRDZ5Nng5TGdrUHhSRzVWV1pYQmxDcXg4UDY4STU1OENFbmVQbWxwRHRfRmlxdDNpOWh2RFFRNkl6dXM2Yi0zd3FuOU9rVzI4OHBKclNZTVVuSmhnd2Vic1BCQ1lORC1oS2s?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-fans-3",
+   "topic": "fans",
+   "sport": "football",
+   "format": "research",
+   "title": "Winning the Couch Argument: What Makes Fans Choose the Venue",
+   "pitch": "NFL fans publicly criticized a Christmas Eve broadcast experience while stadium projects multiply nationwide. This research session quantifies the gap between at-home and in-venue experience quality, identifies the amenity and atmosphere variables that tip the decision, and models investment priorities for operators.",
+   "why": "Fan backlash over the NFL Christmas Eve game this week sharpened the debate about whether leagues and venues are doing enough to justify the cost of attendance.",
+   "questions": [
+    "Which in-venue variables show the strongest statistical relationship with repeat attendance among fans under 35?",
+    "How should operators allocate capital across connectivity, food and beverage, sightlines, and social spaces to close the comfort gap with home viewing?",
+    "When fan sentiment turns negative in real time, what data signals can venue operators act on before the experience is permanently damaged?"
+   ],
+   "headlines": [
+    {
+     "title": "NFL fans claim league should be 'ashamed' after disastrous Christmas Eve Game",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdzZERDNQbTktLTZXUmVRTkQ0azc1NGJMWE9TRm45RGF0OUpVREhELWNzYksycE1rRExSSE1fTU5TbXFmT1M4bHM1bHpoSlBCdTk5d2Iwa1RBNlpyQkhRS01sS3JhUzVCWXRUS014dmM5T3lpc3YtaVZia2s0ZkdXVGlXZU4yM1FsQ2Z1R0t2Uk51NEF6NGp1d2V5eW9BUzlZeDNrRV9oZV9sU0JsUER6TEdpdXhzcEhCN3cxSW05TGZJMG1GRVJnejItdkZEWFROUDlJ?oc=5"
+    },
+    {
+     "title": "All the Chicago Bears new stadium sites proposed in 2026",
+     "outlet": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenBQMVZ0OGZ3aGU4bzNrNjJxY2UtdzhQS1c5YWtPZlZ5QjBmOXhiSEVIU2xkR05NOXdYMmJEbThXU24yQXVpUFNvZmRaME5tZUxoSUc5ODBodjFnN3c5czBxd2xneHBKNFk0am5rUjdJWXpwWG03VmhWbjZFdDcyQmNUR3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-global-1",
    "topic": "global",
    "sport": "olympic",
    "format": "panel",
-   "title": "Securing LA28: The Analytics Behind a $1 Billion Safety Budget",
-   "pitch": "FEMA's $1 billion commitment to LA28 security raises urgent questions about risk modeling, resource allocation, and data-driven planning for mega-events. This session examines how organizers use analytics to balance safety, cost, and operational scale across a sprawling multi-venue Games.",
-   "why": "FEMA's $1 billion LA28 security unlock this week makes the operational and financial analytics of mega-event safety an immediate industry priority.",
+   "title": "LA28 on the Clock: Building the Olympic Business Case",
+   "pitch": "With LA28 two years out and athletes already in training pipelines, how should sponsors, venues, and broadcasters allocate resources now? This session examines revenue modeling, audience segmentation, and market-entry timing for the most commercially complex Games in history.",
+   "why": "Athletes are publicly mapping their LA28 paths right now, making sponsor and media investment decisions urgent heading into 2027.",
    "questions": [
-    "How do organizers build predictive models to allocate security resources across dozens of venues simultaneously?",
-    "What data sources inform real-time threat assessment during a multi-week event of Olympic scale?",
-    "How do budget overruns in security planning affect sponsorship structures and host-city revenue projections?"
+    "How do rights holders model return on investment when audience behavior across sports differs so sharply at a home Olympics?",
+    "What data signals from Paris 2024 and the 2026 World Cup are most predictive of LA28 commercial performance?",
+    "How should brands sequence activation across the crowded 2027 sports calendar to avoid fatigue before the Games open?"
    ],
    "headlines": [
     {
-     "title": "FEMA unlocks $1 billion for LA28 security",
-     "outlet": "Inside The Games",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2s0TlgzaEZZOGp6dVgxRWVGTEo4OFBiUF96MGVOZnJzTm5kUk1MdEI5V0c3XzVSZ1hOeXVPY2ZMcmcwdVNSd1VYdlhMVGNvU3VzaC1lcFFGUEF4aG1ySFloazFEc1VzUlZaMkVuQjFnS1g3WUYtaXFTTmp3OE55V0hOUGMwalU?oc=5"
+     "title": "Sports calendar 2027: A month-by-month guide to the biggest events of the year",
+     "outlet": "Olympics",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVhLWUNRT3B2UXVFYk9mSjJCcUx2d0EtYWFHYXpiWDV5TktibW93MHJtdUNzQ2lQLUR2bnBKNVM5UzFpalY0LXkyZ1NyeExOVTQyRWM1UXVfbkJiakNITFdKZ1VpV2R1OXh4dG1iLVpYR3htdHpZRjRhTXV6WWFDUVBJYUFucTQ0Z180?oc=5"
+    },
+    {
+     "title": "How do Olympians spend Christmas? LeBron James and LA28 hopefuls reveal all",
+     "outlet": "Olympics",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnNZY3Rra2czcjhHNEtLdll2QTFWT1djaWZibVI2U1lIY181aFlzYjBxNlYyUnFOa3FQTjVVRWR5NkNBSW50U05jYXBpWk80RXVpdkNjLVFBZ3F2aHZVcmNvc3FvbnVqb1V1MjJieWdqaXBiUWdBS3MtR2hDalB4dTMzY0JvVXViS3hYb1hwUUExZ0g2eGd6NXAwSHpPMnZ5Y3VISXFZd2Nrdkxs?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-global-2",
+   "id": "n-2026-12-25-global-2",
    "topic": "global",
-   "sport": "baseball",
-   "format": "fireside",
-   "title": "The Long Road to LA28: Qualifying, Broadcasting and Building a Global Audience",
-   "pitch": "With LA28 qualification processes extending into 2027 and 2028, rights holders and federations face a prolonged commercial window. This session explores how leagues like WBSC use qualification timelines to grow international fanbases, drive broadcast deals, and optimize athlete marketing strategies.",
-   "why": "WBSC's confirmation this week that LA28 qualification runs through 2028 highlights the extended commercial and analytics opportunity mega-event qualification cycles create.",
+   "sport": "lacrosse",
+   "format": "panel",
+   "title": "Emerging Nations, New Markets: Lacrosse and the Olympic Inclusion Fight",
+   "pitch": "The Haudenosaunee Nationals' push for LA28 inclusion raises hard questions about how governing bodies, analytics teams, and commercial partners evaluate non-traditional sports for Olympic entry and the revenue opportunities that follow recognition.",
+   "why": "The Haudenosaunee silver medal and ongoing LA28 inclusion campaign put the economics of Olympic sport qualification directly in the news this week.",
    "questions": [
-    "How do federations use qualification event data to identify emerging markets and prioritize broadcast investment?",
-    "What analytics tools help rights holders convert casual qualification viewers into committed Olympic-cycle fans?",
-    "How does a multi-year qualification window change sponsorship pricing and audience measurement models?"
+    "What quantitative framework should the IOC use to assess commercial viability when evaluating a sport for Olympic inclusion?",
+    "How do smaller national federations build the data infrastructure needed to compete for governing-body recognition and sponsorship?",
+    "If lacrosse earns a spot at LA28, what does the market-entry playbook look like for a sport with limited existing broadcast deals?"
    ],
    "headlines": [
     {
-     "title": "2026 Year in Review: The LA28 Qualification Process will continue in 2027, complete in 2028",
-     "outlet": "World Baseball Softball Confederation (WBSC)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0VRVS10aGhQNXZDcmE0am40R3lqYXRzcloxMjJYUG1KaVV3ZlhhcGdOaHJDdzg1dzVsRmpEUnBQS250R3p1Y3NSVE0teG1NbS1mLVEtMldIUFhZRzRrSGZnV3ZtM3NMUGdMaDJPSGowMTVUb2duMWtwdGNmcGQ4dVNTdzhiLWZmSzlGam1tQlBMV2RQLW9Xdm15Z3lLVWNmM3JBOFhVTVhnRWpqVzY1aFJQQ1VVdw?oc=5"
-    },
-    {
-     "title": "FEMA unlocks $1 billion for LA28 security",
-     "outlet": "Inside The Games",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2s0TlgzaEZZOGp6dVgxRWVGTEo4OFBiUF96MGVOZnJzTm5kUk1MdEI5V0c3XzVSZ1hOeXVPY2ZMcmcwdVNSd1VYdlhMVGNvU3VzaC1lcFFGUEF4aG1ySFloazFEc1VzUlZaMkVuQjFnS1g3WUYtaXFTTmp3OE55V0hOUGMwalU?oc=5"
+     "title": "Haudenosaunee Nationals Celebrate Historic Men’s Silver Medal at Global Lacrosse Games, Continue Push for LA28 Olympic Inclusion",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG91OFY1bTZOUlVpb1l3SmRlQXlXMktyS0pyOUwwcGhOMW9FckNuTFBVUjlUVmNqWDdtaVEyYUtjTU5GRlVpeHc2LXg2OEZ4Nm5NREpMQjUtNGxmVi1OUnZ6aThFaS1XS1c1YXFDTjdxUlVPcmRMWjhGT0hlb2Z6TlMyVmFramNJRjJtTmFwdlRBSG5BZENQVmJaaE9QTkNZaGowdm9sS2VOTzllRklZ?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-global-3",
+   "id": "n-2026-12-25-global-3",
    "topic": "global",
-   "sport": "olympic",
+   "sport": "soccer",
    "format": "research",
-   "title": "Beyond the Podium: Youth Olympics Data and the Pipeline to Commercial Stardom",
-   "pitch": "Youth mega-events are increasingly talent-discovery and brand-building platforms. This session examines how federations and analytics teams use Youth Olympic Games performance data to project athlete commercial value, guide national investment decisions, and forecast which sports gain mainstream traction by LA28.",
-   "why": "Youth Olympic Games competition results this week spotlight the growing role of early-stage athlete analytics in long-term federation and sponsor strategy.",
+   "title": "After the World Cup: Sustaining Soccer's North American Momentum",
+   "pitch": "The 2026 FIFA World Cup rewrote attendance and media benchmarks across the continent. This session uses post-tournament data to ask how leagues, cities, and federations convert a mega-event spike into durable fan bases, infrastructure returns, and long-term commercial growth.",
+   "why": "With the 2026 World Cup now complete and its results freshly analyzed, the window to translate tournament data into long-term strategy is open right now.",
    "questions": [
-    "What performance metrics from youth mega-events are most predictive of senior Olympic commercial breakout?",
-    "How do federations translate youth event viewership data into actionable decisions about sport development funding?",
-    "Where does athlete brand valuation modeling currently fall short when applied to teenage competitors on a global stage?"
+    "Which host-city markets showed the strongest post-tournament growth in domestic league engagement, and what variables explain the difference?",
+    "How do you model the depreciation curve for World Cup-driven sponsorship value as the event recedes and LA28 begins to dominate attention?",
+    "What role does women's soccer analytics play in sustaining momentum given the Women's World Cup also concluded this year?"
    ],
    "headlines": [
     {
-     "title": "Youth Olympic Games finalist Samuel Wachter of Austria: ‘I thrive on competition’",
-     "outlet": "International Gymnast Magazine Online",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzFyZHh5V2ppZzNhMFhxTXUwdlZCaWlTMzZrc0NkNks1MEp4dl8zUkxjUUcyVkdFc2otclE5NDFIWEVFVGdSdEtyLXZNbG5iV0FWcmRlN2ROYjJGMmI0TDA5aExjYk8tNjlNT3c0a2lhZU56VFlaZjJwVFNOallkSUJhRXl0MW1tOE5qQnNqMS04RW5UeVBxSEdpa204TFBFZWFJeGtxN0VaOWd1eURjS1ZB?oc=5"
+     "title": "Spain's Glory, Ronaldo's Goodbye, Messi's Heartbreak: FIFA World Cup 2026 In Review",
+     "outlet": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOThISHY3ekp3YUk4VlI1ZTVvdGZmV25hb0Q3cTM1NmZRWS0yTjIzb3FhRmg3V2xhQ2RCYWtFdVZrWS10c1JvX1lGdWs2Z1I1bnBSSS13aGtiVVEyY19rRE9lZGxXMnlQMGJYRVRkYTEzMEM3bmN1bFZBeXZ4UzBOcVBYTmRycjdvUWJvX3J0X1FzdDhta1pvMFIwck9ZUnBuSWNOdkZDaDA4RVVnM3d4ZElwWHBqNVdudE9WRTZpWjNCM3RVOEZSVXhncUV6OEg20gHWAUFVX3lxTE5kazRZNUI5XzBKdnh0Y0w0TVJXanRGNjNkbGtVU25Sb2hPTHBrcFBlU1hqSzdmdEstdU5QSEhfX2F2eklUUXluc2FqSk96aUtNVFdCelo3NVdhSDhhdjdVU09VYjZjMlZ5SV9CQl9yQXd4a3ZiY0tmbkpud0dyOURLRmhuTjFBMzUwNzJqQmYtUzBtVUx3NDk1WnVmWG8tek1FWXRtNVlWRVlxMTh3a2Jfa2Z4MTZ3RDZaaHFSVlFKb0w2aEg5VF81dFB3UkpzR0xEN1BfakE?oc=5"
     },
     {
-     "title": "2026 Year in Review: The LA28 Qualification Process will continue in 2027, complete in 2028",
-     "outlet": "World Baseball Softball Confederation (WBSC)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0VRVS10aGhQNXZDcmE0am40R3lqYXRzcloxMjJYUG1KaVV3ZlhhcGdOaHJDdzg1dzVsRmpEUnBQS250R3p1Y3NSVE0teG1NbS1mLVEtMldIUFhZRzRrSGZnV3ZtM3NMUGdMaDJPSGowMTVUb2duMWtwdGNmcGQ4dVNTdzhiLWZmSzlGam1tQlBMV2RQLW9Xdm15Z3lLVWNmM3JBOFhVTVhnRWpqVzY1aFJQQ1VVdw?oc=5"
+     "title": "Top 10 stories from Berlin at Women's World Cup 2026",
+     "outlet": "FIBA",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVd2ZXlYM3dXSGxEQW9KVTd1TVdTWkl5TUpIVHJaWm0zMXBSM2MtQUxudTRVcEQtaEtBVW5CVHotQVpmeld0YzN4S0pRaUdyc2VrZXVVZTcyNXZtTTZCdnFrQktweG9yZnJfSmtMM0NpTE84eXE2VHdUTzQ2bDVaNnRGS2JJYUR2dTlGYVN5QjlwUExZMVE5bTJ2TTk1aUwxUVBqdHZieXRGdFdXUGlYZm5HcDd6Z0hJckl3S0diRUk4RlZ2cDUwSA?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-fans-1",
-   "topic": "fans",
-   "sport": "",
-   "format": "panel",
-   "title": "Stadium Deals, Public Money, and the Politics of Groundbreaking",
-   "pitch": "New stadium projects in the US and UK are hitting legal, financial, and political walls. This session examines how franchises model public-private financing risk, navigate approval processes, and keep opening timelines credible when a single court ruling or funding dispute can cost years.",
-   "why": "Legal roadblocks threatening the Browns stadium and hard-won court victories for Oxford United and an EFL club this week expose how fragile stadium project timelines remain.",
-   "questions": [
-    "How do franchise finance teams stress-test a stadium business case when legal or legislative risk can materialize at any stage?",
-    "What data models help teams and municipalities agree on economic impact projections that hold up in court or public scrutiny?",
-    "When a project slips by two or three years, how do teams model the revenue and fan-relationship cost of that delay?"
-   ],
-   "headlines": [
-    {
-     "title": "EFL club get final green light to build new £150m stadium",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRW11ZV9mdHhWWHpCN1FwSWFPWGZjU18wbTl4Sy1ycmM0SXN3dVVDLTZyT1loWGxGX3JaLUhlTGg0TFltQmRxa1BBbVNkZjlpeUxZTDdaWk1fdDdNdDNVRzcwdnZtc3VsNWFaaXBTMDl4RUdZYVlLZWhSMDc3NVllb1FtVlVYQ3ZjRVlHNzU1U0pkR3haN1E2YkhHR3ZOQQ?oc=5"
-    },
-    {
-     "title": "Browns new stadium hits major $600m legal roadblock putting 2029 opening date in jeopardy",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEd5QlpRT2ExTTZCRWpFYmg0Q3JGVzNyUkxhM2hOQlJiVExZY0k4eE1wcjFnT1ZZQWxjejM2T2lScGc4eWYwUWlMdVVpMFZtWUVnOUlySERadDZkdDFrczAxU3JyWm1teTgxVV8xYUV3MDAzRTF6djV3TXhaeTZVdXFNUllvT3RjYS1oZ3g1NFloMXZjZWRvTi1oeFRBUzBLTEE?oc=5"
-    },
-    {
-     "title": "Oxford United’s new stadium plans clear final legal hurdle in huge Court of Appeal decision",
-     "outlet": "Football Ground Guide",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTFaVU5SNnNiUmdSd09EeEVmMS1iQlZTWUdqb0k3U21Ob3RPZkNCSUd4ZWlhb3poVHJmUGZCcEZwU1JiaDNqNW5OYVZKN19YMEVoWHdXM3lZdEMyLUIxNkUwaUlYb1RXdk9mS09odzFUQUlYMXI2dXNHUV9lVnZkQlJNZktEdGEzZzA3NEtzTHJ4QnM3LTNYV1NJTTlFc3RoUVVNdXJrSDkzcU8zRmI2NWNMVUhlVHh4RENzR2txUzZXa1JsallDVVF6dWU?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-fans-2",
-   "topic": "fans",
-   "sport": "",
-   "format": "panel",
-   "title": "Beyond Game Day: Designing Venues as Year-Round Revenue Engines",
-   "pitch": "Modern stadium projects are pitched as mixed-use districts, not just game-day destinations. This session asks how teams underwrite non-game revenue, what tenant and programming mixes the data support, and how year-round activation changes the fan relationship calculus.",
-   "why": "Multiple stadium approvals finalized this week, each justified partly on district-development grounds, making the revenue modeling behind those promises urgent and timely.",
-   "questions": [
-    "What share of a new venue's projected revenue needs to come from non-game events before the business case changes materially?",
-    "How do teams measure whether a year-round district actually deepens fan loyalty rather than just adding foot traffic?",
-    "What analytics infrastructure needs to be built into a venue at construction rather than retrofitted later?"
-   ],
-   "headlines": [
-    {
-     "title": "EFL club get final green light to build new £150m stadium",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRW11ZV9mdHhWWHpCN1FwSWFPWGZjU18wbTl4Sy1ycmM0SXN3dVVDLTZyT1loWGxGX3JaLUhlTGg0TFltQmRxa1BBbVNkZjlpeUxZTDdaWk1fdDdNdDNVRzcwdnZtc3VsNWFaaXBTMDl4RUdZYVlLZWhSMDc3NVllb1FtVlVYQ3ZjRVlHNzU1U0pkR3haN1E2YkhHR3ZOQQ?oc=5"
-    },
-    {
-     "title": "Oxford United’s new stadium plans clear final legal hurdle in huge Court of Appeal decision",
-     "outlet": "Football Ground Guide",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTFaVU5SNnNiUmdSd09EeEVmMS1iQlZTWUdqb0k3U21Ob3RPZkNCSUd4ZWlhb3poVHJmUGZCcEZwU1JiaDNqNW5OYVZKN19YMEVoWHdXM3lZdEMyLUIxNkUwaUlYb1RXdk9mS09odzFUQUlYMXI2dXNHUV9lVnZkQlJNZktEdGEzZzA3NEtzTHJ4QnM3LTNYV1NJTTlFc3RoUVVNdXJrSDkzcU8zRmI2NWNMVUhlVHh4RENzR2txUzZXa1JsallDVVF6dWU?oc=5"
-    },
-    {
-     "title": "STEVE FINAN: Why did council ‘flag’ Camperdown land to Dundee FC for new stadium?",
-     "outlet": "The Courier",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVAtMnJFaFdsWGJncHhtaXZzRkFXYXNZcXhSZ3JJWVpBR3lnM0txbFpPUEw2QzZyZmZmZTR4V1hwTGVld0JKbEcwV09uWnU1M1lLSjZaVTVKR1JFNzE0Zno5VlJCcV8wRWM5anRRRElMc2xIa2V4alkyaThCX0VBaWY4NlVidy1XTXIxY25XWmhJc01PNGRTNGVhODVMUk9zWk00MEpySVhycEp1YUhrTjI2dVoycjZBdWdxSWQ4NVJFN0o2RUxYNU1PQXhpUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-fans-3",
-   "topic": "fans",
-   "sport": "",
-   "format": "panel",
-   "title": "Winning the Couch Competition: Attendance Analytics in New Venues",
-   "pitch": "Getting fans off the couch and into seats is the defining challenge as new stadiums open. This session explores how teams use first-party data, pricing models, and in-venue experience design to convert casual viewers into repeat attenders in a new building's honeymoon window and beyond.",
-   "why": "A wave of new stadium announcements this week raises immediate questions about whether shiny new venues alone drive sustained attendance or whether smarter analytics are required.",
-   "questions": [
-    "How long does the new-stadium attendance bump typically last, and what data signals tell you it is fading?",
-    "What in-venue experience investments show the clearest causal link to repeat attendance among younger fans?",
-    "How should teams sequence their first-party data collection strategy when a new building gives them a rare clean-slate moment?"
-   ],
-   "headlines": [
-    {
-     "title": "EFL club get final green light to build new £150m stadium",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRW11ZV9mdHhWWHpCN1FwSWFPWGZjU18wbTl4Sy1ycmM0SXN3dVVDLTZyT1loWGxGX3JaLUhlTGg0TFltQmRxa1BBbVNkZjlpeUxZTDdaWk1fdDdNdDNVRzcwdnZtc3VsNWFaaXBTMDl4RUdZYVlLZWhSMDc3NVllb1FtVlVYQ3ZjRVlHNzU1U0pkR3haN1E2YkhHR3ZOQQ?oc=5"
-    },
-    {
-     "title": "Browns new stadium hits major $600m legal roadblock putting 2029 opening date in jeopardy",
-     "outlet": "talkSPORT",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEd5QlpRT2ExTTZCRWpFYmg0Q3JGVzNyUkxhM2hOQlJiVExZY0k4eE1wcjFnT1ZZQWxjejM2T2lScGc4eWYwUWlMdVVpMFZtWUVnOUlySERadDZkdDFrczAxU3JyWm1teTgxVV8xYUV3MDAzRTF6djV3TXhaeTZVdXFNUllvT3RjYS1oZ3g1NFloMXZjZWRvTi1oeFRBUzBLTEE?oc=5"
-    },
-    {
-     "title": "Oxford United’s new stadium plans clear final legal hurdle in huge Court of Appeal decision",
-     "outlet": "Football Ground Guide",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTFaVU5SNnNiUmdSd09EeEVmMS1iQlZTWUdqb0k3U21Ob3RPZkNCSUd4ZWlhb3poVHJmUGZCcEZwU1JiaDNqNW5OYVZKN19YMEVoWHdXM3lZdEMyLUIxNkUwaUlYb1RXdk9mS09odzFUQUlYMXI2dXNHUV9lVnZkQlJNZktEdGEzZzA3NEtzTHJ4QnM3LTNYV1NJTTlFc3RoUVVNdXJrSDkzcU8zRmI2NWNMVUhlVHh4RENzR2txUzZXa1JsallDVVF6dWU?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-college-1",
+   "id": "n-2026-12-25-college-1",
    "topic": "college",
    "sport": "",
    "format": "panel",
-   "title": "The Protect College Sports Act: Winners, Losers, and the Analytics Gap",
-   "pitch": "The Senate's landmark bill reshapes roster limits, revenue sharing, and sport viability overnight. This panel stress-tests the data behind which programs survive, which sports get cut, and how athletic departments should model compliance risk and resource allocation.",
-   "why": "The Protect College Sports Act passed the Senate this week, forcing athletic departments to immediately model its sport-by-sport financial consequences.",
+   "title": "Protect College Sports Act: Policing Agents, Protecting Athletes, Building Markets",
+   "pitch": "The Protect College Sports Act targets unscrupulous agents operating in the NIL marketplace. This session examines how federal intervention reshapes athlete representation, compliance infrastructure, and the analytics pipelines athletic departments need to vet deals and protect roster integrity.",
+   "why": "The Protect College Sports Act advanced this week, with athletic directors already reacting and analysts debating its market consequences for NIL deal flows.",
    "questions": [
-    "How should a mid-major athletic department use scenario modeling to decide which non-revenue sports to protect or cut under the new roster and budget constraints?",
-    "What data signals best predict whether a program gains or loses competitive advantage when federal roster limits are enforced uniformly?",
-    "How do smaller markets like Buffalo differ analytically from Power 4 programs when stress-testing the bill's financial impact?"
+    "How should athletic departments build compliance and deal-verification analytics systems under a federally regulated NIL framework?",
+    "What data signals distinguish legitimate NIL representation from the predatory agent behavior the Act targets?",
+    "Does federal oversight create a more liquid or more restricted NIL marketplace, and how do programs price that uncertainty into roster planning?"
    ],
    "headlines": [
     {
-     "title": "The Protect College Sports Act could stabilize some sports while hurting others",
-     "outlet": "Michigan Public",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0pnY3kzc1lwWWswYm14eXRmQjRlYl9Sby0weTNhaXJpX1dYeFdjOHZCYXV5QkFjc1JEYjRfQkRwb3RKblNiLUdDZFhzam8tVGMzOGlxcXFvVUI1Q21uUk41ekhpdFJyOC1aWnhtbXUtYUZnWlhzNU9wUmxGSUhibE82cWNUTXlsV3YyWDFxWDIxM3dCZ3FneFQ0Wkp3MTFUN3Bfcnc1WnFQTENBaTA4Z0plMTVHeHhTTGJDRVBTc3BJeFFyVmxB?oc=5"
+     "title": "Local athletic director reacts to Protect College Sports Act",
+     "outlet": "WEAU",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcXhHVkNQTmo3TGxqM1o5dlhuTEpjVzVLS1JFczRheFdFX254YTRqOG5PWkFabEFtSWxXNlU4a1RwOWlMU1ZxRGZIeDk1YWxrd0NXRDJ5NEtMV2E5b3g5cDJWVGlJY2NTM2ZscGVQbXFmeFQ0alJPTHNpX0hkOUdyUnRfd3pOVDJEaHNNTlh6ZjY2TDNP0gGoAUFVX3lxTFBqaTNrTVdic2hXWmlIWlZIQl9zaHRRWk5nb0RvNHZocWQ4akFsV01ZdlQ1WmJncWpDXzh3STJqZVNQN0UxQllCSk1vR1VoNGNjWlNYdUVfTHZSQmlvbHVseTRibWpacVdKNlFZUEZONU9wTm5rVnhfc2NaV0lNeUZrWnpfZVlZdElGcDE3Ynd2RWdmMVFxaWdGbEh2MktPaDVCSjM2QXZYaw?oc=5"
     },
     {
-     "title": "Connelly: Pros and cons of the Protect College Sports Act",
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2NDb2pvdWZ6U2tYSHlPQklFR3lJQ19KY05UcW9ndWNhQVpUckVnMFNkSFRFbWNWUjZHWWYwMW1xSTY3anp2RjNKeHA1clp6RmFNVXptcTFXTlJuc2JlX3hMNXJNR1R0Z1ZSRTNEM1d0Q0FMS04xcWE0LXh2cjhTZV93czU1STVJWFZ2Mk93bVZpWloy?oc=5"
-    },
-    {
-     "title": "How the Protect College Sports Act could affect Buffalo’s college sports teams",
-     "outlet": "WIVB News 4",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWXNjaDJUM181LTRNUGVRMVN2SmZGNmQ0Vmh2Y2o3dU1nRFVIV1VUckcyVDJFdmFpU0hBSTBlb1kzWlZGdVFKM2NkUGxFdmN4b1RsR1g1Um96Vk5ZY0EyYmgxRVJ3eHZLT1JDc095djd0dDFLOVROMFNfalBRdmF5ZEUxeksyN2lpaUpGLUZ0YVMwWVpJMWZtV3FPX1MwTXhwUlpsY3dGYUNpNktqQkc3a09ZOXQ4ZjJlZ0w4ekZDTWdfS0p2amh4TDVjdVVfUThabWJZNDNNLXZDVDdkTm02dks1TdIB6AFBVV95cUxNcWdJU2g5cE9PSkdCenBhdzM3YVFtcHVEcnlOTHBUMGNodm5qUnM3aTBaZHh3VjdCRzVIcnFQRHc0ZUo5Rk5YOHdQdU1NN2hUTTRxNUViQmhmMWtpZUZSeXhXc1dHNTNSTjhuVHA2R1JOellWZVdyOVJoR2xrZElKSzh5c2tfUVFmNGQ4TmNWRW9sN3lkcEZQUy1vczlFRmZuRU9TM1V1amNGN3c1NHY3Snd3eGIzRjNuZll4Sm13TXB5Z3hrOWQxcHN6c3g2MzczVGJOOTJZWVZ4TUtsQnBaclk5VEdIVHNF?oc=5"
-    },
-    {
-     "title": "The Protect College Sports Act passed the Senate. What now?",
-     "outlet": "The Cavalier Daily",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVlpuOVpXZ1NjS01NMHRDdk5yQUF0c3hjQmktRjU3eUVmY3otVjQ4RTVsTDg3czNjQkY4OTBpcFB2X2Njb1B0NVY4bVlJQm5GY01mX2ZNUXJBaGFuczhDRnJaLXB0dE1UckpLVUZGcm5qbnQ0WkNMUHhzSkVkbFI4QjN3bkFUTXRYUW1aNFM5MW1BN0FJZV9Fd1Z6eGlFRHdOU1hXbllR?oc=5"
-    },
-    {
-     "title": "Senate takes first step to overhaul college sports system",
-     "outlet": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb01MU25sbVJRbkpxV1o5WDBYYTc4MTh4VjZBNXpfc1JmTHVzcThQaUxGTmlocVBITWpHNE9PUjJHVVdaeHhuRklBMF95bzRwbXdlb296c3kxbG5TdXJrT1drRjVQQTZGT0V6T05ZVXhxbGJwZXRCRE1Ea3NueFB2WldLZkdsWkx4YXhPemhIdFg1WGFLamNJdHB0R1DSAaIBQVVfeXFMUFV1cC0wb0dxNW93bFVpcnRHZFNuQXA5MllUaHNUZlNiOVBZOWx5ZFhla2tEOEpQXzNoMzRUSVdzdzlhZHJyZUhUTDJyWE5CYUhxSWF0aGd0WWZFWkREbTZUM1NJTTM1LXJBNjl3enhFdW00aGhxRUZfMHNjUFJQcTJLaFJVZVRCM0x2dXBZRmhEa2ppblpQMWQ5dThKOTZuTV9B?oc=5"
+     "title": "The Best Thing About the Protect College Sports Act? Phony and Unscrupulous Agents Out!",
+     "outlet": "Pokes Report",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNFpDVFNCblppR3pYNlNtdU52Zl9KVHY1WmpKV3V2Nm0yQ0YxdUJoUWZDQjhmbFM1OUw1akFLck1OUi1DSVdKS2tSdmxscFlfNTdFeFpOdmlNY2Y4WEJMR0dXR0JYa3kwVllTZHR4RWdJTmttMUJuV0N3WURVWXJsaU9adWNmaENoMy1ZOXNoemJIQ0ZGcUpyc29tMDhodXZUc1NGTkIxMUN3LU1XdnVJR3ZONWZSNXc?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-college-2",
+   "id": "n-2026-12-25-college-2",
    "topic": "college",
-   "sport": "baseball",
+   "sport": "football",
+   "format": "panel",
+   "title": "The Transfer Portal as a Talent Market: Pricing, Timing, and Analytics",
+   "pitch": "With Alabama defensive backs and Fresno State skill players entering the portal this bowl season, athletic departments are running real-time talent markets. This session analyzes portal timing strategies, NIL valuation models, and the data infrastructure teams use to buy and sell roster assets.",
+   "why": "This week's wave of portal entries and bowl opt-outs illustrates how post-House settlement revenue sharing has accelerated roster turnover into a year-round market.",
+   "questions": [
+    "What quantitative models best predict a player's NIL market value at the moment of portal entry versus signing?",
+    "How do bowl opt-outs affect a program's NIL budget calculus and recruiting yield for the following cycle?",
+    "Can smaller programs like Fresno State build analytics advantages that offset resource gaps when competing in the portal market?"
+   ],
+   "headlines": [
+    {
+     "title": "He was a big weapon for Fresno State football. Now he plans to enter transfer portal",
+     "outlet": "Fresno Bee",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdDNfYVBsQkFxU1B5Z0p4aTFQNE9VRERTVGJMOHFsNVN2ekd0YjNEbktlUUVEWkxKSmRhamJLWEpxcjRjS0hDTWxQVmw1dzk0WG5HYjFjU3Q5RGhwTEsxOE5Sc015UmtJaWxOMHl4LWI2aGJET2h4YXo4NFJQbjl5VGhGZDdYcmNwYjl3c0pqRU9IckZKVG1EZC1YcHdYek85ZWR5RGl5dTllM03SAasBQVVfeXFMTmZGcXBnaE9UTzRqTm9NelR6WGxLal96YTlnRU90QUFwc25VZ092NW9OOVBRNHpNMEl2UlZ2cHF0cFJEOVR0bEpiWlNXNVlCZlpVR3ZFUG5acGNmNGZzNV90djlUbTJleFNPdkxxWHlYbkNxcENYOUhqVVV1eEprT2RNd0o1ZGJFLVlhdWpUZlU1dWRabzd3LW9mallkcFcxSldZNGF2QzhMQ0sw?oc=5"
+    },
+    {
+     "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Alabama DB Leaves",
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-college-3",
+   "topic": "college",
+   "sport": "",
    "format": "research",
-   "title": "NIL Caps and Little League: Where Does Federal Regulation Stop?",
-   "pitch": "A new Little League NIL policy signals that federal and governing-body regulation is creeping below the college level. This research session examines how tiered NIL restrictions across age groups affect talent pipelines, valuation models, and long-term athlete earning curves.",
-   "why": "Little League's new NIL participation limits this week show that the regulatory boundary around athlete compensation is actively shifting below college sports.",
+   "title": "Gambling Data Meets NIL: Integrity Risks and New Revenue Streams",
+   "pitch": "Legal sports betting generates rich performance data on college athletes who now earn NIL income, creating both integrity vulnerabilities and potential commercial opportunities. This research session models the intersection of betting markets, athlete valuation, and the compliance obligations facing athletic departments.",
+   "why": "This week's spotlight on sports betting integrity problems arrives precisely as NIL contracts tie athlete brand value directly to on-field performance markets.",
    "questions": [
-    "How do analysts value a prospect's NIL potential when earning restrictions vary by age tier and governing body?",
-    "What does early-career NIL restriction mean for the statistical relationship between amateur exposure and professional contract size?",
-    "Can athletic departments build recruitment analytics that account for NIL policy fragmentation across youth, high school, and college levels?"
+    "How do betting line movements correlate with NIL deal activity around college athletes, and what does that signal about market efficiency?",
+    "What data-sharing obligations should exist between sportsbooks and athletic departments to protect student-athlete integrity under a NIL regime?",
+    "Can the same behavioral and performance analytics used to price NIL deals help compliance officers identify early warning signs of integrity risks?"
    ],
    "headlines": [
     {
-     "title": "New Little League policy establishes limits for players’ NIL participation",
-     "outlet": "PennLive.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeVY4empXSTI1RjQtRzNWU2pKeHNnYi1sVWdzSWVYWG1MbUppdEhzWnFHRG1nZk13ZElPNHJ3QkE1UTBqVDMtUkZGSXRDY0hlSWlJc1A2M2pCR3ItV2JtazFkejAwSVNycm9BTFNremVjMGVwekVZNTFzSDIyWVl4RTlVcEktWllMcDRPU2Nodzl0d1FtV2pTQ0xyQWxEQ2MxZ1Q2M1FDbnRqQnJLSGJ5Zk9YZ21IZkXSAcsBQVVfeXFMTUJWd3d0UkhjWTRXZUxhTlVEVzlCa29oQmYwLWh6c0doMElnT1ZuSHdWMC1ZQWdCX1FpNFVOQmppR0xiOFFWcEhwSDAtajFTV3pBMWZkQmdPbVB0OVJGSEVsXy1VNmVwV1hqVURhRi0zQWhYSUxOUmQ5azNkSEh6d0pxcEdzQThsQnJEbWxybWlhQ0JZUEI3T2VBTXAxNEdSQTVOVGZ2MUE1UHVFR1YyVHRQZ3FxS01tWV90MWNZbHJwSGNoRlR0TDVPeHM?oc=5"
-    },
-    {
-     "title": "Senate takes first step to overhaul college sports system",
-     "outlet": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb01MU25sbVJRbkpxV1o5WDBYYTc4MTh4VjZBNXpfc1JmTHVzcThQaUxGTmlocVBITWpHNE9PUjJHVVdaeHhuRklBMF95bzRwbXdlb296c3kxbG5TdXJrT1drRjVQQTZGT0V6T05ZVXhxbGJwZXRCRE1Ea3NueFB2WldLZkdsWkx4YXhPemhIdFg1WGFLamNJdHB0R1DSAaIBQVVfeXFMUFV1cC0wb0dxNW93bFVpcnRHZFNuQXA5MllUaHNUZlNiOVBZOWx5ZFhla2tEOEpQXzNoMzRUSVdzdzlhZHJyZUhUTDJyWE5CYUhxSWF0aGd0WWZFWkREbTZUM1NJTTM1LXJBNjl3enhFdW00aGhxRUZfMHNjUFJQcTJLaFJVZVRCM0x2dXBZRmhEa2ppblpQMWQ5dThKOTZuTV9B?oc=5"
+     "title": "Sports Betting’s Integrity Problem: Fixes, Addiction, and College Sports",
+     "outlet": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1VibGdrLXJjbTdFaDh3T3MzQVZ0LUtaY2NaNHE1TFBTNmVlaHh1aDdlTUZudFFTa1J3TGdhb2lyX01lMmduNlJ1QS1mMUVkdnFTbElpaExQQUFOcUlZR1RhZUhLOFF3MURtdEdxdDlINTNoRHJnVkpQc1V1MlVVUy1Rd3AyZE5NOU9pdjRB?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-college-3",
-   "topic": "college",
-   "sport": "",
-   "format": "fireside",
-   "title": "Legislate, Negotiate, Allocate: Building the Post-House Athletic Department",
-   "pitch": "With the House settlement reshaping revenue sharing and the Protect College Sports Act rewriting federal rules simultaneously, athletic departments face a dual compliance and capital allocation crisis. This fireside examines the analytical frameworks departments need to survive both shocks at once.",
-   "why": "The Senate's passage of the Protect College Sports Act this week collides directly with House v. NCAA revenue sharing obligations, forcing departments to manage two seismic financial changes together.",
-   "questions": [
-    "How do you build a dynamic budget model when federal legislation and a legal settlement are both changing the revenue sharing math at the same time?",
-    "Which roster sport generates the most defensible return on NIL investment under the new federal constraints, and how do you measure that?",
-    "As athletic departments function more like front offices, what organizational data infrastructure separates programs that adapt quickly from those that fall behind?"
-   ],
-   "headlines": [
-    {
-     "title": "The Protect College Sports Act could stabilize some sports while hurting others",
-     "outlet": "Michigan Public",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0pnY3kzc1lwWWswYm14eXRmQjRlYl9Sby0weTNhaXJpX1dYeFdjOHZCYXV5QkFjc1JEYjRfQkRwb3RKblNiLUdDZFhzam8tVGMzOGlxcXFvVUI1Q21uUk41ekhpdFJyOC1aWnhtbXUtYUZnWlhzNU9wUmxGSUhibE82cWNUTXlsV3YyWDFxWDIxM3dCZ3FneFQ0Wkp3MTFUN3Bfcnc1WnFQTENBaTA4Z0plMTVHeHhTTGJDRVBTc3BJeFFyVmxB?oc=5"
-    },
-    {
-     "title": "Connelly: Pros and cons of the Protect College Sports Act",
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2NDb2pvdWZ6U2tYSHlPQklFR3lJQ19KY05UcW9ndWNhQVpUckVnMFNkSFRFbWNWUjZHWWYwMW1xSTY3anp2RjNKeHA1clp6RmFNVXptcTFXTlJuc2JlX3hMNXJNR1R0Z1ZSRTNEM1d0Q0FMS04xcWE0LXh2cjhTZV93czU1STVJWFZ2Mk93bVZpWloy?oc=5"
-    },
-    {
-     "title": "The Protect College Sports Act passed the Senate. What now?",
-     "outlet": "The Cavalier Daily",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVlpuOVpXZ1NjS01NMHRDdk5yQUF0c3hjQmktRjU3eUVmY3otVjQ4RTVsTDg3czNjQkY4OTBpcFB2X2Njb1B0NVY4bVlJQm5GY01mX2ZNUXJBaGFuczhDRnJaLXB0dE1UckpLVUZGcm5qbnQ0WkNMUHhzSkVkbFI4QjN3bkFUTXRYUW1aNFM5MW1BN0FJZV9Fd1Z6eGlFRHdOU1hXbllR?oc=5"
-    },
-    {
-     "title": "Senate takes first step to overhaul college sports system",
-     "outlet": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb01MU25sbVJRbkpxV1o5WDBYYTc4MTh4VjZBNXpfc1JmTHVzcThQaUxGTmlocVBITWpHNE9PUjJHVVdaeHhuRklBMF95bzRwbXdlb296c3kxbG5TdXJrT1drRjVQQTZGT0V6T05ZVXhxbGJwZXRCRE1Ea3NueFB2WldLZkdsWkx4YXhPemhIdFg1WGFLamNJdHB0R1DSAaIBQVVfeXFMUFV1cC0wb0dxNW93bFVpcnRHZFNuQXA5MllUaHNUZlNiOVBZOWx5ZFhla2tEOEpQXzNoMzRUSVdzdzlhZHJyZUhUTDJyWE5CYUhxSWF0aGd0WWZFWkREbTZUM1NJTTM1LXJBNjl3enhFdW00aGhxRUZfMHNjUFJQcTJLaFJVZVRCM0x2dXBZRmhEa2ppblpQMWQ5dThKOTZuTV9B?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-ownership-1",
-   "topic": "ownership",
-   "sport": "",
-   "format": "panel",
-   "title": "Streaming Giants, Billionaires, and the New Economics of Sport",
-   "pitch": "Private capital and streaming platforms are reshaping how franchises are bought, valued, and monetized. This panel examines what these forces mean for revenue models, competitive balance, and the analytics frameworks teams use to justify sky-high valuations.",
-   "why": "Record franchise valuations and the accelerating entry of streaming giants into sports rights make this a defining inflection point for ownership economics.",
-   "questions": [
-    "How do streaming rights deals change the revenue multiple investors use to value a franchise?",
-    "What new data capabilities do private equity owners demand from team front offices that traditional owners did not?",
-    "When franchise valuations outpace on-field revenue growth, what metrics actually justify the premium?"
-   ],
-   "headlines": [
-    {
-     "title": "The top ten most valuable sports franchises in the world",
-     "outlet": "Daily Investor",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDlmaUIxT1RQRXV5eFB6RXZ0V0VLbkkzVm9tUGhncVJNc095RnU0ZGowbGpDdFJaSUpLXzlDRUhSMkhLUjdZcHNDc1d1WFp2ZzhNZWxZT1dCNEdTTWxTTlhBZHJsTjUtQ0ZXTkh0a2dGNngxWENKSmNGWlRzUHRqcWtYdEpmUEhQam9tM29RY0czeFpfTmoya1JzV0M?oc=5"
-    },
-    {
-     "title": "Are streaming giants and billionaires changing the economics of professional sport?",
-     "outlet": "Invezz",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG94dDlUMEZXOVpUTWZETFlkOU0tUUV0Sl9zUXgtS3UxZ19wbS1MX2hXR2p3X2VHbU41SW5xXy1LdEFyU05OQXZHaERsTFIwTW9jNW8zWndvSXFJNVcydHNFbU54S1A4YXZJQlpNeld5NTMxV0U0Sk1tbmRfTDExOFFtZUtodmc2M1U4UERuMlVMc21PeldES25yaWhVRklwMnZFMkx0dlFCRzhRQTAwaE1VZjc5cUJrQmFSZFZn?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-ownership-2",
+   "id": "n-2026-12-25-ownership-1",
    "topic": "ownership",
    "sport": "basketball",
-   "format": "fireside",
-   "title": "Athlete Sponsorship Deals as a Balance Sheet Item",
-   "pitch": "When a star athlete competes in a rival brand's gear after a sponsorship ends, it exposes the fragility of endorsement assets. This session uses analytics to quantify sponsorship value, risk, and the cost of deal lapses for both brands and franchises.",
-   "why": "This week's story of a premier player wearing a competitor's shoes after his sponsorship ended highlights how quickly endorsement value can erode.",
+   "format": "panel",
+   "title": "Local TV Rights in Crisis: Who Pays When Deals Break Down",
+   "pitch": "Regional sports networks and team owners are clashing over the value of local broadcast rights. This session examines how franchises should model, negotiate, and hedge local media deals as streaming fragments audiences and traditional RSN partners seek exits.",
+   "why": "Simultaneous lawsuits between Charter and both the NBA and the Lakers expose a systemic breakdown in the RSN business model that every franchise must now plan around.",
    "questions": [
-    "How should teams and brands model the financial exposure when an athlete sponsorship lapses unexpectedly?",
-    "What data signals best predict the remaining commercial lift of an athlete endorsement in its final contract year?",
-    "Can sponsorship analytics justify the cost of exclusivity clauses that prevent exactly this kind of brand confusion?"
+    "How should teams model the financial risk of an RSN partner attempting to exit a long-term deal mid-term?",
+    "What leverage do teams actually retain when a distributor controls access to millions of local households?",
+    "As streaming replaces cable, what contract structures best protect a franchise's local media revenue floor?"
    ],
    "headlines": [
     {
-     "title": "Durant Scores 26 Points Wearing Nike Basketball Shoes After End of Sponsorship Deal",
-     "outlet": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tNEd6WG9yWmVLQU5yVlF3VmFYTjBMbm14TUdfdnN3bzFfaTFidzU1WHVNdTZUNzNVWUdNdk14Q2d3WnF3UmJERllXa0JkQXk5VGFNa3JTZEx3T0ZpOHFLM19hTWZqbmVyNlZ3Q3F3?oc=5"
+     "title": "Charter Communications (CHTR) Asks Judge To End Long Term NBA Rights Deal",
+     "outlet": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSUlSR2Exa2dRc0FqLUhBNEdxWDVkOEFpUnpWREViN2w0SkZUdG5oZnZ2V3JNMXBPVGVVMnlYY2dHTTFjMmlCOGFuRzMzQjFhS0tnNlVNWmRjRjlFX253YTAybEQ0WHJ3MGZzWllJakdEZjRTQjBMRmtvWGpzZy1tT084OHpOVzZpNV9hTHF6TjBKbmNCSTlQaWlkYXE1SUNaS2pUYzhaY3V4SkJiemNteEJHNGtMZnFoczBLaVN5djhKLXgxdHFQZ29CREdadmFJRFhr0gHYAUFVX3lxTE15WDM5N29iV1h3RjNlODA0bzcxMFcxVFRGdDVLeWRyYTdrZlFVRW1KaEpuM3FDaWlRMW15V2h6Y3BodUczS1RKb1pHamhxTlFSdDlGREJLMXhwUjlTVmZxTThPZG9UQnBVM09nX0hQeDFfUDl3anBVSFdyY0ZfX0J4SGFpRmh3ZkRGcDVfQmdnamZ6MkZOS3U5dk1GX3l6eVlLYl9OWVF4X1piTE5TMzR1QkFHU1pHS2ptc2hrY1ZxSmF5Q1dNMTNyT3k2THFCS3ZuU2E4d2ViRw?oc=5"
+    },
+    {
+     "title": "Lakers Sued by Charter Over $200M Annual TV Deal",
+     "outlet": "Front Office Sports",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWQxcFMxLXZCUG1pVGNRV2pxMXJoMUJVUTBNRUZma19RTDMwdmUtVnBrcFhVZnp4c1BYOUVuT0JfWXJSakpVX2JKTW92ZmFEbUVuQ09VSEhGd1gxbmtMZVRDWlNvSFowOVNnVE9jUXE5MGo5aG5LQlJ0X1YxaFRuU2JXN2diYTA5c01ESmNsVQ?oc=5"
+    },
+    {
+     "title": "Spectrum SportsNet sues Lakers amid dispute over local media rights deal",
+     "outlet": "Sports Business Journal",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDNVbnBabEExRVhfVEFLOHBrUUlaM2NFaG1fTGpwbDJmeVMza0xCbXZ5RGVXQWREakNROWpJb2s0RHFwYWdoMlFkckFiZWxSZ3NzY3pLVEFRY295VGh6X2x1cEFnUlQtODU3ZmJObm5BSFllTEVyQzhNdm0zeW1XTjBFU3JMcUFfanBrV3NzRkdPZTY1OEVuekNKc3lTVXd4bE5uUmJLaTRRNFNaaUtfaG41VFBfUXBHT3RreTJLd29LdTVnbGVQYWNSSQ?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-ownership-3",
+   "id": "n-2026-12-25-ownership-2",
+   "topic": "ownership",
+   "sport": "basketball",
+   "format": "panel",
+   "title": "Public Dollars, Private Gains: Pricing the Modern Arena Deal",
+   "pitch": "Billion-dollar arena projects increasingly rely on public financing, creating complex negotiations between franchises and municipal governments. This session uses analytics to assess how cities and owners can structure deals that deliver measurable shared value rather than one-sided subsidies.",
+   "why": "The Dallas City Council advancing a $3.2 billion Mavericks arena deal puts public-private stadium finance back at the center of sports business strategy.",
+   "questions": [
+    "What data frameworks best measure the genuine economic return a city receives from a publicly subsidized arena?",
+    "How do franchise valuations shift when a new arena is financed primarily with public versus private capital?",
+    "At what point does the size of a public contribution become a reputational or political liability for a franchise?"
+   ],
+   "headlines": [
+    {
+     "title": "Dallas City Council Makes Headway on $3.2 Billion Mavericks Arena Deal Downtown",
+     "outlet": "Construction Review",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYy1YNVRRaEpPVDNTQl93UGJrNUVGTy1wTEhSVEZwdTZoSHJkMTI2UE5rSW9CcU9pNUl6NW1kZ2VwZlI3TVA5cDlWc2REN2EtU2xxcmJYcjVOZEd2Z0xvZTFxVTcwT3VKSXFVZDdub1k2WUdKS2NydWhYbVlUaloyWWd4bFB4NTNzVDBCVlB4YVFvcjBNNENvbnVwWUlmbkFPbFBWVmJ5OUJ1MWpTb1hPMmhGbjVhYms?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-ownership-3",
    "topic": "ownership",
    "sport": "",
    "format": "research",
-   "title": "Youth Sports Infrastructure as a Commercial Asset Class",
-   "pitch": "Purpose-built youth sports facilities are attracting naming rights deals and turf conversion investments. This session analyzes whether youth sports venues can generate returns comparable to professional facilities and what analytics inform those capital allocation decisions.",
-   "why": "Recent expansions at venues like Publix Sports Park signal that private capital is treating youth sports infrastructure as a serious investable asset.",
+   "title": "Grading the Decision Room: Analytics for Sports Business Choices",
+   "pitch": "Front-office and ownership decisions carry measurable financial consequences that are rarely evaluated with the same rigor applied to player performance. This session builds a framework for retrospectively and prospectively scoring major sports business decisions using publicly available financial and market data.",
+   "why": "A fresh retrospective ranking of the best and worst sports business decisions of the year highlights the absence of consistent analytical standards for evaluating ownership-level choices.",
    "questions": [
-    "What utilization and revenue-per-field metrics do investors use to underwrite a multi-field youth sports complex?",
-    "How do naming rights valuations for youth facilities compare to those for professional venues on a per-seat or per-visitor basis?",
-    "As synthetic turf conversion costs fall, how should operators model the break-even against grass field maintenance over a ten-year horizon?"
+    "What quantitative signals most reliably distinguish a sound long-term business decision from one that only appears successful in the short run?",
+    "How can analysts separate owner skill from favorable market timing when assessing a decision's outcome?",
+    "Should franchises publish internal business decision audits the way they publish player analytics, and what would that require?"
    ],
    "headlines": [
     {
-     "title": "Publix Sports Park Reaches 12 Synthetic Turf Fields After AstroTurf Converts Three Grass Fields",
-     "outlet": "Youth Sports Business Report",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlV5Ml9BYUNMdU52eXR4dG15XzZwcHltbGNzbExiMlIyUE9zY0ttM2JKRURvVVlzajNNYVhIV184YUp3b1VNQ2JYTXZSQV9vaDJpNlVFcmQ1N2ppcmYzQjVVbXFvV1RnaXU4aDhIWTZITktYbkpCWjBseEhhR19ZaDM1SkdRV0dzNENiWnhJNjJPM0FmLTV2cHpRRmkyMFRWdDNSVE5zNG1QU0hTcFp1LXhMeUFOVkNX?oc=5"
+     "title": "The 2026 Awfulies: Best and worst sports business decisions",
+     "outlet": "Awful Announcing",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnJQdndFTlRqVGhUR1BvbWp1ckNPRjFXemFHVjFWRWFnNUpSQm5IazdUZF9KUkF3ZTBPbE8xMXRNOTdGQV9CMDBXMTdmYU45WHVUQXhKUFdzZk9teWllY2FVVldrNGt0cHlIWngxcmxVczRlbmY4X2U5V1BranIwRDVpMC15R0tkWDNwc1RwUkZiSk9kOGlIUTFGVDAyajloT09NWXlUM196d0pVamp6b2RWTQ?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-women-1",
+   "id": "n-2026-12-25-women-1",
    "topic": "women",
-   "sport": "hockey",
+   "sport": "basketball",
    "format": "panel",
-   "title": "Building the PWHL: Roster Strategy, Suspension Policy, and League Integrity",
-   "pitch": "The PWHL is only a few seasons old but already managing complex roster decisions, player discipline, and rookie development. This panel examines how a young league builds credible operations and competitive balance through data and governance.",
-   "why": "Recent PWHL news covering a one-game suspension, strong rookie performances, and active game play signals a league rapidly maturing and facing real operational decisions.",
+   "title": "New Leagues, New Leverage: Mapping the WNBA Free Agency Ecosystem",
+   "pitch": "Unrivaled and other emerging leagues are reshaping player power and roster construction ahead of 2027 WNBA free agency. This session examines how cross-league relationships, salary structures, and network effects are rewriting the analytics of talent valuation.",
+   "why": "Reported connections between Unrivaled and WNBA rosters signal that the 2027 free agency market will be unlike any before it.",
    "questions": [
-    "How should a new league design suspension and discipline systems that are perceived as fair without established precedent?",
-    "What analytics do PWHL front offices use to evaluate rookie talent when historical data on the league itself is so limited?",
-    "How does competitive balance policy differ for an expansion-era league versus a mature one, and what metrics signal the league is getting it right?"
+    "How should WNBA front offices model a player's market value when her leverage now includes options in competing leagues?",
+    "What data signals best predict how cross-league relationships translate into team-building decisions at free agency?",
+    "Can smaller-market franchises build analytical frameworks that compete with higher-profile teams for top free agents?"
    ],
    "headlines": [
     {
-     "title": "Former Penn State Women's Hockey Forward Katelyn Roberts Suspended By PWHL For One Game",
-     "outlet": "Onward State",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVdjd3dtVTZBamctUXFOTzl3RlR4NGp2RjltWnQ1cGFUdU9mMks0VEcwWmRnSzd2ZnprbzEwZW9kOXhDaXZOSTVheVF5ckNnNnNfUlprckotdTZQcWg4ZVBmWmFsQ3ctSHdVeEMtN2kxTkc2NGhmQkVFWGVHX0NPRjN4dERVQlQzNHN4X1VsRzh0V3Jpc1ppTWs1VmxiQVVmekM0bXlpQWZwZlJ4WUlLZ3pDUnBleFBWRGN1ZjFMRQ?oc=5"
-    },
-    {
-     "title": "PWHL notebook: Rookies Edwards, Simms off to strong starts",
-     "outlet": "NHL.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEhLVzIyUTZTdHN3MERfN2JJeDFhVFhja25lbXY4MjNlNGxUdG9udV9zdGktbTN1TW8zTi1TckFERW1yZHl2c21hTmV6ZDZFMERoVGt1UGJ3RGVUOVZhUVZDZGVIX0REeUJnLURrMER1Q0x2dV9lWkJDLWtLZVZoU2dVeHJudHY1el9pR2Nydkw?oc=5"
+     "title": "5 Unrivaled Connections That Could Influence 2027 WNBA Free Agency",
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2NIOUdveUNWQVJBbkpseGxMMTNUU1FXbW4zNnFrbU1RMkZCNWxpMXpXZFc4N3NYRFVkLVVqcG1OcUozRW8wcjI4UmZkeG45eFkzR1o4SEQyZlRCVUtNa1AyVndQMDdROFBfUjZYZnV2MVdoMEZOVGFaQ01IdU9YaUFnMWVTRnk2dXZhd0dlaElrS3V6aktWZDFGbFhqV0RDUENFdC1jM2RJX3IzNzN2b1g1bzljc0lzeVpjYklzS1JSalU?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-women-2",
+   "id": "n-2026-12-25-women-2",
    "topic": "women",
-   "sport": "soccer",
-   "format": "panel",
-   "title": "Transfer Markets in Women's Soccer: Valuation, Analytics, and Club Strategy",
-   "pitch": "The NWSL is attracting international talent and making notable acquisitions. This session explores how clubs build analytical frameworks to value players across different leagues and how transfer market sophistication is reshaping team construction in women's soccer.",
-   "why": "The acquisition of a top European midfielder by a newer NWSL club highlights how transfer market activity in women's soccer is accelerating and demanding sharper valuation tools.",
+   "sport": "basketball",
+   "format": "research",
+   "title": "Measuring What the Box Score Misses: WNBA Player Evaluation Gaps",
+   "pitch": "When a player outperforms dozens of peers by conventional metrics yet goes unrecognized, it exposes flaws in evaluation systems. This session investigates which statistical frameworks are still undervalued in women's basketball and how teams and media can close the gap.",
+   "why": "Recent debate over a player being snubbed despite outpacing nearly 50 WNBA peers highlights persistent blind spots in how the league evaluates performance.",
    "questions": [
-    "What data sources and performance metrics do NWSL clubs rely on when evaluating players from European leagues with different competitive contexts?",
-    "How do clubs model the financial return on a high-profile transfer given the still-developing sponsorship and media revenue environment in women's soccer?",
-    "As player movement increases, how do smaller-market NWSL clubs build roster strategies that can compete without top transfer budgets?"
+    "Which advanced metrics in men's basketball have been successfully ported to the WNBA, and which have failed and why?",
+    "How do sample size constraints unique to an 82-game versus 40-game season affect the reliability of player ratings?",
+    "What role do media narratives play in shaping award outcomes, and can analytics organizations push back with better public data?"
    ],
    "headlines": [
     {
-     "title": "Denver Summit FC acquires one of the NWSL's best midfielders, Kenza Dali",
-     "outlet": "Denver7",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NoTHAxNHJTNGZXNzVFSERLRjUzMkhGQXViQkl0aUtzV09SUDRERmhEaEoyb3VjdzQtdnNQT3QxZ05ieWlXVnRLV3RLLUd3T2I4emJ5NEdUZnpzMTNSMmo2ckxZWFBJMUIxNF9BYzZ5M1JOc0JUM0hiUjBpMHltMURFOVFkMEZjMHllbFFpbFRCVUNSSERhc1JPMG96ZTBRUjhtS3dnZV9hUXIwdEFKRWswQUNaWi1fOWc?oc=5"
-    },
-    {
-     "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-     "outlet": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYzVRcjRjUmxadmo1SENyTFM5QlJuSmlhSTNnZm95TjlXcEhmaGFic2YxLW9VX1NRc00yWmg5RmV3NDlyUDRMTEdUbDhHWlEtc1BXR0ZRRV9WNFF1UWU0TkNwWmFkM2dFT01hTENaUlFDR2ZtZm0zRjMyTmVuRHBfQkJIOHZ5alVnVC1DMkYyXzRfSzFidFFlVEpaTDJzRnly?oc=5"
+     "title": "Sophie Cunningham Snubbed Despite Outdoing 49 WNBA Stars, Leaves Former US Athlete Stunned",
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd1BveVlLejNsd0ZTbWNMYzVMcW5tNFh2SlVib2xoazZldzR1R3poWnNKMXRPcXJaMUx6bXdwRkV4aEFINzV4dy0xZ05uMDRQX3VIcXJKTmpPZklXWFQwZVZpRTJHMVFpQzdKbV9JZlBESUh6M0xhSUlzajdpWFpWY2dxdVVtemFDQXVRQmw5S0xpYkQ5SVpmeTB3cjM?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-women-3",
+   "id": "n-2026-12-25-women-3",
    "topic": "women",
-   "sport": "olympic",
-   "format": "panel",
-   "title": "Eligibility, Inclusion, and Governance: Analytics Behind Gender Policy in Sport",
-   "pitch": "With the IOC confirming gender eligibility frameworks applicable through the LA28 cycle, sports organizations face pressure to ground policy in science and fairness. This session examines how data, medical research, and governance intersect in defining competitive categories.",
-   "why": "The IOC gender testing framework confirmed for LA28 makes this one of the most consequential and contested governance questions heading into the next Olympic cycle.",
-   "questions": [
-    "What quantitative standards should governing bodies require before an eligibility policy can be considered scientifically defensible?",
-    "How do leagues and federations balance legal risk, athlete privacy, and competitive integrity when designing gender eligibility processes?",
-    "What role can sports analytics researchers play in informing policy debates that have historically been driven by politics rather than data?"
-   ],
-   "headlines": [
-    {
-     "title": "IOC Gender Test applicable for LA28",
-     "outlet": "Sailweb",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iNGMwYlFfNmFMWHNkUkRIX0V1eFJtdzdIT1MxcWpqV1ZsOUdOOGlOUXMyekV0TExYbjN1eS1PaHhEeGpWbVpodUY4aDczMzB3YUVaSWVFLW1uWkRHS050Z0k1Q3lTQ2xxSmZjdjJUZXc3WUlvM3VGRnBtUjd6Zw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "n-2026-12-24-betting-1",
-   "topic": "betting",
    "sport": "",
    "format": "panel",
-   "title": "The Human Cost Ledger: Measuring Problem Gambling in Legalized Markets",
-   "pitch": "As North Carolina posts record betting handles, new research surfaces troubling public health signals. This session examines how operators, regulators, and universities can build responsible gambling analytics into the core business model, not bolt them on afterward.",
-   "why": "A new report tied to North Carolina's record sports betting growth raises urgent questions about whether the industry's measurement frameworks adequately capture harm alongside handle.",
+   "title": "Building a League from Scratch: PWHL's Analytics and Growth Playbook",
+   "pitch": "The PWHL is turning rookie standouts into marquee assets in just its second season. This session explores how a nascent league builds the data infrastructure, scouting pipelines, and commercial partnerships needed to sustain and accelerate growth.",
+   "why": "Early strong performances by PWHL rookies show the league is developing star power fast, raising urgent questions about valuation and monetization.",
    "questions": [
-    "How should operators weigh handle growth metrics against population-level harm indicators when reporting to regulators?",
-    "What data-sharing agreements between sportsbooks and public health agencies would actually move the needle on early intervention?",
-    "Can a Power 4 university model for monitoring student gambling behavior scale to statewide surveillance programs?"
+    "What does a first-generation data infrastructure look like for a league that had no historical tracking baseline at launch?",
+    "How do you price sponsorship and media inventory when audience measurement tools were built for more established leagues?",
+    "What lessons from the WNBA's expansion arc are most and least transferable to a hockey league with a different ownership structure?"
    ],
    "headlines": [
     {
-     "title": "As NC sports betting hits record highs, report raises concerns about the human cost",
-     "outlet": "Greensboro News and Record",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3gwODBOWVRKQ0VyaHUzcXFFMjBQNGRFODh0cEhVUy0xckJZY003cEl4WFhBR1ljNFB4MWtzYjBDXzZVVklQb0plR2psck5fQU8zRmJLTS1LYU9obWxYaktXV2lyQV9SUXhxSlhkNWl2Z3dlWlFaRE1SX01WUEppNlo3WUZqanZSdEhZcUpNc29zLXBybEVr?oc=5"
-    },
-    {
-     "title": "Without Fanatics, US Sports Betting Handle Would Have Fallen In November",
-     "outlet": "Legal Sports Report",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDdvRkNOaGRrQXpZbmtHSlJOYlQzVm94NHFzbnNZY2tiY2VBeUNNbXludmoyVjJ0cnpCVHVkdlhVWnYtTjdhRC1peFR0SWotZ3RjNmZBaE9kNmhBQU9wU0YyOV9nR2NBYWU4TjQwRTZaRmhDZUpLUWxGalRGV1Y4MDlGSWdCLXQ1T05PdFNsN2VxUk5ISGNkdFlvUjVwajhfN1gzUy1fdWpYbHBxT1llRmM0aw?oc=5"
+     "title": "5 Unrivaled Connections That Could Influence 2027 WNBA Free Agency",
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2NIOUdveUNWQVJBbkpseGxMMTNUU1FXbW4zNnFrbU1RMkZCNWxpMXpXZFc4N3NYRFVkLVVqcG1OcUozRW8wcjI4UmZkeG45eFkzR1o4SEQyZlRCVUtNa1AyVndQMDdROFBfUjZYZnV2MVdoMEZOVGFaQ01IdU9YaUFnMWVTRnk2dXZhd0dlaElrS3V6aktWZDFGbFhqV0RDUENFdC1jM2RJX3IzNzN2b1g1bzljc0lzeVpjYklzS1JSalU?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-betting-2",
-   "topic": "betting",
+   "id": "n-2026-12-25-youth-1",
+   "topic": "youth",
    "sport": "",
    "format": "panel",
-   "title": "State by State, Dollar by Dollar: The New Sports Betting Regulatory Frontier",
-   "pitch": "Missouri just launched legal betting apps while North Dakota is still drafting its enabling framework. This session maps the regulatory patchwork facing operators, dissects how state-level design choices shape handle and market concentration, and asks what a rational national floor might look like.",
-   "why": "Missouri's market launch and North Dakota's framework deliberations, arriving in the same news cycle, illustrate how fragmented state-by-state rollout creates compounding compliance and analytics challenges for operators.",
+   "title": "The Injury Epidemic: Analytics, ACL Risk, and Youth Athlete Safety",
+   "pitch": "ACL tears among youth athletes are prompting families, clubs, and insurers to demand better data. This session examines injury prediction models, early specialization risk factors, and how organizations can use analytics to protect young athletes and reduce long-term liability.",
+   "why": "A Sacramento family's public account of multiple ACL tears spotlights a growing crisis in youth sports health that demands analytical and policy responses.",
    "questions": [
-    "How much does the sequencing of state launches, early mover versus late adopter, affect long-term market share for multi-state operators?",
-    "What specific regulatory design choices, tax rate, number of licensees, online-only versus retail, most reliably predict healthy handle growth?",
-    "If a federal baseline standard emerged, which current state frameworks would serve as the best template and why?"
+    "What biomechanical and workload data signals most reliably predict ACL injury risk in athletes under 18?",
+    "How should youth clubs and leagues weigh injury analytics against competitive development pressures when setting training protocols?",
+    "What financial and liability models are emerging for clubs and insurers as youth injury rates rise?"
    ],
    "headlines": [
     {
-     "title": "Missouri Sports Betting Apps: Download the Best Missouri Betting Apps",
-     "outlet": "RotoWire",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkdQcjVlc2ZnSi1RX0VmQlh5OHFpZzlBSERIVjI1WFN5eERPSXY0NjJwYkFVVnJzTWFaNE1OTmZUT1laREhvU0xqaUZTcDlDSk1PSl9MTTE0WHVzSVdlTjJISm94emlXUWV2d1BSX0lQT1M5eEZDVmZSOVZ2a2JheXhmX1g2ZnY2WUpGMlBUam5PaS1yWGwycjRNU3ZsUFZmWmlR?oc=5"
-    },
-    {
-     "title": "North Dakota Gaming Chief Details Framework Needed for Sports Betting",
-     "outlet": "RG.org",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFN5Mlh6S093MUdVMlJ2MGg4RVplaWtKalhfZElfaEQwWW5lT1VSZzUwcDJsamJpNU9ZQm1pRi1vZzY3OF9Idkp6c21PMlRSU1ZacjEyemlTeGl6NnhIMUpXNF93clJheWg4WFluaC1nNURVVzdjY0F3cFJvb2pqUnZxMlBLZjR1VHF5VHFUUkdTMlU2NjNpMk5Hb1dxRFE0aHIyZXh3?oc=5"
-    },
-    {
-     "title": "Without Fanatics, US Sports Betting Handle Would Have Fallen In November",
-     "outlet": "Legal Sports Report",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDdvRkNOaGRrQXpZbmtHSlJOYlQzVm94NHFzbnNZY2tiY2VBeUNNbXludmoyVjJ0cnpCVHVkdlhVWnYtTjdhRC1peFR0SWotZ3RjNmZBaE9kNmhBQU9wU0YyOV9nR2NBYWU4TjQwRTZaRmhDZUpLUWxGalRGV1Y4MDlGSWdCLXQ1T05PdFNsN2VxUk5ISGNkdFlvUjVwajhfN1gzUy1fdWpYbHBxT1llRmM0aw?oc=5"
+     "title": "Sacramento family’s experience with ACL tears raises questions about youth sports injuries",
+     "outlet": "Abridged by PBS KVIE",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYUVXbWxMMWlkT2l0YVZOQlVwSUZXc1kyUUN6TDc5R3RpQnhlYk9WOGo2OUpiZEU3cVpVT0RCMzVUaWRlVk1LcmNUalJMRUV3bDBnT3dCZXJDM2JzYWdDNzBKX0VURlhvTWVkLUpRdFo4TEhZZXpCazVaQ216bGdmRk5aTTFuODUtc2JWbGJMSzlOZkE?oc=5"
     }
    ]
   },
   {
-   "id": "n-2026-12-24-betting-3",
-   "topic": "betting",
-   "sport": "",
-   "format": "panel",
-   "title": "Prediction Markets vs. Sportsbooks: Coexistence, Competition, or Collision?",
-   "pitch": "Federally registered prediction markets now offer contracts on NFL and NBA games, directly challenging state-licensed sportsbooks. This session analyzes the structural differences in pricing, liquidity, and regulation, and models what market-share scenarios look like for each stakeholder over the next five years.",
-   "why": "The emergence of nationwide prediction market sports contracts, highlighted by this week's Christmas game betting coverage, sharpens the competitive and regulatory conflict flagged at SSAC 2026.",
+   "id": "n-2026-12-25-youth-2",
+   "topic": "youth",
+   "sport": "baseball",
+   "format": "fireside",
+   "title": "Philanthropy or Strategy: Corporate and Athlete Investment in Youth Facilities",
+   "pitch": "Private funding of youth sports infrastructure is accelerating, raising questions about who benefits and how. This session analyzes the business logic, community impact metrics, and sponsorship structures behind athlete-led and corporate facility investment in underserved markets.",
+   "why": "A major league pitcher's funding of youth baseball field upgrades illustrates a broader trend of athlete-driven capital flowing into grassroots infrastructure with unclear ROI frameworks.",
    "questions": [
-    "Do prediction markets price sports event outcomes more efficiently than sportsbooks, and what does the evidence from liquid contracts actually show?",
-    "How are state regulators and leagues likely to respond as prediction market volume on marquee events like Christmas NBA games grows?",
-    "What product or pricing innovations could incumbent sportsbooks deploy to retain recreational bettors who migrate toward prediction market interfaces?"
+    "How do organizations measure community impact versus brand return when evaluating philanthropic facility investments?",
+    "What data should municipalities and nonprofits use to prioritize facility upgrades for maximum participation growth?",
+    "How does private facility investment change the competitive landscape for youth club operators and associations?"
    ],
    "headlines": [
     {
-     "title": "Best sports betting apps and sportsbooks to use for NBA & NFL Christmas Games",
-     "outlet": "Detroit Free Press",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGVTdlV4aFJ4Qk9fRFUtbkRLUDJNOXVFa2F5OWNvR0xNd292SEpkM3RNcnMxN2F1RHliLVVERldLRHB3VmRKNXM1VW5OOVVWTzJIT1pVcFZFeFotTE9pbXYtNUZDdzhrSXNaZkdsS2lmUW9UTGNGUGRFWkpoOWZvZUdNUHVvSjk5Rm5tbFdnaV8yN1E?oc=5"
-    },
+     "title": "Clayton Kershaw Funding Youth Baseball Field Upgrades In Texas",
+     "outlet": "Dodger Blue",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOW81bkthLW16cFB1aEMwWk9yemg0MXBQUEVuN2dZZmNINGcxXzV6T0lvbXFoWW5fbVZmY29FZkpSejRwaDFlLTZtUVUtWUUyOXZtYl9NWnlxcEdsM0ZadGNEMU9uQlVsWVZjRFp5VHplT1NKM0xOYVAzdFMtai1JVnFrdHhLUEZqOFM4eU40V2RhNVZsTWlodUxLSzM2Z9IBowFBVV95cUxPRXR5a2M4OUJaWE1sWTd0SW1oSnhYS0Nqb2hQSkMzYjNPS3d6Q2gxd0Q4MGtRQmVhMjIzVThKM3QxaFZQU0NUM3ZueFBhWllxRi1pU3F2RTl6TThSQ2VtQ3hHaS1Gb0RDV3RuSEtlczBTZkZIMVhiM1lBV1FMS1kycC1VNGg2dkJXN2FCMGdkRGxHcjAweElzbDRwWXFNMUpaNWdR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "n-2026-12-25-youth-3",
+   "topic": "youth",
+   "sport": "basketball",
+   "format": "research",
+   "title": "Endorsements, Exploitation, or Both: NIL and Brand Deals in Youth Sports",
+   "pitch": "The Nike and NBA analyst controversy over youth athlete commercialization reveals a fault line in the industry. This research session examines where sponsorship value creation ends and athlete exploitation begins, using contract structures, age thresholds, and participation data as a framework.",
+   "why": "Public criticism of a high-profile sneaker brand split with a youth-connected NBA star has reignited debate about commercial interests in youth athlete development pipelines.",
+   "questions": [
+    "At what age and development stage does brand sponsorship of youth athletes begin to distort club selection and early specialization decisions?",
+    "What analytical frameworks can governing bodies use to distinguish developmental investment from exploitative commercialization in youth partnerships?",
+    "How do participation rates in a sport correlate with the concentration of elite youth sponsorship within that sport over time?"
+   ],
+   "headlines": [
     {
-     "title": "One to Watch in 2027: The Grand Theft Auto VI Effect on Sports (and Sports Betting)",
-     "outlet": "Covers.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTBrUDhYcTU5TVhwMWJoZWtJdEMydnNhSWJuSTR0OFo2MHVOeW1VNzdyMzBBWk1xSllEaHZGbk9qU0ZiVGx0SDd1Zk5XVzZmQW9uYjJQMXlMREotaVFlZWVieEM2bzh4eXMtRmNjSmo4U2QxTHNialBwS0RkWHVpT2o0R1FQUHJiX1dOM0xVSDI4WVdXQXM2Q2NTR3RIVWhmYVhF?oc=5"
+     "title": "‘Exposing a Nasty Undercurrent About Youth Sports’ – NBA Analyst Makes Feelings Clear on Nike-Kevin Durant Split",
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWQ5dlVjSndrRmNwM3c1UkJDS0RFOEpBTzdpZ25pTGpYMVUwSF9PU05HRHZvSVhmWXktdGJLRXJmMHFvcm5wN3VjdE9EX21OYU9BeE9YUjc1S1ZpNTkwWmNhM3BseWJoUnVjUkpwQlU2UWhWTmxJYXdleTI5b2xwWGYyeXJlMnBMaWhOUg?oc=5"
     }
    ]
   }
